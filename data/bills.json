@@ -1,434 +1,350 @@
 [
   {
     "congress": 119,
-    "number": "966",
-    "type": "SRES",
-    "title": "A resolution designating November 19, 2026, as \"National Rural Health Day\".",
-    "latestAction": {
-      "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
-      "actionDate": "2026-11-19"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 6,
-    "republicanCosponsors": 14
-  },
-  {
-    "congress": 119,
-    "number": "9614",
+    "number": "3978",
     "type": "HR",
-    "title": "NRC Staff Pay Alignment Act",
+    "title": "Nuclear REFUEL (Recycling Efficient Fuels Utilizing Expedited Licensing) Act",
     "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "text": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 695.",
       "actionDate": "2026-11-10"
     },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
     "sponsor": null,
-    "democratCosponsors": 0,
+    "democratCosponsors": 7,
+    "republicanCosponsors": 13
+  },
+  {
+    "congress": 119,
+    "number": "4691",
+    "type": "S",
+    "title": "Disaster Communications Coordination and Preparedness Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 692.",
+      "actionDate": "2026-11-09"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 1,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "5729",
-    "type": "S",
-    "title": "FACTS Act",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "actionDate": "2026-11-17"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "5732",
-    "type": "S",
-    "title": "Preventing Overdoses with Test Strips Act",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "actionDate": "2026-11-17"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "5746",
-    "type": "S",
-    "title": "Less Bureaucracy, Better Child Care for Student Parents Act",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "actionDate": "2026-11-18"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "5741",
-    "type": "S",
-    "title": "Less Bureaucracy, Better Higher Education Act",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "actionDate": "2026-11-18"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1684",
+    "number": "9084",
     "type": "HR",
-    "title": "PAST Act of 2025",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2025-02-27"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 11,
-    "republicanCosponsors": 9
-  },
-  {
-    "congress": 119,
-    "number": "5749",
-    "type": "S",
-    "title": "Less Bureaucracy, Better Foreign Gift Transparency Act",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "actionDate": "2026-11-18"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1681",
-    "type": "HR",
-    "title": "Expediting Federal Broadband Deployment Reviews Act",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-      "actionDate": "2026-04-21"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1674",
-    "type": "HR",
-    "title": "Keep Americans Safe Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2025-02-27"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 20,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "5744",
-    "type": "S",
-    "title": "Less Bureaucracy, Better Student Aid Act",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "actionDate": "2026-11-18"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "5738",
-    "type": "S",
-    "title": "Less Bureaucracy, Better Foreign Medical Accreditation Act",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "actionDate": "2026-11-18"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "1665",
-    "type": "HR",
-    "title": "DIGITAL Applications Act",
+    "title": "Department of Energy Nuclear Transparency Act",
     "latestAction": {
       "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
-      "actionDate": "2026-03-17"
+      "actionDate": "2026-11-12"
     },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 3,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1630",
-    "type": "HR",
-    "title": "To allow States to elect to observe year-round daylight saving time, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2025-02-26"
-    },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 0,
-    "republicanCosponsors": 0
+    "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "11037",
-    "type": "HR",
-    "title": "Public Archives Resiliency Act",
+    "number": "4448",
+    "type": "S",
+    "title": "Accelerating Broadband Permits Act of 2026",
     "latestAction": {
-      "text": "Referred to the House Committee on Oversight and Government Reform.",
-      "actionDate": "2026-11-17"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1674",
-    "type": "HRES",
-    "title": "Supporting the goals and principles of Transgender Day of Remembrance by recognizing the epidemic of violence toward transgender people and memorializing the lives lost this year.",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
+      "text": "Held at the desk.",
       "actionDate": "2026-11-20"
     },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
     "sponsor": null,
-    "democratCosponsors": 20,
-    "republicanCosponsors": 0
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "1556",
-    "type": "HR",
-    "title": "Eric\u2019s Law",
+    "number": "866",
+    "type": "S",
+    "title": "Accelerating Broadband Permits Act",
     "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2025-02-25"
+      "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs. (text: CR S1581)",
+      "actionDate": "2025-03-05"
     },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "4821",
+    "type": "S",
+    "title": "STOP Scams Against Seniors Act",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on the Judiciary.",
+      "actionDate": "2026-06-17"
+    },
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 0,
-    "republicanCosponsors": 3
-  },
-  {
-    "congress": 119,
-    "number": "5707",
-    "type": "S",
-    "title": "A bill to amend the Internal Revenue Code of 1986 to establish that employers may offer employees a choice among tax-favored employer contributions.",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on Finance.",
-      "actionDate": "2026-11-10"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 1,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "8314",
+    "number": "3408",
     "type": "HR",
-    "title": "OPTIONS Act",
+    "title": "Pathways to Policing Act",
     "latestAction": {
-      "text": "Referred to the House Committee on Ways and Means.",
-      "actionDate": "2026-04-15"
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2025-05-14"
     },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
     "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "5470",
-    "type": "HR",
-    "title": "Route 66 National Historic Trail Designation Act",
-    "latestAction": {
-      "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
-      "actionDate": "2026-11-18"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 15,
+    "democratCosponsors": 3,
     "republicanCosponsors": 5
   },
   {
     "congress": 119,
-    "number": "7031",
+    "number": "9694",
     "type": "HR",
-    "title": "Making National Parks Safer Act",
+    "title": "Epstein Files Transparency Act II",
     "latestAction": {
-      "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
-      "actionDate": "2026-11-18"
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2026-07-15"
     },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
     "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "4577",
-    "type": "S",
-    "title": "Reassessing the United States-Tanzania Bilateral Relationship Act",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 511.",
-      "actionDate": "2026-07-27"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 0,
+    "democratCosponsors": 8,
     "republicanCosponsors": 2
   },
   {
     "congress": 119,
-    "number": "1241",
-    "type": "HRES",
-    "title": "Of inquiry requesting the President of the United States to furnish certain information to the House of Representatives relating to access to and usage of NUMIDENT, death information, and other personally identifiable information in the possession of the Social Security Administration by an individual acting for or on behalf of the Department of Government Efficiency.",
+    "number": "1023",
+    "type": "S",
+    "title": "Social Security Overpayment Relief Act",
     "latestAction": {
-      "text": "Referred to the House Committee on Ways and Means.",
-      "actionDate": "2026-04-30"
+      "text": "Read twice and referred to the Committee on Finance.",
+      "actionDate": "2025-03-13"
     },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 17,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "928",
-    "type": "HRES",
-    "title": "Affirming support for most-favored-Nation drug pricing for United States patients.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2025-12-04"
-    },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "5702",
+    "number": "1004",
     "type": "S",
-    "title": "Justice for Incarcerated Moms Act",
+    "title": "Pregnant and Postpartum Women Treatment Reauthorization Act",
     "latestAction": {
-      "text": "Read twice and referred to the Committee on the Judiciary.",
-      "actionDate": "2026-11-10"
+      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "actionDate": "2025-03-12"
     },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1667",
-    "type": "HRES",
-    "title": "Expressing support for designating November 2026 as \"National Career Development Month\".",
-    "latestAction": {
-      "text": "Sponsor introductory remarks on measure. (CR H6297)",
-      "actionDate": "2026-11-19"
-    },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 1,
-    "republicanCosponsors": 0
+    "republicanCosponsors": 3
   },
   {
     "congress": 119,
-    "number": "896",
-    "type": "HRES",
-    "title": "Expressing support for designating November 2025 as \"National Career Development Month\".",
+    "number": "1002",
+    "type": "S",
+    "title": "Deliver for Democracy Act",
     "latestAction": {
-      "text": "Referred to the House Committee on Education and Workforce.",
-      "actionDate": "2025-11-19"
+      "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "actionDate": "2025-03-12"
     },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
     "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
+    "democratCosponsors": 5,
+    "republicanCosponsors": 2
   },
   {
     "congress": 119,
-    "number": "964",
+    "number": "956",
     "type": "SRES",
-    "title": "A resolution designating November 21, 2026, as National Adoption Day and November 2026 as National Adoption Month to promote national awareness of adoption and the children awaiting families, celebrating children and families involved in adoption, and encouraging the people of the United States to secure safety, permanency, and well-being for all children.",
+    "title": "A resolution honoring the service and sacrifice of the veterans of the United States on Veterans Day, 2026.",
     "latestAction": {
-      "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
-      "actionDate": "2026-11-19"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 4,
-    "republicanCosponsors": 15
-  },
-  {
-    "congress": 119,
-    "number": "4464",
-    "type": "HR",
-    "title": "Preventive Health Savings Act",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on the Budget.",
-      "actionDate": "2026-11-19"
-    },
-    "updateDate": "2026-11-23",
-    "sponsor": null,
-    "democratCosponsors": 8,
-    "republicanCosponsors": 12
-  },
-  {
-    "congress": 119,
-    "number": "11004",
-    "type": "HR",
-    "title": "To authorize the use of off-highway vehicles in certain areas of the Capitol Reef National Park, Utah.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Natural Resources.",
+      "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5572-5573; text: CR S5575)",
       "actionDate": "2026-11-11"
     },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "2970",
-    "type": "S",
-    "title": "A bill to authorize the use of off-highway vehicles in certain areas of the Capitol Reef National Park, Utah.",
+    "number": "957",
+    "type": "SRES",
+    "title": "A resolution expressing support for the designation of November 15, 2026, as \"National Warrior Call Day\" and recognizing the importance of connecting members of the Armed Forces and veterans in the United States to support structures necessary to transition from the battlefield, especially peer-to-peer connection.",
     "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 702.",
-      "actionDate": "2026-11-12"
+      "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5572-5573; text: CR S5575-5576)",
+      "actionDate": "2026-11-11"
     },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 10,
+    "republicanCosponsors": 7
+  },
+  {
+    "congress": 119,
+    "number": "983",
+    "type": "S",
+    "title": "Hearing Device Coverage Clarification Act",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Finance.",
+      "actionDate": "2025-03-12"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "959",
+    "type": "S",
+    "title": "Tariff Transparency Act of 2025",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Finance.",
+      "actionDate": "2025-03-11"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 18,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4173",
+    "type": "HR",
+    "title": "Preventing Pretrial Gun Purchases Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2025-06-26"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 12,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "8469",
+    "type": "HR",
+    "title": "Making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2027, and for other purposes.",
+    "latestAction": {
+      "text": "Motion to proceed to consideration of measure made in Senate. (consideration: CR S5847)",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "974",
+    "type": "SRES",
+    "title": "A resolution designating November 29, 2026, as \"Drive Safer Sunday\".",
+    "latestAction": {
+      "text": "Referred to the Committee on the Judiciary. (text: CR S5846)",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "973",
+    "type": "SRES",
+    "title": "A resolution designating November 2026 as \"National Hospice and Palliative Care Month\".",
+    "latestAction": {
+      "text": "Referred to the Committee on the Judiciary. (text: CR S5846)",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "972",
+    "type": "SRES",
+    "title": "A resolution designating November 2026 as \"American Diabetes Month\".",
+    "latestAction": {
+      "text": "Referred to the Committee on the Judiciary. (text: CR S5845-5846)",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "971",
+    "type": "SRES",
+    "title": "A resolution expressing support for the designation of November 8, 2026, as \"National First-Generation College Celebration Day\".",
+    "latestAction": {
+      "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5847; text: CR S5845)",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 8,
+    "republicanCosponsors": 9
+  },
+  {
+    "congress": 119,
+    "number": "970",
+    "type": "SRES",
+    "title": "A resolution commending and congratulating Texas Southmost College for 100 years of service to the State of Texas and the United States.",
+    "latestAction": {
+      "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5847; text: CR S5844-5845)",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "969",
+    "type": "SRES",
+    "title": "A resolution recognizing National Native American Heritage Month and celebrating the heritages and cultures of Native Americans and the contributions of Native Americans to the United States.",
+    "latestAction": {
+      "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5847; text: CR S5844)",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 11,
+    "republicanCosponsors": 8
+  },
+  {
+    "congress": 119,
+    "number": "968",
+    "type": "SRES",
+    "title": "A resolution congratulating the Gannon University men's basketball team on their victory in the 69th National Collegiate Athletic Association Division II men's basketball national championship.",
+    "latestAction": {
+      "text": "Referred to the Committee on Commerce, Science, and Transportation. (text: CR S5844)",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "967",
+    "type": "SRES",
+    "title": "A resolution honoring the life and legacy of Fiona the hippopotamus of the Cincinnati Zoo and Botanical Garden, and expressing the gratitude of the Senate to the staff of the Cincinnati Zoo for their extraordinary care and dedication.",
+    "latestAction": {
+      "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5835; text: CR S5843-5844)",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 1
@@ -442,7 +358,7 @@
       "text": "Passed Senate with an amendment by Yea-Nay Vote. 62 - 33. Record Vote Number: 270.",
       "actionDate": "2026-11-19"
     },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 2,
     "republicanCosponsors": 1
@@ -453,10 +369,10 @@
     "type": "HR",
     "title": "To authorize the Secretary of the Army to convey to the State of North Carolina a certain parcel of real property located at Fort Bragg, North Carolina, on which the State shall construct a veterans\u2019 State home, and for other purposes.",
     "latestAction": {
-      "text": "Signed by President.",
+      "text": "Became Public Law No: 119-146.",
       "actionDate": "2026-11-20"
     },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 4,
     "republicanCosponsors": 9
@@ -467,10 +383,10 @@
     "type": "HR",
     "title": "Criminal History Access Act of 2026",
     "latestAction": {
-      "text": "Signed by President.",
+      "text": "Became Public Law No: 119-145.",
       "actionDate": "2026-11-20"
     },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 0
@@ -481,220 +397,304 @@
     "type": "HR",
     "title": "Claiming Age Clarity Act",
     "latestAction": {
-      "text": "Signed by President.",
+      "text": "Became Public Law No: 119-144.",
       "actionDate": "2026-11-20"
     },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 3,
     "republicanCosponsors": 6
   },
   {
     "congress": 119,
-    "number": "1071",
-    "type": "S",
-    "title": "National Defense Authorization Act for Fiscal Year 2026",
+    "number": "10167",
+    "type": "HR",
+    "title": "Common Cents Act",
     "latestAction": {
-      "text": "Became Public Law No: 119-60.",
-      "actionDate": "2025-12-18"
+      "text": "Became Public Law No: 119-143.",
+      "actionDate": "2026-11-20"
     },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
     "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "9624",
+    "number": "11138",
     "type": "HR",
-    "title": "Intelligence Authorization Act for Fiscal Year 2027",
+    "title": "Social Security Administration Processing Claims Improvement Act of 2026",
     "latestAction": {
-      "text": "Placed on the Union Calendar, Calendar No. 781.",
+      "text": "Referred to the House Committee on Ways and Means.",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11082",
+    "type": "HR",
+    "title": "Housing Process Parity Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Financial Services.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5754",
+    "type": "S",
+    "title": "Medicaid Financing Clarification Act of 2026",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Finance.",
       "actionDate": "2026-11-18"
     },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "5167",
-    "type": "HR",
-    "title": "Intelligence Authorization Act for Fiscal Year 2026",
+    "number": "5762",
+    "type": "S",
+    "title": "Clarifying Civil Rights Remedies Act of 2026",
     "latestAction": {
-      "text": "Placed on the Union Calendar, Calendar No. 339.",
-      "actionDate": "2025-11-28"
+      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "actionDate": "2026-11-18"
     },
-    "updateDate": "2026-11-23",
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 12,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11056",
+    "type": "HR",
+    "title": "POWER Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2026-11-18"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 20,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "963",
+    "type": "SRES",
+    "title": "A resolution supporting the goals and principles of Transgender Day of Remembrance by recognizing the epidemic of violence toward transgender people and memorializing the lives lost this year.",
+    "latestAction": {
+      "text": "Referred to the Committee on the Judiciary.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 15,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11141",
+    "type": "HR",
+    "title": "BUPE for Recovery Act",
+    "latestAction": {
+      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "9608",
+    "number": "11096",
     "type": "HR",
-    "title": "Less Bureaucracy, Better Family Engagement Act",
+    "title": "PREDICT Act",
     "latestAction": {
-      "text": "Placed on the Union Calendar, Calendar No. 775.",
-      "actionDate": "2026-11-17"
+      "text": "Referred to the House Committee on Energy and Commerce.",
+      "actionDate": "2026-11-19"
     },
-    "updateDate": "2026-11-21",
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5600",
+    "type": "S",
+    "title": "Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026",
+    "latestAction": {
+      "text": "Held at the desk.",
+      "actionDate": "2026-10-05"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 3,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "11079",
+    "type": "HR",
+    "title": "Chronic Condition Copay Elimination Act",
+    "latestAction": {
+      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5767",
+    "type": "S",
+    "title": "Student Loan Borrower Bill of Rights",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S5761-5771)",
+      "actionDate": "2026-11-18"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 11,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "580",
+    "type": "S",
+    "title": "Combating CCP Labor Abuses Act of 2026",
+    "latestAction": {
+      "text": "Held at the desk.",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "1135",
+    "type": "S",
+    "title": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
+    "latestAction": {
+      "text": "Held at the desk.",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "7148",
-    "type": "HR",
-    "title": "Consolidated Appropriations Act, 2026",
+    "number": "1288",
+    "type": "S",
+    "title": "Finger Lakes National Heritage Area Act",
     "latestAction": {
-      "text": "Became Public Law No: 119-75.",
-      "actionDate": "2026-02-03"
+      "text": "Held at the desk.",
+      "actionDate": "2026-11-20"
     },
-    "updateDate": "2026-11-21",
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "9610",
-    "type": "HR",
-    "title": "Less Bureaucracy, Better K\u201312 Education Act",
+    "number": "2479",
+    "type": "S",
+    "title": "Reserve Organization of America Charter Amendments Act of 2026",
     "latestAction": {
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
-      "actionDate": "2026-07-15"
+      "text": "Held at the desk.",
+      "actionDate": "2026-11-20"
     },
-    "updateDate": "2026-11-21",
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "3321",
+    "type": "S",
+    "title": "FAIR Leave Act",
+    "latestAction": {
+      "text": "Held at the desk.",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-11-24",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4035",
+    "type": "S",
+    "title": "DEATH BETS Act",
+    "latestAction": {
+      "text": "Held at the desk.",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "9605",
-    "type": "HR",
-    "title": "Less Bureaucracy, Better Foreign Medical Accreditation Act",
+    "number": "4238",
+    "type": "S",
+    "title": "Endless Mountains National Heritage Area Act",
     "latestAction": {
-      "text": "Placed on the Union Calendar, Calendar No. 767.",
-      "actionDate": "2026-11-05"
+      "text": "Held at the desk.",
+      "actionDate": "2026-11-20"
     },
-    "updateDate": "2026-11-21",
+    "updateDate": "2026-11-24",
     "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "9609",
-    "type": "HR",
-    "title": "Less Bureaucracy, Better Student Aid Act",
+    "number": "5760",
+    "type": "S",
+    "title": "Enhancing Choice and Protections for Our Seniors Act",
     "latestAction": {
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
-      "actionDate": "2026-07-15"
+      "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2026-11-18"
     },
-    "updateDate": "2026-11-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "7147",
-    "type": "HR",
-    "title": "Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
-    "latestAction": {
-      "text": "Became Public Law No: 119-86.",
-      "actionDate": "2026-04-30"
-    },
-    "updateDate": "2026-11-21",
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "9602",
-    "type": "HR",
-    "title": "Less Bureaucracy, Better International Foreign Gift Transparency Act",
+    "number": "4445",
+    "type": "S",
+    "title": "Veterans Protection from Fraud Act of 2026",
     "latestAction": {
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-      "actionDate": "2026-07-15"
+      "text": "Held at the desk.",
+      "actionDate": "2026-11-20"
     },
-    "updateDate": "2026-11-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "9604",
-    "type": "HR",
-    "title": "Less Bureaucracy, Better Tribal Education Act",
-    "latestAction": {
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 15.",
-      "actionDate": "2026-07-15"
-    },
-    "updateDate": "2026-11-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "9603",
-    "type": "HR",
-    "title": "Less Bureaucracy, Better International Education Oversight Act",
-    "latestAction": {
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-      "actionDate": "2026-07-15"
-    },
-    "updateDate": "2026-11-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "9611",
-    "type": "HR",
-    "title": "Less Bureaucracy, Better Higher Education Act",
-    "latestAction": {
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-      "actionDate": "2026-07-15"
-    },
-    "updateDate": "2026-11-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "9607",
-    "type": "HR",
-    "title": "Less Bureaucracy, Better Workforce Development Act",
-    "latestAction": {
-      "text": "Placed on the Union Calendar, Calendar No. 776.",
-      "actionDate": "2026-11-17"
-    },
-    "updateDate": "2026-11-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "9606",
-    "type": "HR",
-    "title": "Less Bureaucracy, Better Child Care for Student Parents Act",
-    "latestAction": {
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-      "actionDate": "2026-07-15"
-    },
-    "updateDate": "2026-11-21",
+    "updateDate": "2026-11-24",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 1
