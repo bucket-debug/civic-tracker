@@ -1,5 +1,14 @@
 [
   {
+    "bioguideId": "M001246",
+    "name": "Mejia, Analilia",
+    "party": "Democratic",
+    "state": "New Jersey",
+    "district": 11,
+    "chamber": "House of Representatives",
+    "startYear": 2026
+  },
+  {
     "bioguideId": "S001208",
     "name": "Slotkin, Elissa",
     "party": "Democratic",
@@ -1618,15 +1627,6 @@
     "district": 9,
     "chamber": "House of Representatives",
     "startYear": 1983
-  },
-  {
-    "bioguideId": "M001246",
-    "name": "Mejia, Analilia",
-    "party": "Democratic",
-    "state": "New Jersey",
-    "district": 11,
-    "chamber": "House of Representatives",
-    "startYear": 2026
   },
   {
     "bioguideId": "P000621",

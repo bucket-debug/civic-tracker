@@ -1,56 +1,56 @@
 [
   {
     "congress": 119,
-    "number": "10159",
+    "number": "2069",
     "type": "HR",
-    "title": "To authorize the Secretary of the Army to convey to the State of North Carolina a certain parcel of real property located at Fort Bragg, North Carolina, on which the State shall construct a veterans\u2019 State home, and for other purposes.",
+    "title": "Stop Secret Spending Act of 2025",
     "latestAction": {
-      "text": "Became Public Law No: 119-146.",
-      "actionDate": "2026-11-20"
+      "text": "Became Public Law No: 119-106.",
+      "actionDate": "2026-09-11"
     },
-    "updateDate": "2026-11-24",
+    "updateDate": "2026-11-25",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "8552",
+    "type": "HR",
+    "title": "Veterans\u2019 Compensation Cost-of-Living Adjustment Act of 2026",
+    "latestAction": {
+      "text": "Became Public Law No: 119-149.",
+      "actionDate": "2026-11-23"
+    },
+    "updateDate": "2026-11-25",
     "sponsor": null,
     "democratCosponsors": 4,
-    "republicanCosponsors": 9
+    "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "8352",
+    "number": "4930",
     "type": "HR",
-    "title": "Criminal History Access Act of 2026",
+    "title": "To expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
     "latestAction": {
-      "text": "Became Public Law No: 119-145.",
-      "actionDate": "2026-11-20"
+      "text": "Became Public Law No: 119-148.",
+      "actionDate": "2026-11-23"
     },
-    "updateDate": "2026-11-24",
+    "updateDate": "2026-11-25",
     "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
+    "democratCosponsors": 2,
+    "republicanCosponsors": 4
   },
   {
     "congress": 119,
-    "number": "5284",
+    "number": "1550",
     "type": "HR",
-    "title": "Claiming Age Clarity Act",
+    "title": "Strengthening America\u2019s Turning Point Act",
     "latestAction": {
-      "text": "Became Public Law No: 119-144.",
-      "actionDate": "2026-11-20"
+      "text": "Became Public Law No: 119-147.",
+      "actionDate": "2026-11-23"
     },
-    "updateDate": "2026-11-24",
-    "sponsor": null,
-    "democratCosponsors": 3,
-    "republicanCosponsors": 6
-  },
-  {
-    "congress": 119,
-    "number": "10167",
-    "type": "HR",
-    "title": "Common Cents Act",
-    "latestAction": {
-      "text": "Became Public Law No: 119-143.",
-      "actionDate": "2026-11-20"
-    },
-    "updateDate": "2026-11-24",
+    "updateDate": "2026-11-25",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 0
