@@ -1,17 +1,45 @@
 [
   {
     "congress": 119,
-    "number": "5777",
-    "type": "S",
-    "title": "DIPLOMA Act",
+    "number": "10828",
+    "type": "HR",
+    "title": "Prohibit Corrupt Russia Oil Deals Act",
     "latestAction": {
-      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "actionDate": "2026-11-19"
+      "text": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, Financial Services, Ways and Means, Oversight and Government Reform, and Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-10-15"
+    },
+    "updateDate": "2026-11-27",
+    "sponsor": null,
+    "democratCosponsors": 19,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "8222",
+    "type": "HR",
+    "title": "End Russian Oil Windfalls Act",
+    "latestAction": {
+      "text": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-04-09"
+    },
+    "updateDate": "2026-11-27",
+    "sponsor": null,
+    "democratCosponsors": 7,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "10184",
+    "type": "HR",
+    "title": "Consumer Financial Protection Accountability and Reform Act of 2026",
+    "latestAction": {
+      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 28 - 21.",
+      "actionDate": "2026-09-16"
     },
     "updateDate": "2026-11-26",
     "sponsor": null,
     "democratCosponsors": 0,
-    "republicanCosponsors": 0
+    "republicanCosponsors": 20
   },
   {
     "congress": 119,
@@ -21,6 +49,20 @@
     "latestAction": {
       "text": "Read twice and referred to the Committee on Finance.",
       "actionDate": "2026-11-18"
+    },
+    "updateDate": "2026-11-26",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5777",
+    "type": "S",
+    "title": "DIPLOMA Act",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "actionDate": "2026-11-19"
     },
     "updateDate": "2026-11-26",
     "sponsor": null,
@@ -99,11 +141,95 @@
   },
   {
     "congress": 119,
+    "number": "11057",
+    "type": "HR",
+    "title": "Student Food Security Act of 2026",
+    "latestAction": {
+      "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-11-18"
+    },
+    "updateDate": "2026-11-26",
+    "sponsor": null,
+    "democratCosponsors": 11,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11108",
+    "type": "HR",
+    "title": "Gun Theft Prevention Act",
+    "latestAction": {
+      "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-11-26",
+    "sponsor": null,
+    "democratCosponsors": 3,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11111",
+    "type": "HR",
+    "title": "MUSTER Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Armed Services.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-11-26",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11107",
+    "type": "HR",
+    "title": "Investing in American Innovation Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Ways and Means.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-11-26",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "11084",
+    "type": "HR",
+    "title": "Ethiopia SPARK Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Ways and Means.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-11-26",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
     "number": "11085",
     "type": "HR",
     "title": "Eritrea PILLAR Act",
     "latestAction": {
       "text": "Referred to the House Committee on Ways and Means.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-11-26",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11104",
+    "type": "HR",
+    "title": "Prohibiting Detention of Youth Status Offenders Act of 2026",
+    "latestAction": {
+      "text": "Referred to the House Committee on Education and Workforce.",
       "actionDate": "2026-11-19"
     },
     "updateDate": "2026-11-26",
@@ -127,25 +253,25 @@
   },
   {
     "congress": 119,
-    "number": "11104",
+    "number": "11112",
     "type": "HR",
-    "title": "Prohibiting Detention of Youth Status Offenders Act of 2026",
+    "title": "PROTOCOL Act",
     "latestAction": {
-      "text": "Referred to the House Committee on Education and Workforce.",
+      "text": "Referred to the House Committee on Energy and Commerce.",
       "actionDate": "2026-11-19"
     },
     "updateDate": "2026-11-26",
     "sponsor": null,
-    "democratCosponsors": 0,
+    "democratCosponsors": 1,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "11111",
+    "number": "11105",
     "type": "HR",
-    "title": "MUSTER Act",
+    "title": "NO DASH Act",
     "latestAction": {
-      "text": "Referred to the House Committee on Armed Services.",
+      "text": "Referred to the House Committee on Agriculture.",
       "actionDate": "2026-11-19"
     },
     "updateDate": "2026-11-26",
@@ -169,137 +295,11 @@
   },
   {
     "congress": 119,
-    "number": "11084",
-    "type": "HR",
-    "title": "Ethiopia SPARK Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Ways and Means.",
-      "actionDate": "2026-11-19"
-    },
-    "updateDate": "2026-11-26",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11108",
-    "type": "HR",
-    "title": "Gun Theft Prevention Act",
-    "latestAction": {
-      "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-11-19"
-    },
-    "updateDate": "2026-11-26",
-    "sponsor": null,
-    "democratCosponsors": 3,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11107",
-    "type": "HR",
-    "title": "Investing in American Innovation Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Ways and Means.",
-      "actionDate": "2026-11-19"
-    },
-    "updateDate": "2026-11-26",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "11105",
-    "type": "HR",
-    "title": "NO DASH Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Agriculture.",
-      "actionDate": "2026-11-19"
-    },
-    "updateDate": "2026-11-26",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11112",
-    "type": "HR",
-    "title": "PROTOCOL Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-11-19"
-    },
-    "updateDate": "2026-11-26",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
     "number": "11102",
     "type": "HR",
     "title": "Increasing Transparency and Accountability in Federal Spending Act",
     "latestAction": {
       "text": "Referred to the House Committee on Oversight and Government Reform.",
-      "actionDate": "2026-11-19"
-    },
-    "updateDate": "2026-11-26",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11057",
-    "type": "HR",
-    "title": "Student Food Security Act of 2026",
-    "latestAction": {
-      "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-11-18"
-    },
-    "updateDate": "2026-11-26",
-    "sponsor": null,
-    "democratCosponsors": 11,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11117",
-    "type": "HR",
-    "title": "Mental Health Justice Act of 2026",
-    "latestAction": {
-      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-11-19"
-    },
-    "updateDate": "2026-11-26",
-    "sponsor": null,
-    "democratCosponsors": 20,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11132",
-    "type": "HR",
-    "title": "Just Punishment for Murder Act of 2026",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2026-11-20"
-    },
-    "updateDate": "2026-11-26",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11110",
-    "type": "HR",
-    "title": "SERVICE Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Armed Services.",
       "actionDate": "2026-11-19"
     },
     "updateDate": "2026-11-26",
@@ -323,20 +323,6 @@
   },
   {
     "congress": 119,
-    "number": "11116",
-    "type": "HR",
-    "title": "Improving Mental Health Access from the Emergency Department Act of 2026",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-11-19"
-    },
-    "updateDate": "2026-11-26",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
     "number": "11148",
     "type": "HR",
     "title": "Ensuring Work Opportunities in Correctional Facilities Act of 2026",
@@ -351,16 +337,16 @@
   },
   {
     "congress": 119,
-    "number": "11147",
+    "number": "11110",
     "type": "HR",
-    "title": "Combating Workplace Discrimination in Correctional Facilities Act of 2026",
+    "title": "SERVICE Act",
     "latestAction": {
-      "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-11-24"
+      "text": "Referred to the House Committee on Armed Services.",
+      "actionDate": "2026-11-19"
     },
     "updateDate": "2026-11-26",
     "sponsor": null,
-    "democratCosponsors": 5,
+    "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
@@ -379,6 +365,48 @@
   },
   {
     "congress": 119,
+    "number": "11132",
+    "type": "HR",
+    "title": "Just Punishment for Murder Act of 2026",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-11-26",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11147",
+    "type": "HR",
+    "title": "Combating Workplace Discrimination in Correctional Facilities Act of 2026",
+    "latestAction": {
+      "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-11-24"
+    },
+    "updateDate": "2026-11-26",
+    "sponsor": null,
+    "democratCosponsors": 5,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11117",
+    "type": "HR",
+    "title": "Mental Health Justice Act of 2026",
+    "latestAction": {
+      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-11-26",
+    "sponsor": null,
+    "democratCosponsors": 20,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
     "number": "11118",
     "type": "HR",
     "title": "Right-of-Way Infrastructure Development Act",
@@ -387,6 +415,34 @@
       "actionDate": "2026-11-19"
     },
     "updateDate": "2026-11-26",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11116",
+    "type": "HR",
+    "title": "Improving Mental Health Access from the Emergency Department Act of 2026",
+    "latestAction": {
+      "text": "Referred to the House Committee on Energy and Commerce.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-11-26",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "4",
+    "type": "SRES",
+    "title": "A resolution notifying the President of the United States of the election of a President pro tempore.",
+    "latestAction": {
+      "text": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S6; text: CR S6)",
+      "actionDate": "2025-01-03"
+    },
+    "updateDate": "2026-11-25",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
@@ -407,16 +463,16 @@
   },
   {
     "congress": 119,
-    "number": "4",
-    "type": "SRES",
-    "title": "A resolution notifying the President of the United States of the election of a President pro tempore.",
+    "number": "10167",
+    "type": "HR",
+    "title": "Common Cents Act",
     "latestAction": {
-      "text": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S6; text: CR S6)",
-      "actionDate": "2025-01-03"
+      "text": "Became Public Law No: 119-143.",
+      "actionDate": "2026-11-20"
     },
     "updateDate": "2026-11-25",
     "sponsor": null,
-    "democratCosponsors": 0,
+    "democratCosponsors": 1,
     "republicanCosponsors": 0
   },
   {
@@ -432,20 +488,6 @@
     "sponsor": null,
     "democratCosponsors": 2,
     "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "10167",
-    "type": "HR",
-    "title": "Common Cents Act",
-    "latestAction": {
-      "text": "Became Public Law No: 119-143.",
-      "actionDate": "2026-11-20"
-    },
-    "updateDate": "2026-11-25",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -656,47 +698,5 @@
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2378",
-    "type": "S",
-    "title": "SAFEGUARDS Act of 2026",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 690.",
-      "actionDate": "2026-11-09"
-    },
-    "updateDate": "2026-11-25",
-    "sponsor": null,
-    "democratCosponsors": 4,
-    "republicanCosponsors": 8
-  },
-  {
-    "congress": 119,
-    "number": "1918",
-    "type": "HR",
-    "title": "Farewell to Foam Act of 2025",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2025-03-06"
-    },
-    "updateDate": "2026-11-25",
-    "sponsor": null,
-    "democratCosponsors": 20,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1916",
-    "type": "HR",
-    "title": "Pay Our Border Patrol and Customs Agents Act of 2025",
-    "latestAction": {
-      "text": "Referred to the House Committee on Appropriations.",
-      "actionDate": "2025-03-06"
-    },
-    "updateDate": "2026-11-25",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 19
   }
 ]
