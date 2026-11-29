@@ -15,17 +15,31 @@
   },
   {
     "congress": 119,
-    "number": "5525",
+    "number": "9602",
     "type": "HR",
-    "title": "Stop DC CAMERA Act",
+    "title": "Less Bureaucracy, Better International Foreign Gift Transparency Act",
     "latestAction": {
-      "text": "Placed on the Union Calendar, Calendar No. 778.",
-      "actionDate": "2026-11-17"
+      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+      "actionDate": "2026-07-15"
     },
     "updateDate": "2026-11-28",
     "sponsor": null,
     "democratCosponsors": 0,
-    "republicanCosponsors": 2
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "7148",
+    "type": "HR",
+    "title": "Consolidated Appropriations Act, 2026",
+    "latestAction": {
+      "text": "Became Public Law No: 119-75.",
+      "actionDate": "2026-02-03"
+    },
+    "updateDate": "2026-11-28",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -35,6 +49,34 @@
     "latestAction": {
       "text": "Placed on the Union Calendar, Calendar No. 775.",
       "actionDate": "2026-11-17"
+    },
+    "updateDate": "2026-11-28",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "9611",
+    "type": "HR",
+    "title": "Less Bureaucracy, Better Higher Education Act",
+    "latestAction": {
+      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+      "actionDate": "2026-07-15"
+    },
+    "updateDate": "2026-11-28",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "9609",
+    "type": "HR",
+    "title": "Less Bureaucracy, Better Student Aid Act",
+    "latestAction": {
+      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
+      "actionDate": "2026-07-15"
     },
     "updateDate": "2026-11-28",
     "sponsor": null,
@@ -54,48 +96,6 @@
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "9602",
-    "type": "HR",
-    "title": "Less Bureaucracy, Better International Foreign Gift Transparency Act",
-    "latestAction": {
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-      "actionDate": "2026-07-15"
-    },
-    "updateDate": "2026-11-28",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "4802",
-    "type": "S",
-    "title": "Hurricane Hunter Aircraft Recapitalization Act",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 723.",
-      "actionDate": "2026-11-20"
-    },
-    "updateDate": "2026-11-28",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 3
-  },
-  {
-    "congress": 119,
-    "number": "7148",
-    "type": "HR",
-    "title": "Consolidated Appropriations Act, 2026",
-    "latestAction": {
-      "text": "Became Public Law No: 119-75.",
-      "actionDate": "2026-02-03"
-    },
-    "updateDate": "2026-11-28",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -127,9 +127,9 @@
   },
   {
     "congress": 119,
-    "number": "9609",
+    "number": "9610",
     "type": "HR",
-    "title": "Less Bureaucracy, Better Student Aid Act",
+    "title": "Less Bureaucracy, Better K\u201312 Education Act",
     "latestAction": {
       "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
       "actionDate": "2026-07-15"
@@ -141,11 +141,11 @@
   },
   {
     "congress": 119,
-    "number": "9611",
+    "number": "9604",
     "type": "HR",
-    "title": "Less Bureaucracy, Better Higher Education Act",
+    "title": "Less Bureaucracy, Better Tribal Education Act",
     "latestAction": {
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
+      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 15.",
       "actionDate": "2026-07-15"
     },
     "updateDate": "2026-11-28",
@@ -183,31 +183,31 @@
   },
   {
     "congress": 119,
-    "number": "9604",
+    "number": "5525",
     "type": "HR",
-    "title": "Less Bureaucracy, Better Tribal Education Act",
+    "title": "Stop DC CAMERA Act",
     "latestAction": {
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 15.",
-      "actionDate": "2026-07-15"
+      "text": "Placed on the Union Calendar, Calendar No. 778.",
+      "actionDate": "2026-11-17"
     },
     "updateDate": "2026-11-28",
     "sponsor": null,
     "democratCosponsors": 0,
-    "republicanCosponsors": 1
+    "republicanCosponsors": 2
   },
   {
     "congress": 119,
-    "number": "9610",
-    "type": "HR",
-    "title": "Less Bureaucracy, Better K\u201312 Education Act",
+    "number": "4802",
+    "type": "S",
+    "title": "Hurricane Hunter Aircraft Recapitalization Act",
     "latestAction": {
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
-      "actionDate": "2026-07-15"
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 723.",
+      "actionDate": "2026-11-20"
     },
     "updateDate": "2026-11-28",
     "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
+    "democratCosponsors": 2,
+    "republicanCosponsors": 3
   },
   {
     "congress": 119,
