@@ -1,5 +1,41 @@
 [
   {
+    "bioguideId": "T000493",
+    "name": "Tedford, Mark",
+    "party": "Republican",
+    "state": "Oklahoma",
+    "district": 1,
+    "chamber": "House of Representatives",
+    "startYear": 2026
+  },
+  {
+    "bioguideId": "A000383",
+    "name": "Armstrong, Alan",
+    "party": "Republican",
+    "state": "Oklahoma",
+    "district": null,
+    "chamber": "Senate",
+    "startYear": 2026
+  },
+  {
+    "bioguideId": "H001082",
+    "name": "Hern, Kevin",
+    "party": "Republican",
+    "state": "Oklahoma",
+    "district": null,
+    "chamber": "Senate",
+    "startYear": 2018
+  },
+  {
+    "bioguideId": "M001244",
+    "name": "Moody, Ashley",
+    "party": "Republican",
+    "state": "Florida",
+    "district": null,
+    "chamber": "Senate",
+    "startYear": 2025
+  },
+  {
     "bioguideId": "M001246",
     "name": "Mejia, Analilia",
     "party": "Democratic",
@@ -49,15 +85,6 @@
     "name": "Moreno, Bernie",
     "party": "Republican",
     "state": "Ohio",
-    "district": null,
-    "chamber": "Senate",
-    "startYear": 2025
-  },
-  {
-    "bioguideId": "M001244",
-    "name": "Moody, Ashley",
-    "party": "Republican",
-    "state": "Florida",
     "district": null,
     "chamber": "Senate",
     "startYear": 2025
@@ -133,15 +160,6 @@
     "district": null,
     "chamber": "Senate",
     "startYear": 2017
-  },
-  {
-    "bioguideId": "A000383",
-    "name": "Armstrong, Alan",
-    "party": "Republican",
-    "state": "Oklahoma",
-    "district": null,
-    "chamber": "Senate",
-    "startYear": 2026
   },
   {
     "bioguideId": "A000382",
