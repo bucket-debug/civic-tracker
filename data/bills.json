@@ -1,350 +1,476 @@
 [
   {
     "congress": 119,
-    "number": "4",
-    "type": "SRES",
-    "title": "A resolution notifying the President of the United States of the election of a President pro tempore.",
+    "number": "9503",
+    "type": "HR",
+    "title": "Officer Leslie Coffelt U.S. Secret Service Police Act",
     "latestAction": {
-      "text": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S6; text: CR S6)",
-      "actionDate": "2025-01-03"
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2026-12-01"
     },
-    "updateDate": "2026-12-02",
+    "updateDate": "2026-12-03",
     "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
+    "democratCosponsors": 2,
+    "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "94",
-    "type": "SRES",
-    "title": "An original resolution authorizing expenditures by committees of the Senate for the periods March 1, 2025, through September 30, 2025, October 1, 2025, through September 30, 2026, and October 1, 2026, through February 28, 2027.",
-    "latestAction": {
-      "text": "Resolution agreed to in Senate without amendment by Unanimous Consent. (consideration: CR S1434; text: 02/25/2025 CR S1352-1358)",
-      "actionDate": "2025-02-27"
-    },
-    "updateDate": "2026-12-02",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1682",
+    "number": "2357",
     "type": "S",
-    "title": "Alex Gate Safety Act of 2026",
+    "title": "Young Fishermen\u2019s Development Program Reauthorization Act",
     "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 716.",
-      "actionDate": "2026-11-16"
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 351.",
+      "actionDate": "2026-03-11"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 3
+  },
+  {
+    "congress": 119,
+    "number": "1433",
+    "type": "S",
+    "title": "Northwest Straits Marine Conservation Initiative Reauthorization Act of 2026",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 172.",
+      "actionDate": "2025-09-29"
+    },
+    "updateDate": "2026-12-03",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "10259",
-    "type": "HR",
-    "title": "DHS Community Consultation Act of 2026",
+    "number": "1552",
+    "type": "S",
+    "title": "Living Donor Protection Act of 2025",
     "latestAction": {
-      "text": "Referred to the Subcommittee on Border Security and Enforcement.",
-      "actionDate": "2026-09-04"
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 352.",
+      "actionDate": "2026-03-11"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 14,
+    "republicanCosponsors": 5
+  },
+  {
+    "congress": 119,
+    "number": "5463",
+    "type": "S",
+    "title": "National American History and Founders Month Act",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on the Judiciary.",
+      "actionDate": "2026-09-23"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "1669",
+    "type": "HR",
+    "title": "To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "actionDate": "2026-12-01"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "4600",
+    "type": "S",
+    "title": "South China Sea Strategy Act of 2026",
+    "latestAction": {
+      "text": "Passed Senate with an amendment by Voice Vote. (text of amendment in the nature of a substitute: CR S5897)",
+      "actionDate": "2026-12-01"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "921",
+    "type": "S",
+    "title": "Tyler\u2019s Law",
+    "latestAction": {
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2026-11-30"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 7,
+    "republicanCosponsors": 6
+  },
+  {
+    "congress": 119,
+    "number": "185",
+    "type": "HR",
+    "title": "Epstein Files Transparency Act II",
+    "latestAction": {
+      "text": "Received in the Senate.",
+      "actionDate": "2026-12-01"
+    },
+    "updateDate": "2026-12-03",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "9381",
-    "type": "HR",
-    "title": "AWARE Act",
+    "number": "1678",
+    "type": "HRES",
+    "title": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
     "latestAction": {
-      "text": "Placed on the Union Calendar, Calendar No. 782.",
-      "actionDate": "2026-11-18"
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2026-12-01"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "9029",
+    "number": "1680",
+    "type": "HRES",
+    "title": "Electing a Member to certain standing committees of the House of Representatives.",
+    "latestAction": {
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2026-12-01"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "2332",
     "type": "HR",
-    "title": "Coal Cleanup Taxpayer Protection Act of 2026",
+    "title": "SHARE Act of 2026",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "actionDate": "2026-12-01"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 4,
+    "republicanCosponsors": 16
+  },
+  {
+    "congress": 119,
+    "number": "3100",
+    "type": "HR",
+    "title": "CHILD Act of 2026",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "actionDate": "2026-12-01"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 3
+  },
+  {
+    "congress": 119,
+    "number": "11090",
+    "type": "HR",
+    "title": "BLUE GLOBE Act",
+    "latestAction": {
+      "text": "Referred to the Committee on Natural Resources, and in addition to the Committees on Science, Space, and Technology, Transportation and Infrastructure, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11183",
+    "type": "HR",
+    "title": "Defense Innovation Act of 2026",
+    "latestAction": {
+      "text": "Referred to the House Committee on Armed Services.",
+      "actionDate": "2026-12-01"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "11179",
+    "type": "HR",
+    "title": "Affordable Energy Now Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Energy and Commerce.",
+      "actionDate": "2026-12-01"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11173",
+    "type": "HR",
+    "title": "Apollo Space Era Memorial Authorization Act",
     "latestAction": {
       "text": "Referred to the House Committee on Natural Resources.",
-      "actionDate": "2026-05-26"
+      "actionDate": "2026-12-01"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11171",
+    "type": "HR",
+    "title": "John Wayne Airport Preservation Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Transportation and Infrastructure.",
+      "actionDate": "2026-12-01"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11176",
+    "type": "HR",
+    "title": "Protect Infant Formula from Contamination Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Energy and Commerce.",
+      "actionDate": "2026-12-01"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5800",
+    "type": "S",
+    "title": "Prohibiting Detention of Youth Status Offenders Act of 2026",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on the Judiciary.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-12-03",
     "sponsor": null,
     "democratCosponsors": 2,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "967",
-    "type": "SRES",
-    "title": "A resolution honoring the life and legacy of Fiona the hippopotamus of the Cincinnati Zoo and Botanical Garden, and expressing the gratitude of the Senate to the staff of the Cincinnati Zoo for their extraordinary care and dedication.",
-    "latestAction": {
-      "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5835; text: CR S5843-5844)",
-      "actionDate": "2026-11-20"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "970",
-    "type": "SRES",
-    "title": "A resolution commending and congratulating Texas Southmost College for 100 years of service to the State of Texas and the United States.",
-    "latestAction": {
-      "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5847; text: CR S5844-5845)",
-      "actionDate": "2026-11-20"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "5663",
+    "number": "11172",
     "type": "HR",
-    "title": "ACPAC Modernization Act",
+    "title": "National Fire Apparatus Assessment Act",
     "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-      "actionDate": "2026-03-25"
+      "text": "Referred to the House Committee on Science, Space, and Technology.",
+      "actionDate": "2026-12-01"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
     "sponsor": null,
-    "democratCosponsors": 1,
+    "democratCosponsors": 0,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "5251",
+    "number": "5781",
     "type": "S",
-    "title": "ACPAC Modernization Act",
+    "title": "Locality Pay Fairness and Improvement Act",
     "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 730.",
-      "actionDate": "2026-11-20"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "10152",
-    "type": "HR",
-    "title": "Open-Source AI Leadership Act",
-    "latestAction": {
-      "text": "Ordered to be Reported by the Yeas and Nays: 26 - 21.",
-      "actionDate": "2026-09-16"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11097",
-    "type": "HR",
-    "title": "Protecting Northern California Water and Power Act",
-    "latestAction": {
-      "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
       "actionDate": "2026-11-19"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "877",
-    "type": "HRES",
-    "title": "Expressing support for the designation of \"Prematurity Awareness Month\".",
+    "number": "3639",
+    "type": "S",
+    "title": "Satellite and Telecommunications Streamlining Act",
     "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2025-11-17"
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 735.",
+      "actionDate": "2026-11-30"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
     "sponsor": null,
-    "democratCosponsors": 14,
-    "republicanCosponsors": 1
+    "democratCosponsors": 1,
+    "republicanCosponsors": 8
   },
   {
     "congress": 119,
-    "number": "1664",
-    "type": "HRES",
-    "title": "Expressing support for the designation of \"Prematurity Awareness Month\".",
+    "number": "11180",
+    "type": "HR",
+    "title": "Gertrudejane Holliday Stone Congressional Gold Medal Act",
     "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-11-17"
+      "text": "Referred to the House Committee on Financial Services.",
+      "actionDate": "2026-12-01"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
     "sponsor": null,
-    "democratCosponsors": 9,
+    "democratCosponsors": 3,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "9779",
+    "number": "11175",
     "type": "HR",
-    "title": "Hands Off Our Boca Chica Beach Act of 2026",
+    "title": "Federal Data Center Bill of Rights Act",
     "latestAction": {
-      "text": "Ordered to be Reported (Amended) by Unanimous Consent.",
-      "actionDate": "2026-11-18"
+      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-12-01"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "3168",
-    "type": "HR",
-    "title": "National Earthquake Hazards Reduction Program Reauthorization Act of 2025",
+    "number": "5803",
+    "type": "S",
+    "title": "Judicial Programming and Scientific Advisory Transparency Act",
     "latestAction": {
-      "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by Voice Vote.",
-      "actionDate": "2026-07-21"
+      "text": "Read twice and referred to the Committee on the Judiciary.",
+      "actionDate": "2026-11-19"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5813",
+    "type": "S",
+    "title": "Airline Passengers' Bill of Rights",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 5,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11177",
+    "type": "HR",
+    "title": "Increasing INA Oversight and Transparency Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2026-12-01"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5815",
+    "type": "S",
+    "title": "Election Infrastructure Security Act",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Rules and Administration.",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "4573",
+    "type": "S",
+    "title": "Regional Great Lakes Partnership Act of 2026",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 736.",
+      "actionDate": "2026-11-30"
+    },
+    "updateDate": "2026-12-03",
     "sponsor": null,
     "democratCosponsors": 3,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "2785",
-    "type": "HR",
-    "title": "New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act",
+    "number": "5188",
+    "type": "S",
+    "title": "Muhammad Ali American Boxing Revival Act of 2026",
     "latestAction": {
-      "text": "Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.",
-      "actionDate": "2026-11-18"
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 740.",
+      "actionDate": "2026-11-30"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "11138",
+    "number": "2347",
     "type": "HR",
-    "title": "Social Security Administration Processing Claims Improvement Act of 2026",
+    "title": "Bipartisan American Affordability and Jobs Act of 2026",
     "latestAction": {
-      "text": "Referred to the House Committee on Ways and Means.",
-      "actionDate": "2026-11-20"
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2026-12-01"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
     "sponsor": null,
     "democratCosponsors": 2,
-    "republicanCosponsors": 0
+    "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "5663",
+    "number": "3467",
     "type": "S",
-    "title": "PROOF Act",
+    "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
     "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 732.",
-      "actionDate": "2026-11-20"
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 742.",
+      "actionDate": "2026-12-01"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
     "sponsor": null,
     "democratCosponsors": 0,
-    "republicanCosponsors": 0
+    "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "3954",
-    "type": "S",
-    "title": "No Lifeline for Dead People Act",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 733.",
-      "actionDate": "2026-11-20"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "10117",
+    "number": "11174",
     "type": "HR",
-    "title": "GATOR Act of 2026",
+    "title": "To prohibit lobbyists from investing in publicly traded companies represented by the lobbyist, and for other purposes.",
     "latestAction": {
-      "text": "Subcommittee Hearings Held",
-      "actionDate": "2026-09-16"
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2026-12-01"
     },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11054",
-    "type": "HR",
-    "title": "Know Your Body Act",
-    "latestAction": {
-      "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-11-17"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 5,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "3741",
-    "type": "S",
-    "title": "Biosecurity Modernization and Innovation Act of 2026",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 728.",
-      "actionDate": "2026-11-20"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 5,
-    "republicanCosponsors": 4
-  },
-  {
-    "congress": 119,
-    "number": "11080",
-    "type": "HR",
-    "title": "DHS Body-Worn Camera and Dashboard Camera Accountability Act",
-    "latestAction": {
-      "text": "Referred to the Committee on Homeland Security, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-11-19"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 6,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "69",
-    "type": "S",
-    "title": "COLLUDE Act",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 724.",
-      "actionDate": "2026-11-20"
-    },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
@@ -358,206 +484,10 @@
       "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 738.",
       "actionDate": "2026-11-30"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "11060",
-    "type": "HR",
-    "title": "Pardon Accountability and Victim Protection Act",
-    "latestAction": {
-      "text": "Sponsor introductory remarks on measure. (CR H6339-6340)",
-      "actionDate": "2026-11-30"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11093",
-    "type": "HR",
-    "title": "Fire Investigators Recognition Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2026-11-19"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
-    "number": "11072",
-    "type": "HR",
-    "title": "Forest Bioeconomy Act",
-    "latestAction": {
-      "text": "Referred to the Committee on Agriculture, and in addition to the Committees on Science, Space, and Technology, and the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-11-18"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "2598",
-    "type": "S",
-    "title": "Forest Bioeconomy Act",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
-      "actionDate": "2025-07-31"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
-    "number": "11136",
-    "type": "HR",
-    "title": "Protecting Miranda Rights for Kids Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2026-11-20"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11098",
-    "type": "HR",
-    "title": "Connecting Youth to Jobs Act",
-    "latestAction": {
-      "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-11-19"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 6,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11077",
-    "type": "HR",
-    "title": "Healthy Lungs for Heroes Act",
-    "latestAction": {
-      "text": "Referred to the Committee on Agriculture, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-11-18"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "5439",
-    "type": "S",
-    "title": "A bill to direct the Secretary of Agriculture to improve safety standards for wildland firefighters.",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
-      "actionDate": "2026-09-17"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11135",
-    "type": "HR",
-    "title": "Eliminating Debtor\u2019s Prison for Kids Act of 2026",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2026-11-20"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "4850",
-    "type": "S",
-    "title": "Diversity Jurisdiction Inflation Adjustment Act",
-    "latestAction": {
-      "text": "At the conclusion of debate, the chair put the question on the motion to suspend the rules. Ms. Lee (FL) objected to the vote on the grounds that a quorum was not present. Further proceedings on the motion were postponed. The point of no quorum was considered as withdrawn.",
-      "actionDate": "2026-11-30"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 3,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "11134",
-    "type": "HR",
-    "title": "Community-Based Gang Intervention Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Education and Workforce.",
-      "actionDate": "2026-11-20"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "4631",
-    "type": "S",
-    "title": "Expanding Whistleblower Protections for Contractors Act of 2026",
-    "latestAction": {
-      "text": "At the conclusion of debate, the chair put the question on the motion to suspend the rules. Mr. Grothman objected to the vote on the grounds that a quorum was not present. Further proceedings on the motion were postponed. The point of no quorum was considered as withdrawn.",
-      "actionDate": "2026-11-30"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "11131",
-    "type": "HR",
-    "title": "Lorenzo Salgado Araujo Construction Injury Prevention Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Education and Workforce.",
-      "actionDate": "2026-11-20"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 4,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "3100",
-    "type": "HR",
-    "title": "CHILD Act of 2026",
-    "latestAction": {
-      "text": "Motion to reconsider laid on the table Agreed to without objection.",
-      "actionDate": "2026-11-30"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 3
   },
   {
     "congress": 119,
@@ -568,135 +498,205 @@
       "text": "Motion to reconsider laid on the table Agreed to without objection.",
       "actionDate": "2026-11-30"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
     "sponsor": null,
     "democratCosponsors": 8,
     "republicanCosponsors": 5
   },
   {
     "congress": 119,
-    "number": "4394",
+    "number": "5171",
     "type": "S",
-    "title": "Promoting Police Leadership Act",
+    "title": "Children's Artificial Intelligence Toy Safety Act of 2026",
     "latestAction": {
-      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 737.",
       "actionDate": "2026-11-30"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
     "sponsor": null,
-    "democratCosponsors": 9,
-    "republicanCosponsors": 5
-  },
-  {
-    "congress": 119,
-    "number": "3296",
-    "type": "S",
-    "title": "Improving Access to Workers\u2019 Compensation for Injured Federal Workers Act of 2025",
-    "latestAction": {
-      "text": "Motion to reconsider laid on the table Agreed to without objection.",
-      "actionDate": "2026-11-30"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 8,
+    "democratCosponsors": 1,
     "republicanCosponsors": 2
   },
   {
     "congress": 119,
-    "number": "2332",
-    "type": "HR",
-    "title": "SHARE Act of 2026",
+    "number": "5239",
+    "type": "S",
+    "title": "American Glove Act of 2026",
     "latestAction": {
-      "text": "Motion to reconsider laid on the table Agreed to without objection.",
-      "actionDate": "2026-11-30"
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 743.",
+      "actionDate": "2026-12-01"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
     "sponsor": null,
-    "democratCosponsors": 4,
-    "republicanCosponsors": 16
-  },
-  {
-    "congress": 119,
-    "number": "2300",
-    "type": "HR",
-    "title": "To ensure national uniformity with respect to certain requirements relating to preterm infant formula, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2025-03-24"
-    },
-    "updateDate": "2026-12-01",
-    "sponsor": null,
-    "democratCosponsors": 1,
+    "democratCosponsors": 0,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "4940",
-    "type": "S",
-    "title": "Specialized Infant Formula Protection Act",
+    "number": "972",
+    "type": "SRES",
+    "title": "A resolution designating November 2026 as \"American Diabetes Month\".",
     "latestAction": {
-      "text": "Read twice and referred to the Committee on the Judiciary.",
-      "actionDate": "2026-06-24"
+      "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5859)",
+      "actionDate": "2026-11-30"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "221",
+    "type": "SJRES",
+    "title": "A joint resolution providing for congressional disapproval of the agreement for civilian nuclear cooperation between the United States and the Kingdom of Saudi Arabia pursuant to section 123 of the Atomic Energy Act of 1954.",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 739.",
+      "actionDate": "2026-11-30"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "974",
+    "type": "SRES",
+    "title": "A resolution designating November 29, 2026, as \"Drive Safer Sunday\".",
+    "latestAction": {
+      "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5859)",
+      "actionDate": "2026-11-30"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "8409",
+    "type": "HR",
+    "title": "Post-Disaster Protection Act",
+    "latestAction": {
+      "text": "Ordered to be Reported by Voice Vote.",
+      "actionDate": "2026-09-15"
+    },
+    "updateDate": "2026-12-03",
+    "sponsor": null,
+    "democratCosponsors": 6,
+    "republicanCosponsors": 11
+  },
+  {
+    "congress": 119,
+    "number": "11056",
+    "type": "HR",
+    "title": "POWER Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2026-11-18"
+    },
+    "updateDate": "2026-12-02",
+    "sponsor": null,
+    "democratCosponsors": 20,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "10999",
+    "type": "HR",
+    "title": "Keeping Rural America Safe Act",
+    "latestAction": {
+      "text": "Referred to the Committee on Agriculture, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-11-11"
+    },
+    "updateDate": "2026-12-02",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "9969",
-    "type": "HR",
-    "title": "Baby Brent\u2019s Bill",
+    "number": "5526",
+    "type": "S",
+    "title": "Agricultural Act of 2026",
     "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-07-27"
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 683.",
+      "actionDate": "2026-09-24"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-02",
     "sponsor": null,
-    "democratCosponsors": 2,
+    "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "4569",
+    "number": "7567",
     "type": "HR",
-    "title": "Supporting Premature Infant Nutrition Act of 2025",
+    "title": "Farm, Food, and National Security Act of 2026",
     "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2025-07-21"
+      "text": "Received in the Senate.",
+      "actionDate": "2026-05-19"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-02",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5706",
+    "type": "S",
+    "title": "Fossil Free Finance Act of 2026",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2026-11-10"
+    },
+    "updateDate": "2026-12-02",
     "sponsor": null,
     "democratCosponsors": 3,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "1669",
+    "number": "10746",
     "type": "HR",
-    "title": "To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.",
+    "title": "Fossil Free Finance Act of 2026",
     "latestAction": {
-      "text": "Motion to reconsider laid on the table Agreed to without objection.",
-      "actionDate": "2026-11-30"
+      "text": "Referred to the House Committee on Financial Services.",
+      "actionDate": "2026-10-05"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-02",
     "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
+    "democratCosponsors": 2,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "494",
-    "type": "S",
-    "title": "National Plan for Epilepsy Act",
+    "number": "10993",
+    "type": "HR",
+    "title": "Solid Waste Management Improvement Act",
     "latestAction": {
-      "text": "Motion to reconsider laid on the table Agreed to without objection.",
-      "actionDate": "2026-11-30"
+      "text": "Referred to the House Committee on Agriculture.",
+      "actionDate": "2026-11-11"
     },
-    "updateDate": "2026-12-01",
+    "updateDate": "2026-12-02",
     "sponsor": null,
-    "democratCosponsors": 14,
-    "republicanCosponsors": 6
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5708",
+    "type": "S",
+    "title": "Master Sergeant Roy P. Benavidez VA Clinic Act of 2026",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Veterans' Affairs.",
+      "actionDate": "2026-11-10"
+    },
+    "updateDate": "2026-12-02",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
   }
 ]
