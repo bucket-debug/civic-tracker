@@ -1,76 +1,6 @@
 [
   {
     "congress": 119,
-    "number": "730",
-    "type": "HRES",
-    "title": "Providing for consideration of the joint resolution (H.J.Res.4) proposing an amendment to the Constitution of the United States to provide that debate upon legislation pending before the Senate may not be brought to a close without the concurrence of a minimum of three-fifths of the Senators.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Rules.",
-      "actionDate": "2025-09-17"
-    },
-    "updateDate": "2026-12-05",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "3633",
-    "type": "HR",
-    "title": "Digital Asset Market Clarity Act",
-    "latestAction": {
-      "text": "Motion by Senator Tillis to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 234) entered in Senate.",
-      "actionDate": "2026-09-15"
-    },
-    "updateDate": "2026-12-05",
-    "sponsor": null,
-    "democratCosponsors": 6,
-    "republicanCosponsors": 14
-  },
-  {
-    "congress": 119,
-    "number": "574",
-    "type": "HRES",
-    "title": "A resolution expressing support for the designation of a \"Faith and Defiance Day,\" honoring the victims of the July 13th, 2024 shooting, condemning political violence, and acknowledging the positive impact President Donald J. Trump has had on America.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Oversight and Government Reform.",
-      "actionDate": "2025-07-10"
-    },
-    "updateDate": "2026-12-05",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2032",
-    "type": "HR",
-    "title": "BITCOIN Act of 2025",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2025-03-11"
-    },
-    "updateDate": "2026-12-05",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 9
-  },
-  {
-    "congress": 119,
-    "number": "8957",
-    "type": "HR",
-    "title": "American Reserve Modernization Act of 2026",
-    "latestAction": {
-      "text": "Placed on the Union Calendar, Calendar No. 789.",
-      "actionDate": "2026-11-24"
-    },
-    "updateDate": "2026-12-05",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 19
-  },
-  {
-    "congress": 119,
     "number": "8597",
     "type": "HR",
     "title": "Air Traffic Situational Awareness Enhancement Act",
@@ -78,10 +8,24 @@
       "text": "Ordered to be Reported (Amended) by Voice Vote.",
       "actionDate": "2026-09-15"
     },
-    "updateDate": "2026-12-05",
+    "updateDate": "2026-12-06",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "3929",
+    "type": "S",
+    "title": "Air Traffic Situational Awareness Enhancement Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 752.",
+      "actionDate": "2026-12-03"
+    },
+    "updateDate": "2026-12-06",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 1
   },
   {
     "congress": 119,
@@ -99,26 +43,26 @@
   },
   {
     "congress": 119,
-    "number": "3929",
-    "type": "S",
-    "title": "Air Traffic Situational Awareness Enhancement Act",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 752.",
-      "actionDate": "2026-12-03"
-    },
-    "updateDate": "2026-12-05",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
     "number": "851",
     "type": "HRES",
     "title": "Expressing support for the designation of October 2025 as \"National Foster Youth Voice Month\".",
     "latestAction": {
       "text": "Referred to the House Committee on Education and Workforce.",
       "actionDate": "2025-10-31"
+    },
+    "updateDate": "2026-12-05",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "574",
+    "type": "HRES",
+    "title": "A resolution expressing support for the designation of a \"Faith and Defiance Day,\" honoring the victims of the July 13th, 2024 shooting, condemning political violence, and acknowledging the positive impact President Donald J. Trump has had on America.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Oversight and Government Reform.",
+      "actionDate": "2025-07-10"
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
@@ -141,6 +85,20 @@
   },
   {
     "congress": 119,
+    "number": "730",
+    "type": "HRES",
+    "title": "Providing for consideration of the joint resolution (H.J.Res.4) proposing an amendment to the Constitution of the United States to provide that debate upon legislation pending before the Senate may not be brought to a close without the concurrence of a minimum of three-fifths of the Senators.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Rules.",
+      "actionDate": "2025-09-17"
+    },
+    "updateDate": "2026-12-05",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
     "number": "1505",
     "type": "HRES",
     "title": "Recommending that the House of Representatives find Hector Roos in contempt of Congress for refusal to comply with subpoenas duly issued by the Committee on Ethics.",
@@ -152,6 +110,48 @@
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "2032",
+    "type": "HR",
+    "title": "BITCOIN Act of 2025",
+    "latestAction": {
+      "text": "Referred to the House Committee on Financial Services.",
+      "actionDate": "2025-03-11"
+    },
+    "updateDate": "2026-12-05",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "8957",
+    "type": "HR",
+    "title": "American Reserve Modernization Act of 2026",
+    "latestAction": {
+      "text": "Placed on the Union Calendar, Calendar No. 789.",
+      "actionDate": "2026-11-24"
+    },
+    "updateDate": "2026-12-05",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "3633",
+    "type": "HR",
+    "title": "Digital Asset Market Clarity Act",
+    "latestAction": {
+      "text": "Motion by Senator Tillis to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 234) entered in Senate.",
+      "actionDate": "2026-09-15"
+    },
+    "updateDate": "2026-12-05",
+    "sponsor": null,
+    "democratCosponsors": 6,
+    "republicanCosponsors": 14
   },
   {
     "congress": 119,
@@ -206,8 +206,8 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 7,
-    "republicanCosponsors": 2
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -262,7 +262,7 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 1,
+    "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
@@ -276,8 +276,8 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 1
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -290,8 +290,8 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 1
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -304,8 +304,8 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 1
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -318,8 +318,8 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 1
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -332,8 +332,8 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 1
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -360,8 +360,8 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 1
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -374,8 +374,8 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 2
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -389,7 +389,7 @@
     "updateDate": "2026-12-05",
     "sponsor": null,
     "democratCosponsors": 0,
-    "republicanCosponsors": 1
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -402,7 +402,7 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 1,
+    "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
@@ -472,8 +472,8 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 9,
-    "republicanCosponsors": 11
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -500,7 +500,7 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 12,
+    "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
@@ -528,7 +528,7 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 20,
+    "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
@@ -542,8 +542,8 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 12,
-    "republicanCosponsors": 8
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -556,7 +556,7 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 7,
+    "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
@@ -570,8 +570,8 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 19,
-    "republicanCosponsors": 1
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -598,7 +598,7 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 20,
+    "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
@@ -612,8 +612,8 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 13,
-    "republicanCosponsors": 7
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -626,8 +626,8 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 11,
-    "republicanCosponsors": 9
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -654,8 +654,8 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 5,
-    "republicanCosponsors": 6
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -668,7 +668,7 @@
     },
     "updateDate": "2026-12-05",
     "sponsor": null,
-    "democratCosponsors": 1,
+    "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
