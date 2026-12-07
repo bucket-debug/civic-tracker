@@ -1,5 +1,14 @@
 [
   {
+    "bioguideId": "T000493",
+    "name": "Tedford, Mark",
+    "party": "Republican",
+    "state": "Oklahoma",
+    "district": 1,
+    "chamber": "House of Representatives",
+    "startYear": 2026
+  },
+  {
     "bioguideId": "H001082",
     "name": "Hern, Kevin",
     "party": "Republican",
@@ -493,15 +502,6 @@
     "district": 37,
     "chamber": "House of Representatives",
     "startYear": 1995
-  },
-  {
-    "bioguideId": "T000493",
-    "name": "Tedford, Mark",
-    "party": "Republican",
-    "state": "Oklahoma",
-    "district": 1,
-    "chamber": "House of Representatives",
-    "startYear": 2026
   },
   {
     "bioguideId": "M001245",
