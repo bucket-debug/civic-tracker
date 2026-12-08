@@ -1,20 +1,6 @@
 [
   {
     "congress": 119,
-    "number": "2400",
-    "type": "HR",
-    "title": "Pit River Land Transfer Act of 2026",
-    "latestAction": {
-      "text": "Became Public Law No: 119-151.",
-      "actionDate": "2026-12-02"
-    },
-    "updateDate": "2026-12-07",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
     "number": "3620",
     "type": "HR",
     "title": "Southcentral Foundation Land Transfer Act of 2025",
@@ -22,7 +8,21 @@
       "text": "Became Public Law No: 119-130.",
       "actionDate": "2026-10-20"
     },
-    "updateDate": "2026-12-07",
+    "updateDate": "2026-12-08",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "2400",
+    "type": "HR",
+    "title": "Pit River Land Transfer Act of 2026",
+    "latestAction": {
+      "text": "Became Public Law No: 119-151.",
+      "actionDate": "2026-12-02"
+    },
+    "updateDate": "2026-12-08",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
