@@ -1,70 +1,616 @@
 [
   {
     "congress": 119,
-    "number": "1689",
-    "type": "HRES",
-    "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 1520, with an amendment.",
+    "number": "11160",
+    "type": "HR",
+    "title": "DEATH BETS Act",
     "latestAction": {
-      "text": "Motion to reconsider laid on the table Agreed to without objection.",
-      "actionDate": "2026-12-09"
+      "text": "Referred to the House Committee on Agriculture.",
+      "actionDate": "2026-11-24"
     },
-    "updateDate": "2026-12-10",
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "4035",
+    "type": "S",
+    "title": "DEATH BETS Act",
+    "latestAction": {
+      "text": "Held at the desk.",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "11321",
+    "type": "HR",
+    "title": "Health Care Extenders and Improvement Act",
+    "latestAction": {
+      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, Education and Workforce, the Budget, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-12-10"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 3,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "4624",
+    "type": "HR",
+    "title": "Muhammad Ali American Boxing Revival Act of 2026",
+    "latestAction": {
+      "text": "Became Public Law No: 119-162.",
+      "actionDate": "2026-12-10"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 8,
+    "republicanCosponsors": 5
+  },
+  {
+    "congress": 119,
+    "number": "5757",
+    "type": "S",
+    "title": "FCRA Liability Harmonization Act",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2026-11-18"
+    },
+    "updateDate": "2026-12-11",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "11270",
+    "number": "5775",
+    "type": "HR",
+    "title": "FCRA Liability Harmonization Act",
+    "latestAction": {
+      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 27 - 23.",
+      "actionDate": "2026-06-30"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 7
+  },
+  {
+    "congress": 119,
+    "number": "11091",
+    "type": "HR",
+    "title": "To improve nutrition assistance for people experiencing homelessness, and for other purposes.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Agriculture.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 20,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11195",
+    "type": "HR",
+    "title": "Natural Colors Research Coordination Act",
+    "latestAction": {
+      "text": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committees on Agriculture, Armed Services, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-12-02"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "7567",
     "type": "HR",
     "title": "Farm, Food, and National Security Act of 2026",
     "latestAction": {
-      "text": "Rules Committee Resolution H. Res. 1693 Reported to House. Rule provides for consideration of H.R. 11270 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments.",
-      "actionDate": "2026-12-09"
+      "text": "Received in the Senate.",
+      "actionDate": "2026-05-19"
     },
-    "updateDate": "2026-12-10",
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11057",
+    "type": "HR",
+    "title": "Student Food Security Act of 2026",
+    "latestAction": {
+      "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-11-18"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 11,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5768",
+    "type": "S",
+    "title": "Student Food Security Act of 2026",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "actionDate": "2026-11-18"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 7,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11134",
+    "type": "HR",
+    "title": "Community-Based Gang Intervention Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Education and Workforce.",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5806",
+    "type": "S",
+    "title": "Community-Based Gang Intervention Act",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on the Judiciary.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5815",
+    "type": "S",
+    "title": "Election Infrastructure Security Act",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Rules and Administration.",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "5789",
+    "type": "S",
+    "title": "Sunlight on SuperPACs Act of 2026",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Rules and Administration.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11049",
+    "type": "HR",
+    "title": "Government by the People Act",
+    "latestAction": {
+      "text": "Referred to the Committee on House Administration, and in addition to the Committees on the Judiciary, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-11-17"
+    },
+    "updateDate": "2026-12-11",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "11245",
-    "type": "HR",
-    "title": "Foreign Intelligence Accountability Act",
+    "number": "5776",
+    "type": "S",
+    "title": "Parental Bereavement Leave Expansion Act of 2026",
     "latestAction": {
-      "text": "Rules Committee Resolution H. Res. 1691 Reported to House. Rule provides for consideration of H.R. 11244 and H.R. 11245. The resolution provides for consideration of H.R. 11244 and H.R. 11245 under a closed rule with one hour of general debate and one motion to recommit.",
-      "actionDate": "2026-12-09"
+      "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "actionDate": "2026-11-19"
     },
-    "updateDate": "2026-12-10",
+    "updateDate": "2026-12-11",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "1692",
+    "number": "1686",
     "type": "HRES",
-    "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+    "title": "Expressing support for the observance of December 4th as \"Senior Scam Prevention Day\".",
     "latestAction": {
-      "text": "Placed on the House Calendar, Calendar No. 102.",
-      "actionDate": "2026-12-09"
+      "text": "Referred to the House Committee on Education and Workforce.",
+      "actionDate": "2026-12-04"
     },
-    "updateDate": "2026-12-10",
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "5239",
+    "type": "S",
+    "title": "American Glove Act of 2026",
+    "latestAction": {
+      "text": "Held at the desk.",
+      "actionDate": "2026-12-10"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "11217",
+    "type": "HR",
+    "title": "Alex Gate Safety Act of 2026",
+    "latestAction": {
+      "text": "Referred to the House Committee on Energy and Commerce.",
+      "actionDate": "2026-12-03"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "1682",
+    "type": "S",
+    "title": "Alex Gate Safety Act of 2026",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 716.",
+      "actionDate": "2026-11-16"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5827",
+    "type": "S",
+    "title": "A bill to prohibit data brokers from selling geolocation information on Department of Defense locations.",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "actionDate": "2026-11-30"
+    },
+    "updateDate": "2026-12-11",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "11244",
+    "number": "11128",
     "type": "HR",
-    "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+    "title": "PASS Act of 2026",
     "latestAction": {
-      "text": "Rules Committee Resolution H. Res. 1691 Reported to House. Rule provides for consideration of H.R. 11244 and H.R. 11245. The resolution provides for consideration of H.R. 11244 and H.R. 11245 under a closed rule with one hour of general debate and one motion to recommit.",
+      "text": "Referred to the House Committee on Energy and Commerce.",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "1051",
+    "type": "S",
+    "title": "Historic Greenwood District\u2014Black Wall Street National Monument Establishment Act",
+    "latestAction": {
+      "text": "Message on Senate action sent to the House.",
+      "actionDate": "2026-12-10"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11139",
+    "type": "HR",
+    "title": "Consumer Advocacy and Protection Act of 2026",
+    "latestAction": {
+      "text": "Referred to the House Committee on Energy and Commerce.",
+      "actionDate": "2026-11-20"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 4,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5281",
+    "type": "S",
+    "title": "Consumer Advocacy and Protection Act of 2026",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "actionDate": "2026-08-06"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 4,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11088",
+    "type": "HR",
+    "title": "No Lead in Toys Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Energy and Commerce.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "4932",
+    "type": "S",
+    "title": "No Lead in Toys Act",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "actionDate": "2026-06-24"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "5766",
+    "type": "S",
+    "title": "Stealth Bot Prohibition Act",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "actionDate": "2026-11-18"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "11075",
+    "type": "HR",
+    "title": "No Secret Deals Act of 2026",
+    "latestAction": {
+      "text": "Sponsor introductory remarks on measure. (CR H6299)",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5720",
+    "type": "S",
+    "title": "Ending Forced Arbitration of Children Online Act of 2026",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on the Judiciary.",
+      "actionDate": "2026-11-16"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "973",
+    "type": "HR",
+    "title": "Setting Consumer Standards for Lithium-Ion Batteries Act",
+    "latestAction": {
+      "text": "Became Public Law No: 119-156.",
       "actionDate": "2026-12-09"
     },
-    "updateDate": "2026-12-10",
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 16,
+    "republicanCosponsors": 4
+  },
+  {
+    "congress": 119,
+    "number": "389",
+    "type": "S",
+    "title": "Setting Consumer Standards for Lithium-Ion Batteries Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 133.",
+      "actionDate": "2025-07-29"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 3
+  },
+  {
+    "congress": 119,
+    "number": "7613",
+    "type": "HR",
+    "title": "ROTOR Act",
+    "latestAction": {
+      "text": "Message on Senate action sent to the House.",
+      "actionDate": "2026-12-10"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 7,
+    "republicanCosponsors": 13
+  },
+  {
+    "congress": 119,
+    "number": "11215",
+    "type": "HR",
+    "title": "School Hunger Elimination Act of 2026",
+    "latestAction": {
+      "text": "Referred to the House Committee on Education and Workforce.",
+      "actionDate": "2026-12-03"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 6,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "2290",
+    "type": "HR",
+    "title": "World War II Women's Memorial Location Act",
+    "latestAction": {
+      "text": "Message on Senate action sent to the House.",
+      "actionDate": "2026-12-10"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 15,
+    "republicanCosponsors": 5
+  },
+  {
+    "congress": 119,
+    "number": "11165",
+    "type": "HR",
+    "title": "To amend the Egg Products Inspection Act to protect the sale by small farms and use of ungraded shell eggs that are clean, sound, and clearly labeled, and for other purposes.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Agriculture.",
+      "actionDate": "2026-11-27"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "5808",
+    "type": "S",
+    "title": "RESTORE Act of 2026",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 8,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5223",
+    "type": "HR",
+    "title": "RESTORE Act of 2025",
+    "latestAction": {
+      "text": "Referred to the Subcommittee on Nutrition and Foreign Agriculture.",
+      "actionDate": "2025-12-05"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 9,
+    "republicanCosponsors": 3
+  },
+  {
+    "congress": 119,
+    "number": "11105",
+    "type": "HR",
+    "title": "NO DASH Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Agriculture.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11103",
+    "type": "HR",
+    "title": "Kosher Food Access Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Agriculture.",
+      "actionDate": "2026-11-19"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "128",
+    "type": "HCONRES",
+    "title": "Providing for corrections in the enrollment of H.R. 1520.",
+    "latestAction": {
+      "text": "Received in the Senate.",
+      "actionDate": "2026-12-10"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "126",
+    "type": "HCONRES",
+    "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
+    "latestAction": {
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2026-12-10"
+    },
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "1693",
+    "type": "HRES",
+    "title": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+    "latestAction": {
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2026-12-10"
+    },
+    "updateDate": "2026-12-11",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
@@ -75,628 +621,82 @@
     "type": "HRES",
     "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
     "latestAction": {
-      "text": "Placed on the House Calendar, Calendar No. 101.",
-      "actionDate": "2026-12-09"
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2026-12-10"
     },
-    "updateDate": "2026-12-10",
+    "updateDate": "2026-12-11",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "8800",
-    "type": "HR",
-    "title": "National Defense Authorization Act for Fiscal Year 2027",
-    "latestAction": {
-      "text": "Received in the Senate.",
-      "actionDate": "2026-09-14"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "4668",
-    "type": "S",
-    "title": "Protect College Sports Act of 2026",
-    "latestAction": {
-      "text": "Rules Committee Resolution H. Res. 1692 Reported to House. Rule provides for consideration of S. 4668 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 5,
-    "republicanCosponsors": 4
-  },
-  {
-    "congress": 119,
-    "number": "1693",
+    "number": "1692",
     "type": "HRES",
-    "title": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+    "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
     "latestAction": {
-      "text": "Placed on the House Calendar, Calendar No. 103.",
-      "actionDate": "2026-12-09"
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2026-12-10"
     },
-    "updateDate": "2026-12-10",
+    "updateDate": "2026-12-11",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "1451",
+    "number": "3732",
     "type": "HR",
-    "title": "Quapaw Tribal Settlement Act of 2025",
+    "title": "BARK Act of 2025",
     "latestAction": {
-      "text": "Subcommittee Hearings Held",
-      "actionDate": "2025-04-30"
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2025-06-04"
     },
-    "updateDate": "2026-12-10",
+    "updateDate": "2026-12-11",
     "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
+    "democratCosponsors": 8,
+    "republicanCosponsors": 8
   },
   {
     "congress": 119,
-    "number": "2871",
+    "number": "4167",
     "type": "S",
-    "title": "Pit River Land Transfer Act of 2025",
+    "title": "HBCU Research Capacity Act",
     "latestAction": {
-      "text": "Committee on Indian Affairs. Hearings held.",
-      "actionDate": "2026-06-03"
+      "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6152; text: CR S6152)",
+      "actionDate": "2026-12-10"
     },
-    "updateDate": "2026-12-10",
+    "updateDate": "2026-12-11",
+    "sponsor": null,
+    "democratCosponsors": 3,
+    "republicanCosponsors": 3
+  },
+  {
+    "congress": 119,
+    "number": "5171",
+    "type": "S",
+    "title": "Children's Artificial Intelligence Toy Safety Act of 2026",
+    "latestAction": {
+      "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6151-6152; text: CR S6151-6152)",
+      "actionDate": "2026-12-10"
+    },
+    "updateDate": "2026-12-11",
     "sponsor": null,
     "democratCosponsors": 1,
-    "republicanCosponsors": 0
+    "republicanCosponsors": 2
   },
   {
     "congress": 119,
-    "number": "2389",
-    "type": "HR",
-    "title": "Quinault Indian Nation Land Transfer Act",
+    "number": "4573",
+    "type": "S",
+    "title": "Regional Great Lakes Partnership Act of 2026",
     "latestAction": {
-      "text": "Committee on Indian Affairs. Hearings held.",
-      "actionDate": "2026-06-03"
+      "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6151; text of amendment in the nature of a substitute: CR S6151)",
+      "actionDate": "2026-12-10"
     },
-    "updateDate": "2026-12-10",
+    "updateDate": "2026-12-11",
     "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2400",
-    "type": "HR",
-    "title": "Pit River Land Transfer Act of 2026",
-    "latestAction": {
-      "text": "Star Print ordered on report 119-147.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2302",
-    "type": "HR",
-    "title": "Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
-    "latestAction": {
-      "text": "Became Public Law No: 119-150.",
-      "actionDate": "2026-12-02"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11289",
-    "type": "HR",
-    "title": "To prohibit activities of the Export-Import Bank of the United States in Burma.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11299",
-    "type": "HR",
-    "title": "To amend title 28, United States Code, to repeal the residency requirement for circuit judges, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11293",
-    "type": "HR",
-    "title": "EXIM Sanctions Risk Mitigation Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11295",
-    "type": "HR",
-    "title": "To extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Natural Resources.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11302",
-    "type": "HR",
-    "title": "To amend title XVIII of the Social Security Act to set a limit on cost-sharing for certain anticancer drugs under part D of the Medicare program.",
-    "latestAction": {
-      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11271",
-    "type": "HR",
-    "title": "EXIM Regional Export Finance Centers Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11296",
-    "type": "HR",
-    "title": "To amend title 18, United States Code, to extend Federal criminal protections to tribal law enforcement officers, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11314",
-    "type": "HR",
-    "title": "To amend the Small Business Act to include certain reporting requirements relating to small business technical advisers assigned to certain offices, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Small Business.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11285",
-    "type": "HR",
-    "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include quantum and semiconductor technologies, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11287",
-    "type": "HR",
-    "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include nuclear technologies, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11290",
-    "type": "HR",
-    "title": "To tighten requirements for the temporary board procedures of the Export-Import Bank of the United States, to mandate that the Bank have a bipartisan board, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11279",
-    "type": "HR",
-    "title": "To affirm that the Export-Import Bank of the United States may provide financing for dual-use goods and services.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11303",
-    "type": "HR",
-    "title": "Medicare Coverage Determination Improvement Act",
-    "latestAction": {
-      "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11305",
-    "type": "HR",
-    "title": "To require the Director of National Intelligence to establish a pilot program to assess the feasibility and advisability of facilitating the secure sharing or exchange of threat information with certain United States developers, deployers, and operators of artificial intelligence models and critical enabling infrastructure, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Permanent Select Committee on Intelligence.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11304",
-    "type": "HR",
-    "title": "To amend title XVIII of the Social Security Act to exclude certain home ventilators from the durable medical equipment competitive acquisition program under Medicare.",
-    "latestAction": {
-      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11274",
-    "type": "HR",
-    "title": "To mandate annual congressional testimony by the President of the Export-Import Bank of the United States.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11292",
-    "type": "HR",
-    "title": "To provide for the establishment of a U.S.-Tanzania Transportation and Trade Partnership.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Ways and Means.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11308",
-    "type": "HR",
-    "title": "To require the Comptroller General of the United States to conduct a study and determine the impacts of the event certification process and the amount of time allowed for such process under the Terrorism Risk Insurance Act of 2002 on the claims payment process for losses incurred by policyholders, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11272",
-    "type": "HR",
-    "title": "To prohibit the Export-Import Bank of the United States from financing certain imports from China, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11286",
-    "type": "HR",
-    "title": "To increase the number of highly skilled professional, technical, or scientific positions at the Export-Import Bank of the United States, to study recruitment and retention of personnel by the Bank, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11311",
-    "type": "HR",
-    "title": "To promote United States-Mongolia trade by authorizing duty-free treatment for certain imports from Mongolia, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Ways and Means.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 1,
+    "democratCosponsors": 3,
     "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "11284",
-    "type": "HR",
-    "title": "To amend the Community Development Banking and Financial Institutions Act of 1994 to adjust for inflation the maximum amount of assistance provided by the Community Development Financial Institutions Fund, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11273",
-    "type": "HR",
-    "title": "To improve congressional oversight of the Export-Import Bank of the United States, to establish a forum for concerns regarding the impacts of specific Bank transactions, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11307",
-    "type": "HR",
-    "title": "To amend the Federal Water Pollution Control Act to establish the Great Salt Lake Program Office, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Transportation and Infrastructure.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "11281",
-    "type": "HR",
-    "title": "To increase the amount at which small-business projects may be approved directly by the Export-Import Bank of the United States, without review by the agency's full board.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11276",
-    "type": "HR",
-    "title": "Tax Refund Protection Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Ways and Means.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11280",
-    "type": "HR",
-    "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include commercial space technologies, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11312",
-    "type": "HR",
-    "title": "To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11306",
-    "type": "HR",
-    "title": "To require the Director of the National Science Foundation to support certain research on light pollution and the effects of such pollution on the environment, public health, and the expenditure of energy, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Science, Space, and Technology.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11309",
-    "type": "HR",
-    "title": "To require the Secretary of Defense to conduct a study and report on the domestic tool and die casting industry, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Armed Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11294",
-    "type": "HR",
-    "title": "To amend the Public Health Service Act to authorize a public education campaign across all relevant programs of the Health Resources and Services Administration to increase oral health literacy and awareness.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 6,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11277",
-    "type": "HR",
-    "title": "EXIM Small- and Medium-Sized Business Inclusion Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11301",
-    "type": "HR",
-    "title": "To require covered platforms to collect and maintain registration information from users who upload or download certain artificial intelligence models, agents, and tools, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "11300",
-    "type": "HR",
-    "title": "To amend the Horse Protection Act to prohibit the soring of horses, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "11288",
-    "type": "HR",
-    "title": "To initiate several reviews to minimize fraud risk among the projects and customers of the Export-Import Bank of the United States, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11298",
-    "type": "HR",
-    "title": "To amend the Fair Labor Standards Act of 1938 to raise the minimum wage.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Education and Workforce.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-10",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 0
   }
 ]
