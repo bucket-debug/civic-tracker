@@ -1,16 +1,156 @@
 [
   {
     "congress": 119,
-    "number": "4407",
-    "type": "S",
-    "title": "CHATBOT Act",
+    "number": "5235",
+    "type": "HR",
+    "title": "Skills-Based Federal Contracting Act of 2025",
     "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 754.",
-      "actionDate": "2026-12-03"
+      "text": "Became Public Law No: 119-160.",
+      "actionDate": "2026-12-09"
     },
-    "updateDate": "2026-12-12",
+    "updateDate": "2026-12-13",
     "sponsor": null,
     "democratCosponsors": 2,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "9963",
+    "type": "HR",
+    "title": "North Korean FAKER Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Foreign Affairs.",
+      "actionDate": "2026-07-27"
+    },
+    "updateDate": "2026-12-13",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5257",
+    "type": "S",
+    "title": "Enhancing North Korea Humanitarian Assistance Act of 2026",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2026-08-05"
+    },
+    "updateDate": "2026-12-13",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "9385",
+    "type": "HR",
+    "title": "PROTECT USA Act of 2026",
+    "latestAction": {
+      "text": "Ordered to be Reported by the Yeas and Nays: 25 - 20.",
+      "actionDate": "2026-09-16"
+    },
+    "updateDate": "2026-12-13",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "9892",
+    "type": "HR",
+    "title": "Stop EU Overreach Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Ways and Means.",
+      "actionDate": "2026-07-23"
+    },
+    "updateDate": "2026-12-13",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 12
+  },
+  {
+    "congress": 119,
+    "number": "488",
+    "type": "SRES",
+    "title": "A resolution expressing the sense of the Senate regarding the European Union's actions to diversify from Russian energy sources.",
+    "latestAction": {
+      "text": "Referred to the Committee on Foreign Relations.",
+      "actionDate": "2025-11-06"
+    },
+    "updateDate": "2026-12-13",
+    "sponsor": null,
+    "democratCosponsors": 5,
+    "republicanCosponsors": 6
+  },
+  {
+    "congress": 119,
+    "number": "1841",
+    "type": "HR",
+    "title": "Peace on the Korean Peninsula Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Foreign Affairs.",
+      "actionDate": "2025-03-04"
+    },
+    "updateDate": "2026-12-13",
+    "sponsor": null,
+    "democratCosponsors": 19,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "6504",
+    "type": "HR",
+    "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments.",
+    "latestAction": {
+      "text": "Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.",
+      "actionDate": "2026-12-11"
+    },
+    "updateDate": "2026-12-13",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "954",
+    "type": "SRES",
+    "title": "A resolution recognizing the service and sacrifice of women veterans.",
+    "latestAction": {
+      "text": "Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.",
+      "actionDate": "2026-12-11"
+    },
+    "updateDate": "2026-12-13",
+    "sponsor": null,
+    "democratCosponsors": 3,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "2019",
+    "type": "S",
+    "title": "TRAPS Act",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2025-06-10"
+    },
+    "updateDate": "2026-12-13",
+    "sponsor": null,
+    "democratCosponsors": 8,
+    "republicanCosponsors": 4
+  },
+  {
+    "congress": 119,
+    "number": "4109",
+    "type": "S",
+    "title": "Stem Cell Therapeutic and Research Reauthorization Act of 2025",
+    "latestAction": {
+      "text": "Message on Senate action sent to the House.",
+      "actionDate": "2026-12-11"
+    },
+    "updateDate": "2026-12-13",
+    "sponsor": null,
+    "democratCosponsors": 1,
     "republicanCosponsors": 2
   },
   {
@@ -22,24 +162,52 @@
       "text": "Message on Senate action sent to the House.",
       "actionDate": "2026-12-11"
     },
-    "updateDate": "2026-12-12",
+    "updateDate": "2026-12-13",
     "sponsor": null,
     "democratCosponsors": 3,
     "republicanCosponsors": 2
   },
   {
     "congress": 119,
-    "number": "3467",
-    "type": "S",
-    "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
+    "number": "9237",
+    "type": "HR",
+    "title": "Major Richard Star Take Care of America\u2019s Veterans Act",
     "latestAction": {
-      "text": "Passed Senate with an amendment by Unanimous Consent.",
+      "text": "Passed Senate with an amendment by Voice Vote.",
       "actionDate": "2026-12-11"
     },
-    "updateDate": "2026-12-12",
+    "updateDate": "2026-12-13",
     "sponsor": null,
     "democratCosponsors": 0,
-    "republicanCosponsors": 1
+    "republicanCosponsors": 20
+  },
+  {
+    "congress": 119,
+    "number": "1520",
+    "type": "HR",
+    "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+    "latestAction": {
+      "text": "Presented to President.",
+      "actionDate": "2026-12-11"
+    },
+    "updateDate": "2026-12-13",
+    "sponsor": null,
+    "democratCosponsors": 9,
+    "republicanCosponsors": 11
+  },
+  {
+    "congress": 119,
+    "number": "4407",
+    "type": "S",
+    "title": "CHATBOT Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 754.",
+      "actionDate": "2026-12-03"
+    },
+    "updateDate": "2026-12-13",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 2
   },
   {
     "congress": 119,
@@ -57,11 +225,11 @@
   },
   {
     "congress": 119,
-    "number": "6504",
-    "type": "HR",
-    "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments.",
+    "number": "3467",
+    "type": "S",
+    "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
     "latestAction": {
-      "text": "Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.",
+      "text": "Passed Senate with an amendment by Unanimous Consent.",
       "actionDate": "2026-12-11"
     },
     "updateDate": "2026-12-12",
@@ -85,34 +253,6 @@
   },
   {
     "congress": 119,
-    "number": "9237",
-    "type": "HR",
-    "title": "Major Richard Star Take Care of America\u2019s Veterans Act",
-    "latestAction": {
-      "text": "Passed Senate with an amendment by Voice Vote.",
-      "actionDate": "2026-12-11"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 20
-  },
-  {
-    "congress": 119,
-    "number": "1954",
-    "type": "S",
-    "title": "Biosimilar Red Tape Elimination Act",
-    "latestAction": {
-      "text": "Message on Senate action sent to the House.",
-      "actionDate": "2026-12-11"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 4,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
     "number": "3791",
     "type": "S",
     "title": "Regional Ocean Partnerships Reauthorization Act",
@@ -127,16 +267,16 @@
   },
   {
     "congress": 119,
-    "number": "4109",
+    "number": "1954",
     "type": "S",
-    "title": "Stem Cell Therapeutic and Research Reauthorization Act of 2025",
+    "title": "Biosimilar Red Tape Elimination Act",
     "latestAction": {
       "text": "Message on Senate action sent to the House.",
       "actionDate": "2026-12-11"
     },
     "updateDate": "2026-12-12",
     "sponsor": null,
-    "democratCosponsors": 1,
+    "democratCosponsors": 4,
     "republicanCosponsors": 2
   },
   {
@@ -211,11 +351,11 @@
   },
   {
     "congress": 119,
-    "number": "11387",
+    "number": "11385",
     "type": "HR",
-    "title": "To amend title 17, United States Code, to provide for the diagnosis, maintenance, cybersecurity research, and repair of certain digital electronic equipment.",
+    "title": "To amend title XVIII of the Social Security Act to exclude continuous glucose monitors and insulin pumps from competitive acquisition programs under the Medicare program for 5 years, and for other purposes.",
     "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
+      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "actionDate": "2026-12-11"
     },
     "updateDate": "2026-12-12",
@@ -225,16 +365,86 @@
   },
   {
     "congress": 119,
-    "number": "11381",
-    "type": "HR",
-    "title": "To direct the Director of the National Institute of Standards and Technology to establish a program to carry out research related to the use of technology in education, and for other purposes.",
+    "number": "229",
+    "type": "HJRES",
+    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Health and Human Services relating to \"Restoring Flexibility To Support Head Start Program Access\".",
     "latestAction": {
-      "text": "Referred to the House Committee on Science, Space, and Technology.",
+      "text": "Referred to the House Committee on Education and Workforce.",
+      "actionDate": "2026-12-11"
+    },
+    "updateDate": "2026-12-12",
+    "sponsor": null,
+    "democratCosponsors": 20,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11388",
+    "type": "HR",
+    "title": "To amend the Housing Act of 1949 to limit loan restrictions related to home-based operations with respect to the Single Family Housing Guaranteed Loan Program of the Department of Agriculture.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Financial Services.",
+      "actionDate": "2026-12-11"
+    },
+    "updateDate": "2026-12-12",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11386",
+    "type": "HR",
+    "title": "To reaffirm Tribal sovereignty and Federal trust obligations with respect to Indian lands in Kansas, and for other purposes.",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2026-12-11"
+    },
+    "updateDate": "2026-12-12",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11374",
+    "type": "HR",
+    "title": "To amend titles XVIII, XIX, and XXI of the Social Security Act to establish certain requirements with respect to the use of prior authorization under the Medicare, Medicaid, and CHIP programs.",
+    "latestAction": {
+      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-12-11"
+    },
+    "updateDate": "2026-12-12",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "11384",
+    "type": "HR",
+    "title": "To amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Energy and Commerce.",
       "actionDate": "2026-12-11"
     },
     "updateDate": "2026-12-12",
     "sponsor": null,
     "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11377",
+    "type": "HR",
+    "title": "FCC Enforcement Reform Act of 2026",
+    "latestAction": {
+      "text": "Referred to the House Committee on Energy and Commerce.",
+      "actionDate": "2026-12-11"
+    },
+    "updateDate": "2026-12-12",
+    "sponsor": null,
+    "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
@@ -253,25 +463,95 @@
   },
   {
     "congress": 119,
-    "number": "11383",
+    "number": "11376",
     "type": "HR",
-    "title": "To require accurate, actionable service delivery performance metrics for Federal agencies providing essential services to the American people, and for other purposes.",
+    "title": "To require the Director of the Bureau of Consumer Financial Protection to conduct an assessment of the use of certain educational data in determining the creditworthiness of an applicant, and for other purposes.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Financial Services.",
+      "actionDate": "2026-12-11"
+    },
+    "updateDate": "2026-12-12",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "231",
+    "type": "HJRES",
+    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
+    "latestAction": {
+      "text": "Referred to the House Committee on Agriculture.",
+      "actionDate": "2026-12-11"
+    },
+    "updateDate": "2026-12-12",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11380",
+    "type": "HR",
+    "title": "To facilitate the leasing of United States Postal Service property for the development of housing, and for other purposes.",
     "latestAction": {
       "text": "Referred to the House Committee on Oversight and Government Reform.",
       "actionDate": "2026-12-11"
     },
     "updateDate": "2026-12-12",
     "sponsor": null,
-    "democratCosponsors": 14,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "11392",
+    "type": "HR",
+    "title": "To amend the DNA Analysis Backlog Elimination Act of 2000 to improve accountability, reduce sexual assault kit backlogs, and increase transparency regarding the testing of sexual assault kits.",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2026-12-11"
+    },
+    "updateDate": "2026-12-12",
+    "sponsor": null,
+    "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "11386",
-    "type": "HR",
-    "title": "To reaffirm Tribal sovereignty and Federal trust obligations with respect to Indian lands in Kansas, and for other purposes.",
+    "number": "230",
+    "type": "HJRES",
+    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
     "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
+      "text": "Referred to the House Committee on Agriculture.",
+      "actionDate": "2026-12-11"
+    },
+    "updateDate": "2026-12-12",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11378",
+    "type": "HR",
+    "title": "To amend the War Powers Resolution to require an annual report and assessment with respect to each specific statutory authorization of the use of military force, and for other purposes.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Foreign Affairs.",
+      "actionDate": "2026-12-11"
+    },
+    "updateDate": "2026-12-12",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11390",
+    "type": "HR",
+    "title": "To require the Secretary of Defense to submit to Congress a report on average response times to requests relating to Certificates of Release or Discharge from Active Duty, and for other purposes.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Armed Services.",
       "actionDate": "2026-12-11"
     },
     "updateDate": "2026-12-12",
@@ -295,137 +575,11 @@
   },
   {
     "congress": 119,
-    "number": "11392",
-    "type": "HR",
-    "title": "To amend the DNA Analysis Backlog Elimination Act of 2000 to improve accountability, reduce sexual assault kit backlogs, and increase transparency regarding the testing of sexual assault kits.",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2026-12-11"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "229",
-    "type": "HJRES",
-    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Health and Human Services relating to \"Restoring Flexibility To Support Head Start Program Access\".",
-    "latestAction": {
-      "text": "Referred to the House Committee on Education and Workforce.",
-      "actionDate": "2026-12-11"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 20,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
     "number": "11391",
     "type": "HR",
     "title": "To authorize the Secretary of the Interior to establish a program to inventory, evaluate, document, and assist efforts to preserve surviving United States Life-Saving Service stations, and for other purposes.",
     "latestAction": {
       "text": "Referred to the House Committee on Natural Resources.",
-      "actionDate": "2026-12-11"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11380",
-    "type": "HR",
-    "title": "To facilitate the leasing of United States Postal Service property for the development of housing, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Oversight and Government Reform.",
-      "actionDate": "2026-12-11"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "11388",
-    "type": "HR",
-    "title": "To amend the Housing Act of 1949 to limit loan restrictions related to home-based operations with respect to the Single Family Housing Guaranteed Loan Program of the Department of Agriculture.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-11"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11385",
-    "type": "HR",
-    "title": "To amend title XVIII of the Social Security Act to exclude continuous glucose monitors and insulin pumps from competitive acquisition programs under the Medicare program for 5 years, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-12-11"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11382",
-    "type": "HR",
-    "title": "To limit the reassignment of employees of the Federal Emergency Management Agency by the Administrator of such Agency, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Transportation and Infrastructure.",
-      "actionDate": "2026-12-11"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 6,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11374",
-    "type": "HR",
-    "title": "To amend titles XVIII, XIX, and XXI of the Social Security Act to establish certain requirements with respect to the use of prior authorization under the Medicare, Medicaid, and CHIP programs.",
-    "latestAction": {
-      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-12-11"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "231",
-    "type": "HJRES",
-    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
-    "latestAction": {
-      "text": "Referred to the House Committee on Agriculture.",
-      "actionDate": "2026-12-11"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11384",
-    "type": "HR",
-    "title": "To amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
       "actionDate": "2026-12-11"
     },
     "updateDate": "2026-12-12",
@@ -449,16 +603,30 @@
   },
   {
     "congress": 119,
-    "number": "11390",
+    "number": "11381",
     "type": "HR",
-    "title": "To require the Secretary of Defense to submit to Congress a report on average response times to requests relating to Certificates of Release or Discharge from Active Duty, and for other purposes.",
+    "title": "To direct the Director of the National Institute of Standards and Technology to establish a program to carry out research related to the use of technology in education, and for other purposes.",
     "latestAction": {
-      "text": "Referred to the House Committee on Armed Services.",
+      "text": "Referred to the House Committee on Science, Space, and Technology.",
       "actionDate": "2026-12-11"
     },
     "updateDate": "2026-12-12",
     "sponsor": null,
-    "democratCosponsors": 0,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11382",
+    "type": "HR",
+    "title": "To limit the reassignment of employees of the Federal Emergency Management Agency by the Administrator of such Agency, and for other purposes.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Transportation and Infrastructure.",
+      "actionDate": "2026-12-11"
+    },
+    "updateDate": "2026-12-12",
+    "sponsor": null,
+    "democratCosponsors": 6,
     "republicanCosponsors": 0
   },
   {
@@ -491,34 +659,6 @@
   },
   {
     "congress": 119,
-    "number": "11377",
-    "type": "HR",
-    "title": "FCC Enforcement Reform Act of 2026",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-12-11"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "230",
-    "type": "HJRES",
-    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Commodity Futures Trading Commission relating to \"Prediction Markets; Public Interest Determinations\".",
-    "latestAction": {
-      "text": "Referred to the House Committee on Agriculture.",
-      "actionDate": "2026-12-11"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
     "number": "11393",
     "type": "HR",
     "title": "To create a pilot project which would increase the footprint of the Export-Import Bank of the United States in regions with high concentrations of small business concerns with limited participation in agency programs, and for other purposes.",
@@ -533,170 +673,30 @@
   },
   {
     "congress": 119,
-    "number": "11376",
+    "number": "11387",
     "type": "HR",
-    "title": "To require the Director of the Bureau of Consumer Financial Protection to conduct an assessment of the use of certain educational data in determining the creditworthiness of an applicant, and for other purposes.",
+    "title": "To amend title 17, United States Code, to provide for the diagnosis, maintenance, cybersecurity research, and repair of certain digital electronic equipment.",
     "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-11"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11378",
-    "type": "HR",
-    "title": "To amend the War Powers Resolution to require an annual report and assessment with respect to each specific statutory authorization of the use of military force, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Foreign Affairs.",
-      "actionDate": "2026-12-11"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11300",
-    "type": "HR",
-    "title": "Horse Protection Improvement Act of 2026",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "11301",
-    "type": "HR",
-    "title": "TRACE Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "11316",
-    "type": "HR",
-    "title": "Hot Tortillas Act of 2026",
-    "latestAction": {
-      "text": "Referred to the House Committee on Agriculture.",
-      "actionDate": "2026-12-10"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11268",
-    "type": "HR",
-    "title": "Sunlight in Workplace Harassment Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-08"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11302",
-    "type": "HR",
-    "title": "MCAP Act",
-    "latestAction": {
-      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11310",
-    "type": "HR",
-    "title": "Dismantle SCAMS Act",
-    "latestAction": {
-      "text": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "11317",
-    "type": "HR",
-    "title": "Reducing Opacity in Disclosures Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on House Administration.",
-      "actionDate": "2026-12-10"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11269",
-    "type": "HR",
-    "title": "Quality Higher Education Act of 2026",
-    "latestAction": {
-      "text": "Referred to the House Committee on Education and Workforce.",
-      "actionDate": "2026-12-08"
-    },
-    "updateDate": "2026-12-12",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "5171",
-    "type": "S",
-    "title": "Children's Artificial Intelligence Toy Safety Act of 2026",
-    "latestAction": {
-      "text": "Held at the desk.",
+      "text": "Referred to the House Committee on the Judiciary.",
       "actionDate": "2026-12-11"
     },
     "updateDate": "2026-12-12",
     "sponsor": null,
     "democratCosponsors": 1,
-    "republicanCosponsors": 2
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "4691",
-    "type": "S",
-    "title": "Disaster Communications Coordination and Preparedness Act",
+    "number": "11383",
+    "type": "HR",
+    "title": "To require accurate, actionable service delivery performance metrics for Federal agencies providing essential services to the American people, and for other purposes.",
     "latestAction": {
-      "text": "Held at the desk.",
+      "text": "Referred to the House Committee on Oversight and Government Reform.",
       "actionDate": "2026-12-11"
     },
     "updateDate": "2026-12-12",
     "sponsor": null,
-    "democratCosponsors": 1,
+    "democratCosponsors": 14,
     "republicanCosponsors": 0
   }
 ]
