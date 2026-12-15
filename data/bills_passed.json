@@ -1,6 +1,48 @@
 [
   {
     "congress": 119,
+    "number": "1520",
+    "type": "HR",
+    "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+    "latestAction": {
+      "text": "Signed by President.",
+      "actionDate": "2026-12-12"
+    },
+    "updateDate": "2026-12-14",
+    "sponsor": null,
+    "democratCosponsors": 9,
+    "republicanCosponsors": 11
+  },
+  {
+    "congress": 119,
+    "number": "8454",
+    "type": "HR",
+    "title": "To provide for the transfer of administrative jurisdiction over certain Federal land in the State of California, and for other purposes.",
+    "latestAction": {
+      "text": "Became Public Law No: 119-154.",
+      "actionDate": "2026-12-02"
+    },
+    "updateDate": "2026-12-14",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5254",
+    "type": "HR",
+    "title": "Gateway Partnership Act",
+    "latestAction": {
+      "text": "Became Public Law No: 119-152.",
+      "actionDate": "2026-12-02"
+    },
+    "updateDate": "2026-12-14",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
     "number": "5235",
     "type": "HR",
     "title": "Skills-Based Federal Contracting Act of 2025",
