@@ -1,12 +1,390 @@
 [
   {
     "congress": 119,
-    "number": "302",
+    "number": "11245",
     "type": "HR",
-    "title": "Water Rights Protection Act",
+    "title": "Foreign Intelligence Accountability Act",
     "latestAction": {
-      "text": "Placed on the Union Calendar, Calendar No. 334.",
-      "actionDate": "2025-11-25"
+      "text": "Rules Committee Resolution H. Res. 1700 Reported to House. Rule provides for consideration of H.R. 11245 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments. The resolution provides that the amendment printed in the Rules Committee report is considered adopted and the bill, as amended shall be considered as read.",
+      "actionDate": "2026-12-14"
+    },
+    "updateDate": "2026-12-16",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "2306",
+    "type": "HR",
+    "title": "Adams Memorial-Great American Heroes Act",
+    "latestAction": {
+      "text": "Message on Senate action sent to the House.",
+      "actionDate": "2026-12-10"
+    },
+    "updateDate": "2026-12-16",
+    "sponsor": null,
+    "democratCosponsors": 5,
+    "republicanCosponsors": 3
+  },
+  {
+    "congress": 119,
+    "number": "1700",
+    "type": "HRES",
+    "title": "Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+    "latestAction": {
+      "text": "Placed on the House Calendar, Calendar No. 106.",
+      "actionDate": "2026-12-14"
+    },
+    "updateDate": "2026-12-16",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11244",
+    "type": "HR",
+    "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+    "latestAction": {
+      "text": "Rules Committee Resolution H. Res. 1699 Reported to House. Rule provides for consideration of H.R. 11244 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments. The resolution provides for the disposition of the Senate amendment to H.R. 2306.",
+      "actionDate": "2026-12-14"
+    },
+    "updateDate": "2026-12-16",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "1699",
+    "type": "HRES",
+    "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+    "latestAction": {
+      "text": "Placed on the House Calendar, Calendar No. 105.",
+      "actionDate": "2026-12-14"
+    },
+    "updateDate": "2026-12-16",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4668",
+    "type": "S",
+    "title": "Protect College Sports Act of 2026",
+    "latestAction": {
+      "text": "Rules Committee Resolution H. Res. 1698 Reported to House. Rule provides for consideration of S. 4668 with 1 hour of general debate. Bill is closed to amendments. The resolution provides that the amendment printed in the Rules Committee report is considered adopted and the bill, as amended shall be considered as read. The resolution provides for a motion to commit.",
+      "actionDate": "2026-12-14"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 5,
+    "republicanCosponsors": 4
+  },
+  {
+    "congress": 119,
+    "number": "1698",
+    "type": "HRES",
+    "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+    "latestAction": {
+      "text": "Placed on the House Calendar, Calendar No. 104.",
+      "actionDate": "2026-12-14"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "980",
+    "type": "SRES",
+    "title": "A resolution recognizing the 60th anniversary of the University of Missouri Research Reactor and its contributions to medicine, scientific research, education, national security, and the State of Missouri.",
+    "latestAction": {
+      "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5929; text: CR S5927)",
+      "actionDate": "2026-12-02"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4439",
+    "type": "HR",
+    "title": "Unemployment Insurance Modernization and Recession Readiness Act",
+    "latestAction": {
+      "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2025-07-16"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4412",
+    "type": "HR",
+    "title": "Joint Chiefs Reauthorization Act of 2025",
+    "latestAction": {
+      "text": "Referred to the Committee on Agriculture, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2025-07-15"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "4378",
+    "type": "HR",
+    "title": "District of Columbia Board of Zoning Adjustment Home Rule Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Oversight and Government Reform.",
+      "actionDate": "2025-07-14"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "436",
+    "type": "HR",
+    "title": "To prohibit the use of Federal funds to support or facilitate the participation of the Russian Federation in the Group of Seven, and for other purposes.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Foreign Affairs.",
+      "actionDate": "2025-01-15"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 8,
+    "republicanCosponsors": 8
+  },
+  {
+    "congress": 119,
+    "number": "4357",
+    "type": "HR",
+    "title": "Border Water Quality Restoration and Protection Act",
+    "latestAction": {
+      "text": "Referred to the Subcommittee on Water Resources and Environment.",
+      "actionDate": "2025-07-11"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 4,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4339",
+    "type": "HR",
+    "title": "Renewable Energy for U.S. Territories Act",
+    "latestAction": {
+      "text": "Referred to the Committee on Agriculture, and in addition to the Committees on Science, Space, and Technology, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2025-07-10"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "4334",
+    "type": "HR",
+    "title": "Restoring the Armed Career Criminal Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2025-07-10"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4329",
+    "type": "HR",
+    "title": "Building Civic Bridges Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Education and Workforce.",
+      "actionDate": "2025-07-10"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 11,
+    "republicanCosponsors": 9
+  },
+  {
+    "congress": 119,
+    "number": "4308",
+    "type": "HR",
+    "title": "To amend the Energy Independence and Security Act of 2007 to reauthorize the Energy Efficiency and Conservation Block Grant Program, and for other purposes.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Energy and Commerce.",
+      "actionDate": "2025-07-10"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "4300",
+    "type": "HR",
+    "title": "Commission of Fine Arts District of Columbia Home Rule Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Oversight and Government Reform.",
+      "actionDate": "2025-07-07"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4296",
+    "type": "HR",
+    "title": "CROP for Farming Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Agriculture.",
+      "actionDate": "2025-07-07"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 6,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "4295",
+    "type": "HR",
+    "title": "Wildfire Resilient Communities Act",
+    "latestAction": {
+      "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2025-07-07"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 3,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4270",
+    "type": "HR",
+    "title": "Multiple Firearm Sales Reporting Modernization Act of 2025",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2025-06-30"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 20,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4268",
+    "type": "HR",
+    "title": "Remembering Our Local Heroes Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Natural Resources.",
+      "actionDate": "2025-06-30"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 5,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "4225",
+    "type": "HR",
+    "title": "Protect Children Through Safe Gun Ownership Act",
+    "latestAction": {
+      "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2025-06-27"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4224",
+    "type": "HR",
+    "title": "Background Check Point of Contact Act of 2025",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2025-06-27"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4223",
+    "type": "HR",
+    "title": "Gun Records Restoration and Preservation Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2025-06-27"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4222",
+    "type": "HR",
+    "title": "Fire Sale Loophole Closing Act of 2025",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2025-06-27"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4221",
+    "type": "HR",
+    "title": "Undetectable Firearms Modernization Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2025-06-27"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "421",
+    "type": "HR",
+    "title": "Small Business Regulatory Flexibility Improvements Act",
+    "latestAction": {
+      "text": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 13 - 12.",
+      "actionDate": "2025-06-10"
     },
     "updateDate": "2026-12-15",
     "sponsor": null,
@@ -15,26 +393,12 @@
   },
   {
     "congress": 119,
-    "number": "3008",
+    "number": "4198",
     "type": "HR",
-    "title": "Holocaust Insurance Accountability Act of 2025",
+    "title": "Clean Hands Firearm Procurement Act",
     "latestAction": {
-      "text": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2025-04-24"
-    },
-    "updateDate": "2026-12-15",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "300",
-    "type": "HR",
-    "title": "Daylight Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2025-01-09"
+      "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2025-06-26"
     },
     "updateDate": "2026-12-15",
     "sponsor": null,
@@ -43,658 +407,294 @@
   },
   {
     "congress": 119,
-    "number": "2988",
+    "number": "418",
     "type": "HR",
-    "title": "Protecting Prudent Investment of Retirement Savings Act",
+    "title": "Ensuring Accountability in Agency Rulemaking Act",
     "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "actionDate": "2026-01-26"
-    },
-    "updateDate": "2026-12-15",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2967",
-    "type": "HR",
-    "title": "Ralph David Abernathy, Sr. National Historic Site Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Natural Resources.",
-      "actionDate": "2025-04-17"
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2025-01-15"
     },
     "updateDate": "2026-12-15",
     "sponsor": null,
     "democratCosponsors": 1,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "2946",
-    "type": "HR",
-    "title": "Clean Energy Victory Bond Act of 2025",
-    "latestAction": {
-      "text": "Referred to the Committee on Ways and Means, and in addition to the Committees on Energy and Commerce, and Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2025-04-17"
-    },
-    "updateDate": "2026-12-15",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2922",
-    "type": "HR",
-    "title": "Hammers' Law",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2025-04-17"
-    },
-    "updateDate": "2026-12-15",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "2910",
-    "type": "HR",
-    "title": "Youth Workforce Readiness Act of 2025",
-    "latestAction": {
-      "text": "Referred to the House Committee on Education and Workforce.",
-      "actionDate": "2025-04-14"
-    },
-    "updateDate": "2026-12-15",
-    "sponsor": null,
-    "democratCosponsors": 18,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
-    "number": "2893",
-    "type": "HR",
-    "title": "Buffalo Tract Protection Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Natural Resources.",
-      "actionDate": "2025-04-10"
-    },
-    "updateDate": "2026-12-15",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2876",
-    "type": "HR",
-    "title": "University of Utah Research Park Act",
-    "latestAction": {
-      "text": "Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 717.",
-      "actionDate": "2026-11-16"
-    },
-    "updateDate": "2026-12-15",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 3
-  },
-  {
-    "congress": 119,
-    "number": "2870",
-    "type": "HR",
-    "title": "Working Families Flexibility Act of 2025",
-    "latestAction": {
-      "text": "Placed on the Union Calendar, Calendar No. 422.",
-      "actionDate": "2026-02-12"
-    },
-    "updateDate": "2026-12-15",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2861",
-    "type": "HR",
-    "title": "Chaco Cultural Heritage Area Protection Act of 2025",
-    "latestAction": {
-      "text": "Referred to the House Committee on Natural Resources.",
-      "actionDate": "2025-04-10"
-    },
-    "updateDate": "2026-12-15",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2860",
-    "type": "HR",
-    "title": "Northwest Straits Marine Conservation Initiative Reauthorization Act of 2025",
-    "latestAction": {
-      "text": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 427.",
-      "actionDate": "2026-06-04"
-    },
-    "updateDate": "2026-12-15",
-    "sponsor": null,
-    "democratCosponsors": 6,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "286",
-    "type": "HR",
-    "title": "Preserving Safe Communities by Ending Swatting Act of 2025",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2025-01-09"
-    },
-    "updateDate": "2026-12-15",
-    "sponsor": null,
-    "democratCosponsors": 6,
-    "republicanCosponsors": 14
-  },
-  {
-    "congress": 119,
-    "number": "2774",
-    "type": "HR",
-    "title": "Safeguarding Our Levees Act",
-    "latestAction": {
-      "text": "Referred to the Subcommittee on Water Resources and Environment.",
-      "actionDate": "2025-04-09"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "2772",
-    "type": "HR",
-    "title": "Brianna Lieneck Boating Safety Act of 2025",
-    "latestAction": {
-      "text": "Referred to the Subcommittee on Coast Guard and Maritime Transportation.",
-      "actionDate": "2025-04-09"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "2771",
-    "type": "HR",
-    "title": "Forest Legacy Management Flexibility Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Agriculture.",
-      "actionDate": "2025-04-09"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 9,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
-    "number": "2746",
-    "type": "HR",
-    "title": "Fix Moldy Housing Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2025-04-08"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2732",
-    "type": "HR",
-    "title": "Fairness for Stay-at-Home Parents Act",
-    "latestAction": {
-      "text": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Oversight and Government Reform, and House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2025-04-08"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "2726",
-    "type": "HR",
-    "title": "Paula Bohovesky and Joan D\u2019Alessandro Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2025-04-08"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 4
-  },
-  {
-    "congress": 119,
-    "number": "2724",
-    "type": "HR",
-    "title": "Protecting Our Supreme Court Justices Act of 2025",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2025-04-08"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
-    "number": "2711",
-    "type": "HR",
-    "title": "Invest to Protect Act of 2025",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2025-04-08"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 18,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
-    "number": "2787",
-    "type": "HR",
-    "title": "Warrant for Metadata Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2025-04-09"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2785",
-    "type": "HR",
-    "title": "New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act",
-    "latestAction": {
-      "text": "Received in the Senate.",
-      "actionDate": "2026-12-10"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2773",
-    "type": "HR",
-    "title": "Landowner Easement Rights Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Natural Resources.",
-      "actionDate": "2025-04-09"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "277",
-    "type": "HR",
-    "title": "Matthew Lawrence Perna Act of 2025",
-    "latestAction": {
-      "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2025-01-09"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "2768",
-    "type": "HR",
-    "title": "Benton MacKaye National Scenic Trail Feasibility Study Act of 2026",
-    "latestAction": {
-      "text": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 426.",
-      "actionDate": "2026-06-03"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "2735",
-    "type": "HR",
-    "title": "Strengthening Child Exploitation Enforcement Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2025-04-08"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 5,
-    "republicanCosponsors": 3
-  },
-  {
-    "congress": 119,
-    "number": "2734",
-    "type": "HR",
-    "title": "Sarvis Creek Wilderness Completion Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Natural Resources.",
-      "actionDate": "2025-04-08"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2727",
-    "type": "HR",
-    "title": "Pecos Watershed Protection Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Natural Resources.",
-      "actionDate": "2025-04-08"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 5,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2718",
-    "type": "HR",
-    "title": "Family Notification of Death, Injury, or Illness in Custody Act of 2025",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2025-04-08"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 7,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
-    "number": "2709",
-    "type": "HR",
-    "title": "Save Our Sequoias Act",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 767.",
-      "actionDate": "2026-12-03"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 10,
     "republicanCosponsors": 10
   },
   {
     "congress": 119,
-    "number": "2699",
+    "number": "4174",
     "type": "HR",
-    "title": "Veterans\u2019 Telecommunication Protection Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2025-04-07"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2697",
-    "type": "HR",
-    "title": "Finger Lakes National Heritage Area Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Natural Resources.",
-      "actionDate": "2025-04-07"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "280",
-    "type": "HR",
-    "title": "COAL Act of 2025",
-    "latestAction": {
-      "text": "Subcommittee Hearings Held",
-      "actionDate": "2025-09-03"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 4
-  },
-  {
-    "congress": 119,
-    "number": "2795",
-    "type": "HR",
-    "title": "End Judge Shopping Act",
+    "title": "ATF DATA Act",
     "latestAction": {
       "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2025-04-09"
+      "actionDate": "2025-06-26"
     },
-    "updateDate": "2026-12-14",
+    "updateDate": "2026-12-15",
     "sponsor": null,
-    "democratCosponsors": 0,
+    "democratCosponsors": 2,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "2790",
+    "number": "4166",
     "type": "HR",
-    "title": "GOSAFE Act",
+    "title": "Strengthening Protections for Domestic Violence and Stalking Survivors Act of 2025",
     "latestAction": {
       "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2025-04-09"
+      "actionDate": "2025-06-26"
     },
-    "updateDate": "2026-12-14",
+    "updateDate": "2026-12-15",
     "sponsor": null,
-    "democratCosponsors": 20,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "274",
-    "type": "HR",
-    "title": "Sunset Chevron Act",
-    "latestAction": {
-      "text": "Referred to the Committee on the Judiciary, and in addition to the Committees on Oversight and Government Reform, and Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2025-01-09"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 16
-  },
-  {
-    "congress": 119,
-    "number": "2693",
-    "type": "HR",
-    "title": "District of Columbia Electronic Transmittal of Legislation Act",
-    "latestAction": {
-      "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 40 - 0.",
-      "actionDate": "2025-09-10"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 0,
+    "democratCosponsors": 13,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "2806",
+    "number": "4136",
     "type": "HR",
-    "title": "Protecting America\u2019s Strategic Petroleum Reserve from China Act",
+    "title": "NRC Office of Public Engagement and Participation Act of 2025",
     "latestAction": {
       "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2025-04-09"
+      "actionDate": "2025-06-25"
     },
-    "updateDate": "2026-12-14",
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4088",
+    "type": "HR",
+    "title": "District of Columbia Zoning Commission Home Rule Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Oversight and Government Reform.",
+      "actionDate": "2025-06-23"
+    },
+    "updateDate": "2026-12-15",
     "sponsor": null,
     "democratCosponsors": 0,
-    "republicanCosponsors": 20
-  },
-  {
-    "congress": 119,
-    "number": "2789",
-    "type": "HR",
-    "title": "Adult Education WORKS Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Education and Workforce.",
-      "actionDate": "2025-04-09"
-    },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 17,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "2743",
+    "number": "4072",
     "type": "HR",
-    "title": "Raise the Wage Act of 2025",
+    "title": "Pro Codes Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2025-06-23"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 3
+  },
+  {
+    "congress": 119,
+    "number": "4050",
+    "type": "HR",
+    "title": "Advancing Skills-Based Hiring Act of 2025",
     "latestAction": {
       "text": "Referred to the House Committee on Education and Workforce.",
-      "actionDate": "2025-04-08"
+      "actionDate": "2025-06-17"
     },
-    "updateDate": "2026-12-14",
+    "updateDate": "2026-12-15",
     "sponsor": null,
-    "democratCosponsors": 20,
+    "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "2736",
+    "number": "4047",
     "type": "HR",
-    "title": "Public Service Freedom to Negotiate Act of 2025",
+    "title": "Coastal Communities Ocean Acidification Act of 2025",
     "latestAction": {
-      "text": "Referred to the House Committee on Education and Workforce.",
-      "actionDate": "2025-04-08"
+      "text": "Referred to the House Committee on Science, Space, and Technology.",
+      "actionDate": "2025-06-17"
     },
-    "updateDate": "2026-12-14",
+    "updateDate": "2026-12-15",
     "sponsor": null,
-    "democratCosponsors": 18,
+    "democratCosponsors": 13,
     "republicanCosponsors": 2
   },
   {
     "congress": 119,
-    "number": "2696",
+    "number": "4040",
     "type": "HR",
-    "title": "Retirement Savings for Americans Act of 2025",
+    "title": "SALONS Stories Act",
     "latestAction": {
-      "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2025-04-07"
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2025-06-17"
     },
-    "updateDate": "2026-12-14",
+    "updateDate": "2026-12-15",
     "sponsor": null,
     "democratCosponsors": 2,
-    "republicanCosponsors": 7
+    "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "269",
+    "number": "4033",
     "type": "HR",
-    "title": "Secretary General Jens Stoltenberg Congressional Gold Medal Act",
+    "title": "Sturgeon Conservation and Sustainability Act of 2025",
     "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2025-01-09"
+      "text": "Subcommittee Hearings Held",
+      "actionDate": "2025-07-22"
     },
-    "updateDate": "2026-12-14",
+    "updateDate": "2026-12-15",
     "sponsor": null,
-    "democratCosponsors": 9,
+    "democratCosponsors": 0,
     "republicanCosponsors": 5
   },
   {
     "congress": 119,
-    "number": "11115",
+    "number": "4015",
     "type": "HR",
-    "title": "Fuel Freedom Act of 2026",
+    "title": "Safe and Open Streets Act",
     "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-11-19"
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2025-06-13"
     },
-    "updateDate": "2026-12-14",
+    "updateDate": "2026-12-15",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "2290",
+    "number": "4013",
     "type": "HR",
-    "title": "World War II Women's Memorial Location Act",
+    "title": "To amend title 4, United States Code, to permit the flag of the United States to be flown at half-staff in the event of the death of the Mayor of the District of Columbia.",
     "latestAction": {
-      "text": "Message on Senate action sent to the House.",
-      "actionDate": "2026-12-10"
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2025-06-13"
     },
-    "updateDate": "2026-12-14",
-    "sponsor": null,
-    "democratCosponsors": 15,
-    "republicanCosponsors": 5
-  },
-  {
-    "congress": 119,
-    "number": "5856",
-    "type": "S",
-    "title": "MONITOR Act",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-      "actionDate": "2026-12-03"
-    },
-    "updateDate": "2026-12-14",
+    "updateDate": "2026-12-15",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "11209",
+    "number": "398",
     "type": "HR",
-    "title": "Fairness and Certainty in Reclamation Act of 2026",
+    "title": "Geothermal Cost-Recovery Authority Act of 2025",
     "latestAction": {
-      "text": "Referred to the House Committee on Natural Resources.",
-      "actionDate": "2026-12-03"
+      "text": "Placed on the Union Calendar, Calendar No. 569.",
+      "actionDate": "2026-05-20"
     },
-    "updateDate": "2026-12-14",
+    "updateDate": "2026-12-15",
     "sponsor": null,
     "democratCosponsors": 0,
-    "republicanCosponsors": 11
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "5833",
-    "type": "S",
-    "title": "Fair Attendance Policy and Practices Act",
+    "number": "3971",
+    "type": "HR",
+    "title": "Domestic Workers Bill of Rights Act",
     "latestAction": {
-      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "actionDate": "2026-12-01"
+      "text": "Referred to the Committee on Education and Workforce, and in addition to the Committees on House Administration, Energy and Commerce, Ways and Means, Oversight and Government Reform, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2025-06-12"
     },
-    "updateDate": "2026-12-14",
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 20,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "3948",
+    "type": "HR",
+    "title": "Offshore Pipeline Safety Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Natural Resources.",
+      "actionDate": "2025-06-12"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "3912",
+    "type": "HR",
+    "title": "Stop the Baseline Bloat Act of 2025",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Budget.",
+      "actionDate": "2025-06-11"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 5,
+    "republicanCosponsors": 4
+  },
+  {
+    "congress": 119,
+    "number": "3909",
+    "type": "HR",
+    "title": "FUELS Act",
+    "latestAction": {
+      "text": "Referred to the Subcommittee on Water Resources and Environment.",
+      "actionDate": "2025-06-13"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "3877",
+    "type": "HR",
+    "title": "Washington, D.C. Residents Voting Act",
+    "latestAction": {
+      "text": "Referred to the Committee on the Judiciary, and in addition to the Committees on Oversight and Government Reform, and Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2025-06-10"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "3874",
+    "type": "HR",
+    "title": "Rim of the Valley Corridor Preservation Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Natural Resources.",
+      "actionDate": "2025-06-10"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 7,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "3868",
+    "type": "HR",
+    "title": "Enhanced Background Checks Act of 2025",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2025-06-10"
+    },
+    "updateDate": "2026-12-15",
+    "sponsor": null,
+    "democratCosponsors": 20,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "3850",
+    "type": "HR",
+    "title": "District of Columbia Non-Discrimination Home Rule Act of 2025",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2025-06-09"
+    },
+    "updateDate": "2026-12-15",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
