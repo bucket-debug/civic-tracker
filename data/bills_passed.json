@@ -1,30 +1,30 @@
 [
   {
     "congress": 119,
-    "number": "2403",
-    "type": "S",
-    "title": "Retire through Ownership Act",
+    "number": "1520",
+    "type": "HR",
+    "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
     "latestAction": {
-      "text": "Became Public Law No: 119-124.",
-      "actionDate": "2026-10-15"
+      "text": "Became Public Law No: 119-163.",
+      "actionDate": "2026-12-12"
     },
-    "updateDate": "2026-12-15",
+    "updateDate": "2026-12-16",
     "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
+    "democratCosponsors": 9,
+    "republicanCosponsors": 11
   },
   {
     "congress": 119,
-    "number": "2398",
+    "number": "723",
     "type": "S",
-    "title": "Kay Hagan Tick Reauthorization Act",
+    "title": "Tribal Trust Land Homeownership Act of 2025",
     "latestAction": {
-      "text": "Became Public Law No: 119-118.",
-      "actionDate": "2026-09-30"
+      "text": "Became Public Law No: 119-88.",
+      "actionDate": "2026-05-04"
     },
-    "updateDate": "2026-12-15",
+    "updateDate": "2026-12-16",
     "sponsor": null,
-    "democratCosponsors": 12,
-    "republicanCosponsors": 7
+    "democratCosponsors": 1,
+    "republicanCosponsors": 2
   }
 ]

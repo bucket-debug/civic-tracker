@@ -1,5 +1,14 @@
 [
   {
+    "bioguideId": "B000944",
+    "name": "Brown, Sherrod",
+    "party": "Democratic",
+    "state": "Ohio",
+    "district": null,
+    "chamber": "Senate",
+    "startYear": 1993
+  },
+  {
     "bioguideId": "T000493",
     "name": "Tedford, Mark",
     "party": "Republican",
@@ -4027,15 +4036,6 @@
     "name": "Justice, James C.",
     "party": "Republican",
     "state": "West Virginia",
-    "district": null,
-    "chamber": "Senate",
-    "startYear": 2025
-  },
-  {
-    "bioguideId": "H001104",
-    "name": "Husted, Jon",
-    "party": "Republican",
-    "state": "Ohio",
     "district": null,
     "chamber": "Senate",
     "startYear": 2025
