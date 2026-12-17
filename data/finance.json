@@ -474,6 +474,12 @@
     "contribution_receipt_date": "2026-08-27"
   },
   {
+    "contributor_name": "BANK OF AMERICA",
+    "contribution_receipt_amount": 13000000.0,
+    "committee_name": "DCCC",
+    "contribution_receipt_date": "2026-10-22"
+  },
+  {
     "contributor_name": "SMP",
     "contribution_receipt_amount": 13000000.0,
     "committee_name": "WINSENATE",
@@ -592,11 +598,5 @@
     "contribution_receipt_amount": 10381917.86,
     "committee_name": "COOPER VICTORY FUND",
     "contribution_receipt_date": "2025-12-31"
-  },
-  {
-    "contributor_name": "KOCH INC.",
-    "contribution_receipt_amount": 10000000.0,
-    "committee_name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
-    "contribution_receipt_date": "2026-09-14"
   }
 ]
