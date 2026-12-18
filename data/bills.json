@@ -1,520 +1,58 @@
 [
   {
     "congress": 119,
-    "number": "11499",
+    "number": "3334",
     "type": "HR",
-    "title": "To amend title 5, United States Code, to allow certain individuals with a sudden, severe illness to continue life insurance under chapter 87 of such title in retirement, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Oversight and Government Reform.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "1706",
-    "type": "HRES",
-    "title": "Honoring the life and legacy of Jaswant Singh Khalra, and expressing support for accountability for his abduction and murder.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Foreign Affairs.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11522",
-    "type": "HR",
-    "title": "To amend the Internal Revenue Code of 1986 to index the limitation amount for the qualified elementary and secondary education scholarship credit to inflation.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Ways and Means.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "11498",
-    "type": "HR",
-    "title": "To amend the Higher Education Act of 1965 to require institutions of higher education, as a condition of participating in programs under title IV of such Act, to annually conduct a survey to measure student experiences with discrimination at such institutions, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Education and Workforce.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2273",
-    "type": "S",
-    "title": "Wyoming Education Trust Modernization Act",
+    "title": "USCP Empowerment Act of 2026",
     "latestAction": {
       "text": "Motion to reconsider laid on the table Agreed to without objection.",
       "actionDate": "2026-12-16"
     },
-    "updateDate": "2026-12-17",
+    "updateDate": "2026-12-18",
     "sponsor": null,
     "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "11158",
-    "type": "HR",
-    "title": "Unaccompanied Children Protection and Accountability Act",
-    "latestAction": {
-      "text": "On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 204 - 213 (Roll no. 370).",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11503",
-    "type": "HR",
-    "title": "To amend the Securities Exchange Act of 1934 to establish enhanced disclosure and audit requirements for certain Chinese issuers identified under specified national security authorities, to require enhanced review of such issuers by the Securities and Exchange Commission, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11530",
-    "type": "HR",
-    "title": "To add additional outreach and coordination for the statutorily mandated Advisory Committee on Sub-Saharan Africa of the Export-Import Bank of the United States, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11474",
-    "type": "HR",
-    "title": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "2933",
-    "type": "S",
-    "title": "A bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer\".",
-    "latestAction": {
-      "text": "Motion to reconsider laid on the table Agreed to without objection.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "11511",
-    "type": "HR",
-    "title": "To ensure that polluters pay for, and remain responsible for, the cleanup of perfluoroalkyl and polyfluoroalkyl substances, and to protect passive receivers that manage such substances in compliance with applicable law from liability with respect to releases and threatened releases of such substances under the Comprehensive Environmental Response, Compensation, and Liability Act of 1980.",
-    "latestAction": {
-      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11496",
-    "type": "HR",
-    "title": "To amend the Internal Revenue Code of 1986 to establish an elective residence-based income tax for nonresident citizens of the United States, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Ways and Means.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "8375",
-    "type": "HR",
-    "title": "Medicare Advantage Improvement Act of 2026",
-    "latestAction": {
-      "text": "Sponsor introductory remarks on measure. (CR H3095)",
-      "actionDate": "2026-04-27"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 9,
-    "republicanCosponsors": 11
-  },
-  {
-    "congress": 119,
-    "number": "11532",
-    "type": "HR",
-    "title": "To promote accountability for organized crime, narcotics trafficking, repression of freedoms, and undermining of sovereignty in Albania through visa restrictions on responsible persons, to require quarterly reporting on Albanian government efforts against organized crime, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11523",
-    "type": "HR",
-    "title": "To amend the Internal Revenue Code of 1986 to clarify the spending requirement with respect to scholarship granting organizations.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Ways and Means.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "9250",
-    "type": "HR",
-    "title": "Great American Outdoors Act 250",
-    "latestAction": {
-      "text": "Placed on the Union Calendar, Calendar No. 817.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 10,
-    "republicanCosponsors": 10
-  },
-  {
-    "congress": 119,
-    "number": "11481",
-    "type": "HR",
-    "title": "To amend the Deficit Reduction Act of 2005 to make permanent the Money Follows the Person rebalancing demonstration.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "846",
-    "type": "HR",
-    "title": "SAD Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2025-01-31"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 20,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11519",
-    "type": "HR",
-    "title": "To amend the Internal Revenue Code of 1986 to allow parents pursuing a higher education degree to take the tax credit for expenses for household and dependent care services.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Ways and Means.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11518",
-    "type": "HR",
-    "title": "To authorize the collection of supplemental payments to increase congressional investments in medical research, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1681",
-    "type": "S",
-    "title": "Shenandoah Mountain Act",
-    "latestAction": {
-      "text": "Message on Senate action sent to the House.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "8092",
-    "type": "HR",
-    "title": "Native American Housing Assistance and Self-Determination Modernization Act of 2026",
-    "latestAction": {
-      "text": "Sponsor introductory remarks on measure. (CR H3080)",
-      "actionDate": "2026-04-23"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 19
-  },
-  {
-    "congress": 119,
-    "number": "225",
-    "type": "HJRES",
-    "title": "Providing for the appointment of James Dicke II as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-    "latestAction": {
-      "text": "Motion to reconsider laid on the table Agreed to without objection.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "10325",
-    "type": "HR",
-    "title": "To increase the mandatory contribution amount of Federal Home Loan Banks to the Affordable Housing Program, and for other purposes.",
-    "latestAction": {
-      "text": "Motion to Report Measure Defeated by the Yeas and Nays: 21 - 28.",
-      "actionDate": "2026-09-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "10770",
-    "type": "HR",
-    "title": "340B Rebate Model Delay Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-10-09"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 16,
     "republicanCosponsors": 4
   },
   {
     "congress": 119,
-    "number": "11477",
+    "number": "7273",
     "type": "HR",
-    "title": "To require interagency assessments of the Rassvet satellite communications network of, and to impose sanctions and other measures with respect to, the Russian Federation, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "2467",
-    "type": "HR",
-    "title": "America's Red Rock Wilderness Act",
-    "latestAction": {
-      "text": "Referred to the House Committee on Natural Resources.",
-      "actionDate": "2025-03-27"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 20,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "4122",
-    "type": "HR",
-    "title": "Health Care for Energy Workers Act of 2025",
-    "latestAction": {
-      "text": "Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-938, Part I.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 5
-  },
-  {
-    "congress": 119,
-    "number": "11506",
-    "type": "HR",
-    "title": "To amend title 18, United States Code, to limit former heads of Federal independent regulatory agencies from serving in certain private sector positions after leaving Government service, and for other purposes, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "7166",
-    "type": "HR",
-    "title": "Stop Online Ammunition Sales Act of 2026",
-    "latestAction": {
-      "text": "Referred to the House Committee on the Judiciary.",
-      "actionDate": "2026-01-20"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 20,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11194",
-    "type": "HR",
-    "title": "KEEP Medicaid Coverage Act of 2026",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-12-02"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 20,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11497",
-    "type": "HR",
-    "title": "To establish the Federal Artificial Intelligence Commission, to require general purpose AI models with systemic risk be reviewed before public access, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11468",
-    "type": "HR",
-    "title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include critical minerals, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2437",
-    "type": "S",
-    "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+    "title": "NASA Authorization Act",
     "latestAction": {
       "text": "Motion to reconsider laid on the table Agreed to without objection.",
       "actionDate": "2026-12-16"
     },
-    "updateDate": "2026-12-17",
+    "updateDate": "2026-12-18",
     "sponsor": null,
-    "democratCosponsors": 0,
+    "democratCosponsors": 2,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "11526",
+    "number": "2317",
     "type": "HR",
-    "title": "To enable students and other individuals who relocate to a different State to receive mental health professional services via telemedicine, and for other purposes.",
+    "title": "Northern Nevada Economic Development and Conservation Act of 2026",
     "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
+      "text": "House agreed to the Senate amendment with amendment pursuant to H.Res. 1703.",
       "actionDate": "2026-12-16"
     },
-    "updateDate": "2026-12-17",
+    "updateDate": "2026-12-18",
     "sponsor": null,
-    "democratCosponsors": 7,
+    "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "3447",
-    "type": "HR",
-    "title": "Chip Security Act",
+    "number": "224",
+    "type": "HJRES",
+    "title": "Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution.",
     "latestAction": {
-      "text": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 0.",
-      "actionDate": "2026-03-26"
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2026-12-16"
     },
-    "updateDate": "2026-12-17",
+    "updateDate": "2026-12-18",
     "sponsor": null,
-    "democratCosponsors": 10,
-    "republicanCosponsors": 10
-  },
-  {
-    "congress": 119,
-    "number": "1353",
-    "type": "S",
-    "title": "A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
-    "latestAction": {
-      "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany S. 1353 with instructions to report back forthwith with the following amendment (SA 7122) made in Senate.",
-      "actionDate": "2026-12-17"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 0,
+    "democratCosponsors": 1,
     "republicanCosponsors": 1
   },
   {
@@ -526,177 +64,639 @@
       "text": "Motion to reconsider laid on the table Agreed to without objection.",
       "actionDate": "2026-12-16"
     },
-    "updateDate": "2026-12-17",
+    "updateDate": "2026-12-18",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "1135",
-    "type": "S",
-    "title": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
+    "number": "1703",
+    "type": "HRES",
+    "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 2317, with an amendment.",
     "latestAction": {
       "text": "Motion to reconsider laid on the table Agreed to without objection.",
       "actionDate": "2026-12-16"
     },
-    "updateDate": "2026-12-17",
+    "updateDate": "2026-12-18",
     "sponsor": null,
     "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "227",
+    "type": "HJRES",
+    "title": "Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
+    "latestAction": {
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2026-12-16"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 1,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "11475",
-    "type": "HR",
-    "title": "To amend the Public Health Service Act to authorize certain grants (for youth suicide early intervention and prevention strategies) to be used for school personnel in elementary and secondary schools and students in secondary schools to receive student suicide awareness and prevention education and training, and for other purposes.",
+    "number": "223",
+    "type": "HJRES",
+    "title": "Providing for the appointment of Christine Udvar-Hazy as a citizen regent of the Board of Regents of the Smithsonian Institution.",
     "latestAction": {
-      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
       "actionDate": "2026-12-16"
     },
-    "updateDate": "2026-12-17",
+    "updateDate": "2026-12-18",
     "sponsor": null,
-    "democratCosponsors": 20,
-    "republicanCosponsors": 0
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "8540",
-    "type": "HR",
-    "title": "HCBS Access Act",
+    "number": "225",
+    "type": "HJRES",
+    "title": "Providing for the appointment of James Dicke II as a citizen regent of the Board of Regents of the Smithsonian Institution.",
     "latestAction": {
-      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Education and Workforce, Oversight and Government Reform, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-04-28"
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2026-12-16"
     },
-    "updateDate": "2026-12-17",
+    "updateDate": "2026-12-18",
     "sponsor": null,
-    "democratCosponsors": 20,
-    "republicanCosponsors": 0
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "11512",
-    "type": "HR",
-    "title": "To establish a program for the Export-Import Bank of the United States to share risks associated with the provision of guarantees, insurance, or credit, or the participation in the extension of credit, and for other purposes.",
+    "number": "228",
+    "type": "HJRES",
+    "title": "Providing for the reappointment of Denise O\u2019Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
     "latestAction": {
-      "text": "Referred to the House Committee on Financial Services.",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
       "actionDate": "2026-12-16"
     },
-    "updateDate": "2026-12-17",
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "1704",
+    "type": "HRES",
+    "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 6703, with amendments.",
+    "latestAction": {
+      "text": "On motion to suspend the rules and agree to the resolution Agreed to by the Yeas and Nays: (2/3 required): 408 - 15 (Roll no. 376).",
+      "actionDate": "2026-12-16"
+    },
+    "updateDate": "2026-12-18",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "3826",
+    "number": "11424",
     "type": "HR",
-    "title": "Expanding Access to Diabetes Self-Management Training Act of 2025",
-    "latestAction": {
-      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2025-06-06"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 11,
-    "republicanCosponsors": 5
-  },
-  {
-    "congress": 119,
-    "number": "6019",
-    "type": "S",
-    "title": "A bill to prohibit threats to a minor, and for other purposes.",
+    "title": "Sam Graves Water Resources Development Act of 2026",
     "latestAction": {
       "text": "Motion to reconsider laid on the table Agreed to without objection.",
       "actionDate": "2026-12-16"
     },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "8541",
-    "type": "HR",
-    "title": "Long-Term Care Workforce Support Act",
-    "latestAction": {
-      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Education and Workforce, Ways and Means, the Judiciary, House Administration, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-04-28"
-    },
-    "updateDate": "2026-12-17",
-    "sponsor": null,
-    "democratCosponsors": 15,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11478",
-    "type": "HR",
-    "title": "To authorize the Secretary of Education to make grants to support educational programs in civics and history, and for other purposes.",
-    "latestAction": {
-      "text": "Referred to the House Committee on Education and Workforce.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-17",
+    "updateDate": "2026-12-18",
     "sponsor": null,
     "democratCosponsors": 2,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "4299",
+    "number": "1144",
     "type": "HR",
-    "title": "Protecting Patient Access to Cancer and Complex Therapies Act",
+    "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025",
     "latestAction": {
-      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2025-07-07"
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2026-12-16"
     },
-    "updateDate": "2026-12-17",
+    "updateDate": "2026-12-18",
     "sponsor": null,
-    "democratCosponsors": 5,
-    "republicanCosponsors": 15
+    "democratCosponsors": 10,
+    "republicanCosponsors": 10
   },
   {
     "congress": 119,
-    "number": "11487",
-    "type": "HR",
-    "title": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments.",
+    "number": "1784",
+    "type": "S",
+    "title": "MAPS Act",
     "latestAction": {
-      "text": "Referred to the House Committee on Energy and Commerce.",
-      "actionDate": "2026-12-16"
+      "text": "Committee on Health, Education, Labor, and Pensions. Hearings held.",
+      "actionDate": "2026-03-19"
     },
-    "updateDate": "2026-12-17",
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 4
+  },
+  {
+    "congress": 119,
+    "number": "1924",
+    "type": "S",
+    "title": "Improving Mental Health Access for Students Act",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "actionDate": "2025-06-02"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 4,
+    "republicanCosponsors": 4
+  },
+  {
+    "congress": 119,
+    "number": "4053",
+    "type": "S",
+    "title": "A bill to take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.",
+    "latestAction": {
+      "text": "Committee on Indian Affairs. Ordered to be reported without amendment favorably.",
+      "actionDate": "2026-11-18"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5682",
+    "type": "HR",
+    "title": "To take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.",
+    "latestAction": {
+      "text": "Message on Senate action sent to the House.",
+      "actionDate": "2026-12-15"
+    },
+    "updateDate": "2026-12-18",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "8007",
+    "number": "226",
     "type": "HR",
-    "title": "SILVER Act",
+    "title": "Eastern Band of Cherokee Historic Lands Reacquisition Act",
     "latestAction": {
-      "text": "Referred to the House Committee on Agriculture.",
-      "actionDate": "2026-03-19"
+      "text": "Message on Senate action sent to the House.",
+      "actionDate": "2026-12-14"
     },
-    "updateDate": "2026-12-17",
+    "updateDate": "2026-12-18",
     "sponsor": null,
-    "democratCosponsors": 5,
-    "republicanCosponsors": 12
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "11517",
-    "type": "HR",
-    "title": "To amend title XI of the Social Security Act to provide for additional requirements for disclosing entities relating to the quality of care furnished at covered nursing facilities, and for other purposes.",
+    "number": "19",
+    "type": "S",
+    "title": "Anaktuvuk Pass Food Security Access Act",
     "latestAction": {
-      "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "actionDate": "2026-12-16"
+      "text": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "actionDate": "2026-12-08"
     },
-    "updateDate": "2026-12-17",
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "2290",
+    "type": "HR",
+    "title": "World War II Women's Memorial Location Act",
+    "latestAction": {
+      "text": "House agreed to Senate amendments with amendments pursuant to H. Res. 1697 (consideration: CR H7072-7113, H7146; text: CR H7072-7108)",
+      "actionDate": "2026-12-14"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 15,
+    "republicanCosponsors": 5
+  },
+  {
+    "congress": 119,
+    "number": "11270",
+    "type": "HR",
+    "title": "Farm, Food, and National Security Act of 2026",
+    "latestAction": {
+      "text": "Cloture motion on the measure presented in Senate. (CR S6539)",
+      "actionDate": "2026-12-15"
+    },
+    "updateDate": "2026-12-18",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4668",
+    "type": "S",
+    "title": "Protect College Sports Act of 2026",
+    "latestAction": {
+      "text": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 5,
+    "republicanCosponsors": 4
+  },
+  {
+    "congress": 119,
+    "number": "6644",
+    "type": "HR",
+    "title": "21st Century ROAD to Housing Act",
+    "latestAction": {
+      "text": "Became Public Law No: 119-101.",
+      "actionDate": "2026-07-11"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 11,
+    "republicanCosponsors": 9
+  },
+  {
+    "congress": 119,
+    "number": "6703",
+    "type": "HR",
+    "title": "America the Beautiful Act",
+    "latestAction": {
+      "text": "House agreed to Senate amendment with amendments pursuant to H. Res. 1704",
+      "actionDate": "2026-12-16"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "1353",
+    "type": "S",
+    "title": "A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
+    "latestAction": {
+      "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany S. 1353 with instructions to report back forthwith with the following amendment (SA 7122) made in Senate.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "855",
+    "type": "S",
+    "title": "Royalty Transparency Act",
+    "latestAction": {
+      "text": "Held at the desk.",
+      "actionDate": "2026-12-16"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "2440",
+    "type": "S",
+    "title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes.",
+    "latestAction": {
+      "text": "Held at the desk.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "8770",
+    "type": "HR",
+    "title": "SAFEGUARDS Act of 2026",
+    "latestAction": {
+      "text": "Message on Senate action sent to the House.",
+      "actionDate": "2026-12-16"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 5
+  },
+  {
+    "congress": 119,
+    "number": "2511",
+    "type": "S",
+    "title": "College Transparency Act",
+    "latestAction": {
+      "text": "Held at the desk.",
+      "actionDate": "2026-12-16"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 10,
+    "republicanCosponsors": 10
+  },
+  {
+    "congress": 119,
+    "number": "8730",
+    "type": "HR",
+    "title": "Connected Vehicle Security Act of 2026",
+    "latestAction": {
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 11,
+    "republicanCosponsors": 9
+  },
+  {
+    "congress": 119,
+    "number": "11560",
+    "type": "HR",
+    "title": "Safer Sports for Athletes Act of 2026",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11564",
+    "type": "HR",
+    "title": "Panama Canal Zone Veterans Act of 2026",
+    "latestAction": {
+      "text": "Referred to the House Committee on Veterans' Affairs.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 5,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "11555",
+    "type": "HR",
+    "title": "HEART Foundation Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Energy and Commerce.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "11540",
+    "type": "HR",
+    "title": "Creating Access to Residency Education Act of 2026",
+    "latestAction": {
+      "text": "Referred to the House Committee on Energy and Commerce.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11551",
+    "type": "HR",
+    "title": "Commission on the American Workforce Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Education and Workforce.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11556",
+    "type": "HR",
+    "title": "SWINDLE Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Energy and Commerce.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "1708",
+    "type": "HRES",
+    "title": "Calling for the immediate and unconditional release of Dr. Hussam Abu Safiya, a Palestinian pediatrician and director of Kamal Adwan Hospital in the Gaza Strip, who has been unlawfully and arbitrarily detained without charge by the Government of Israel since December 27, 2024.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Foreign Affairs.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 20,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "1707",
+    "type": "HRES",
+    "title": "Expressing the need for the Federal Government to establish a national biodiversity strategy for protecting biodiversity for current and future generations.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Natural Resources.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "925",
+    "type": "HRES",
+    "title": "Condemning the Government of Iran's state-sponsored persecution of the Baha'i minority in Iran and the continued violation of the Universal Declaration of Human Rights and the International Covenant on Civil and Political Rights.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Foreign Affairs.",
+      "actionDate": "2025-12-03"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 14,
+    "republicanCosponsors": 6
+  },
+  {
+    "congress": 119,
+    "number": "11574",
+    "type": "HR",
+    "title": "To amend the Federal Election Campaign Act of 1971 to prohibit campaign-related activity by government contractors in certain cases, and for other purposes.",
+    "latestAction": {
+      "text": "Referred to the House Committee on House Administration.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11569",
+    "type": "HR",
+    "title": "To amend title XVIII of the Social Security Act to provide for the guaranteed issue of Medigap policies to all Medigap-eligible Medicare beneficiaries and Medicare Advantage enrollees, and for other purposes.",
+    "latestAction": {
+      "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "9773",
+    "type": "HR",
+    "title": "Permanent Trump Secure Border Act",
+    "latestAction": {
+      "text": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 16 - 14.",
+      "actionDate": "2026-07-21"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "3791",
+    "type": "HR",
+    "title": "EMS Counts Act",
+    "latestAction": {
+      "text": "Referred to the House Committee on Education and Workforce.",
+      "actionDate": "2025-06-05"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 7,
+    "republicanCosponsors": 3
+  },
+  {
+    "congress": 119,
+    "number": "11562",
+    "type": "HR",
+    "title": "To require interstate reciprocity of medical professional liability insurance coverage and physician licensure with respect to childhood cancer treatment.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Energy and Commerce.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "11563",
+    "type": "HR",
+    "title": "To authorize appropriations for the Center for AI Standards and Innovation, and for other purposes.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Science, Space, and Technology.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "11536",
+    "type": "HR",
+    "title": "To amend the Food, Agriculture, Conservation, and Trade Act of 1990 to add food nutrient quality and density as an area of focus for centers of excellence at 1890s Institutions, and for other purposes.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Agriculture.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 3,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11539",
+    "type": "HR",
+    "title": "To amend the Internal Revenue Code of 1986 to provide a public safety wellness credit.",
+    "latestAction": {
+      "text": "Referred to the House Committee on Ways and Means.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "11566",
+    "type": "HR",
+    "title": "To amend title 28, United States Code, with regard to counsel for persons proceeding in forma pauperis.",
+    "latestAction": {
+      "text": "Referred to the House Committee on the Judiciary.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "11548",
+    "type": "HR",
+    "title": "To reform the immigration system of the United States, restructure Federal immigration enforcement, strengthen identification, transparency, and accountability requirements for Federal immigration enforcement personnel, reform standards governing civil liability for Federal law enforcement officers, establish an independent immigration court system, strengthen due process and access to legal representation in immigration proceedings, uphold protections for unaccompanied migrant children, codify congressional oversight requirements, enact a moratorium on certain Department of Homeland Security contracts relating to the use and implementation of surveillance and data analytics technologies, reform civil immigration detention, establish reapplication and re-vetting requirements for certain Federal law enforcement personnel, strengthen hiring, vetting, and training standards for immigration enforcement personnel, establish a new state and local law enforcement partnership program, prohibit discriminatory profiling in immigration enforcement, and for other purposes.",
+    "latestAction": {
+      "text": "Referred to the Committee on the Judiciary, and in addition to the Committees on Homeland Security, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "3307",
+    "type": "HR",
+    "title": "Eastern Mediterranean Gateway Act",
+    "latestAction": {
+      "text": "Received in the Senate.",
+      "actionDate": "2026-12-16"
+    },
+    "updateDate": "2026-12-18",
+    "sponsor": null,
+    "democratCosponsors": 14,
+    "republicanCosponsors": 6
   }
 ]
