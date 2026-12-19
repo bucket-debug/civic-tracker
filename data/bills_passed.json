@@ -1,16 +1,30 @@
 [
   {
     "congress": 119,
-    "number": "6644",
-    "type": "HR",
-    "title": "21st Century ROAD to Housing Act",
+    "number": "331",
+    "type": "S",
+    "title": "HALT Fentanyl Act",
     "latestAction": {
-      "text": "Became Public Law No: 119-101.",
-      "actionDate": "2026-07-11"
+      "text": "Became Public Law No: 119-26.",
+      "actionDate": "2025-07-16"
     },
-    "updateDate": "2026-12-18",
+    "updateDate": "2026-12-19",
     "sponsor": null,
-    "democratCosponsors": 11,
-    "republicanCosponsors": 9
+    "democratCosponsors": 6,
+    "republicanCosponsors": 13
+  },
+  {
+    "congress": 119,
+    "number": "25",
+    "type": "HJRES",
+    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".",
+    "latestAction": {
+      "text": "Became Public Law No: 119-5.",
+      "actionDate": "2025-04-10"
+    },
+    "updateDate": "2026-12-19",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 8
   }
 ]
