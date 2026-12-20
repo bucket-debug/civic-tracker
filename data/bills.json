@@ -1,143 +1,129 @@
 [
   {
     "congress": 119,
-    "number": "375",
-    "type": "HR",
-    "title": "Continued Rapid Ohia Death Response Act of 2025",
+    "number": "763",
+    "type": "SRES",
+    "title": "A resolution recognizing the strategic importance of the Arctic region and supporting continued congressional engagement with Arctic allies and partners.",
     "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
+      "text": "Resolution agreed to in Senate with an amendment and an amended preamble by Unanimous Consent.",
+      "actionDate": "2026-12-20"
     },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "527",
-    "type": "S",
-    "title": "A bill to require the Federal Trade Commission to study the role of intermediaries in the pharmaceutical supply chain and provide Congress with appropriate policy recommendations, and for other purposes.",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 6,
-    "republicanCosponsors": 7
-  },
-  {
-    "congress": 119,
-    "number": "6",
-    "type": "SCONRES",
-    "title": "A concurrent resolution expressing the sense of Congress that tax-exempt fraternal benefit societies have historically provided and continue to provide critical benefits to the people and communities of the United States.",
-    "latestAction": {
-      "text": "Referred to the Committee on Finance. (text: CR S374)",
-      "actionDate": "2025-01-24"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 10,
-    "republicanCosponsors": 10
-  },
-  {
-    "congress": 119,
-    "number": "638",
-    "type": "S",
-    "title": "A bill to amend the Act of June 22, 1948.",
-    "latestAction": {
-      "text": "Held at the desk.",
-      "actionDate": "2026-12-17"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1628",
-    "type": "HR",
-    "title": "761st Tank Battalion Congressional Gold Medal Act",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
     "democratCosponsors": 4,
-    "republicanCosponsors": 16
+    "republicanCosponsors": 3
   },
   {
     "congress": 119,
-    "number": "2071",
+    "number": "9600",
     "type": "HR",
-    "title": "Save Our Shrimpers Act",
+    "title": "Common Sense 250 Act of 2026",
     "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
+      "text": "Passed Senate with an amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
     },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 3,
-    "republicanCosponsors": 17
-  },
-  {
-    "congress": 119,
-    "number": "1964",
-    "type": "HR",
-    "title": "Las Cruces Bataan Memorial Clinic Act",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1919",
-    "type": "HR",
-    "title": "Anti-CBDC Surveillance State Act",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
     "democratCosponsors": 0,
-    "republicanCosponsors": 20
+    "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "1829",
+    "number": "2290",
     "type": "HR",
-    "title": "Apache County and Navajo County Conveyance Act of 2026",
+    "title": "World War II Women's Memorial Location Act",
+    "latestAction": {
+      "text": "Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 15,
+    "republicanCosponsors": 5
+  },
+  {
+    "congress": 119,
+    "number": "4668",
+    "type": "S",
+    "title": "Protect College Sports Act of 2026",
+    "latestAction": {
+      "text": "Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 5,
+    "republicanCosponsors": 4
+  },
+  {
+    "congress": 119,
+    "number": "2019",
+    "type": "S",
+    "title": "TRAPS Act",
+    "latestAction": {
+      "text": "Passed Senate with an amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 8,
+    "republicanCosponsors": 4
+  },
+  {
+    "congress": 119,
+    "number": "1353",
+    "type": "S",
+    "title": "A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
+    "latestAction": {
+      "text": "Senate agreed, under the order of 12/20/2026, having achieved 60 votes in the affirmative, to the House amendment to S. 1353 by Yea-Nay Vote. 73 - 25. Record Vote Number: 339.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "8597",
+    "type": "HR",
+    "title": "Air Traffic Situational Awareness Enhancement Act",
+    "latestAction": {
+      "text": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 772.",
+      "actionDate": "2026-12-10"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "1874",
+    "type": "S",
+    "title": "Title VIII Nursing Workforce Reauthorization Act of 2026",
+    "latestAction": {
+      "text": "Passed Senate with an amendment by Unanimous Consent.",
+      "actionDate": "2026-12-19"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 14,
+    "republicanCosponsors": 4
+  },
+  {
+    "congress": 119,
+    "number": "4110",
+    "type": "S",
+    "title": "EMPOWER for Health Act",
     "latestAction": {
       "text": "Passed Senate with an amendment by Unanimous Consent.",
       "actionDate": "2026-12-18"
     },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
     "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "925",
-    "type": "S",
-    "title": "A bill to amend the Internal Revenue Code of 1986 to provide a tax credit for working family caregivers.",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on Finance.",
-      "actionDate": "2025-03-11"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 10,
-    "republicanCosponsors": 5
+    "republicanCosponsors": 1
   },
   {
     "congress": 119,
@@ -148,24 +134,10 @@
       "text": "Passed Senate with an amendment by Unanimous Consent.",
       "actionDate": "2026-12-18"
     },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
     "democratCosponsors": 2,
     "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "2159",
-    "type": "HR",
-    "title": "Count the Crimes to Cut Act",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 2
   },
   {
     "congress": 119,
@@ -176,136 +148,10 @@
       "text": "Passed Senate with an amendment by Unanimous Consent.",
       "actionDate": "2026-12-18"
     },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2488",
-    "type": "HR",
-    "title": "To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office\".",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 18,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
-    "number": "3100",
-    "type": "HR",
-    "title": "CHILD Act of 2026",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 3
-  },
-  {
-    "congress": 119,
-    "number": "2317",
-    "type": "HR",
-    "title": "Northern Nevada Economic Development and Conservation Act of 2026",
-    "latestAction": {
-      "text": "Senate agreed to the House amendment to Senate amendment to H.R. 2317 by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1787",
-    "type": "S",
-    "title": "A bill to establish the Dolores River National Conservation Area and the Dolores River Special Management Area in the State of Colorado, to protect private water rights in the State, and for other purposes.",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1784",
-    "type": "S",
-    "title": "A bill to improve coordination of Federal efforts to identify and mitigate health and national security risks through maintaining a list of essential medicines, conducting a risk assessment of essential medicine supply chains, and creating a monitoring system to map essential medicine supply chains using data analytics.",
-    "latestAction": {
-      "text": "Message on Senate action sent to the House.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 4
-  },
-  {
-    "congress": 119,
-    "number": "1892",
-    "type": "S",
-    "title": "A bill to clarify that amounts from declinations should be deposited in the Crime Victims Fund and to temporarily provide additional deposits into the Crime Victims Fund.",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on the Judiciary.",
-      "actionDate": "2025-05-22"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 10,
-    "republicanCosponsors": 10
-  },
-  {
-    "congress": 119,
-    "number": "1924",
-    "type": "S",
-    "title": "A bill to add suicide prevention resources to school identification cards.",
-    "latestAction": {
-      "text": "Message on Senate action sent to the House.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 4,
-    "republicanCosponsors": 4
-  },
-  {
-    "congress": 119,
-    "number": "2220",
-    "type": "S",
-    "title": "A bill to expand presumptions of exposure by members of the Armed Forces to toxic substances, and for other purposes.",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 779.",
-      "actionDate": "2026-12-17"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "4288",
-    "type": "HR",
-    "title": "To name the Department of Veterans Affairs community-based outpatient clinic in San Jose, California, as the \"Corporal Patrick D. Tillman VA Clinic\".",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 15,
-    "republicanCosponsors": 5
   },
   {
     "congress": 119,
@@ -313,390 +159,544 @@
     "type": "HR",
     "title": "Wabeno Economic Development Act",
     "latestAction": {
-      "text": "Passed Senate with an amendment by Unanimous Consent.",
+      "text": "Passed Senate with amendments by Unanimous Consent.",
       "actionDate": "2026-12-18"
     },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "4283",
+    "number": "11270",
     "type": "HR",
-    "title": "To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\".",
+    "title": "Farm, Food, and National Security Act of 2026",
     "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "text": "Presented to President.",
       "actionDate": "2026-12-18"
     },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
-    "democratCosponsors": 9,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "4784",
+    "type": "S",
+    "title": "National Defense Authorization Act for Fiscal Year 2027",
+    "latestAction": {
+      "text": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "1316",
+    "type": "S",
+    "title": "Strong Communities Act of 2025",
+    "latestAction": {
+      "text": "Passed Senate with an amendment by Voice Vote.",
+      "actionDate": "2026-12-19"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 11,
     "republicanCosponsors": 5
   },
   {
     "congress": 119,
-    "number": "2440",
-    "type": "S",
-    "title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes.",
+    "number": "255",
+    "type": "HR",
+    "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"Lieutenant General Bernie Mittemeyer VA Clinic\".",
     "latestAction": {
-      "text": "Held at the desk.",
-      "actionDate": "2026-12-17"
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
     },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 5,
+    "republicanCosponsors": 15
+  },
+  {
+    "congress": 119,
+    "number": "3307",
+    "type": "HR",
+    "title": "Eastern Mediterranean Gateway Act",
+    "latestAction": {
+      "text": "Passed Senate without amendment by Voice Vote.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 14,
+    "republicanCosponsors": 6
+  },
+  {
+    "congress": 119,
+    "number": "4523",
+    "type": "HR",
+    "title": "To make technical amendments to title 49, United States Code, as necessary to improve the Code.",
+    "latestAction": {
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "2913",
-    "type": "S",
-    "title": "A bill to prohibit the use of appropriated funds to eliminate, consolidate, or otherwise restructure any office within the Department of Education that administers or enforces programs serving individuals with disabilities.",
+    "number": "4465",
+    "type": "HR",
+    "title": "To amend chapters 4, 10, and 131 of title 5, United States Code, as necessary to keep those chapters current and to correct related technical errors.",
     "latestAction": {
-      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "actionDate": "2025-09-18"
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
     },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
-    "democratCosponsors": 15,
+    "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "2807",
-    "type": "S",
-    "title": "A bill to amend title 38, United States Code, to modify the applicability of the authority to reconsider decisions of the Secretary of Veterans Affairs or the Secretary of the Army to inter remains or honor the memory of a person in a national cemetery, and for other purposes.",
+    "number": "4499",
+    "type": "HR",
+    "title": "To make technical amendments to update statutory references to provisions reclassified to title 34, United States Code, and to correct related technical errors.",
     "latestAction": {
-      "text": "Held at the desk.",
-      "actionDate": "2026-12-17"
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
     },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
-    "democratCosponsors": 3,
-    "republicanCosponsors": 2
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "2732",
-    "type": "S",
-    "title": "A bill to strengthen employee cost savings suggestions programs within the Federal Government.",
+    "number": "4584",
+    "type": "HR",
+    "title": "To make technical amendments to update statutory references to certain provisions which were formerly classified to chapters 14 and 19 of title 25, United States Code, and to correct related technical errors.",
     "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 774.",
-      "actionDate": "2026-12-16"
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
     },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5182",
+    "type": "HR",
+    "title": "To make improvements in the enactment of title 54, United States Code, into a positive law title and to correct related technical errors.",
+    "latestAction": {
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5174",
+    "type": "HR",
+    "title": "To make revisions in title 51, United States Code, as necessary to keep the title current, and to make technical amendments to improve the United States Code.",
+    "latestAction": {
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "5210",
+    "type": "HR",
+    "title": "To make technical amendments to update statutory references to certain provisions classified to title 2, United States Code, title 50, United States Code, and title 52, United States Code, and to correct related technical errors.",
+    "latestAction": {
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "977",
+    "type": "SRES",
+    "title": "A resolution recognizing the 85th anniversary of the Civil Air Patrol.",
+    "latestAction": {
+      "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 5,
+    "republicanCosponsors": 8
+  },
+  {
+    "congress": 119,
+    "number": "226",
+    "type": "HJRES",
+    "title": "Providing for the appointment of Hope Eccles as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+    "latestAction": {
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "223",
+    "type": "HJRES",
+    "title": "Providing for the appointment of Christine Udvar-Hazy as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+    "latestAction": {
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "227",
+    "type": "HJRES",
+    "title": "Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
+    "latestAction": {
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "228",
+    "type": "HJRES",
+    "title": "Providing for the reappointment of Denise O\u2019Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
+    "latestAction": {
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "224",
+    "type": "HJRES",
+    "title": "Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+    "latestAction": {
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "225",
+    "type": "HJRES",
+    "title": "Providing for the appointment of James Dicke II as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+    "latestAction": {
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "6061",
+    "type": "S",
+    "title": "A bill to amend the Export Control Reform Act of 2018 to require that entities majority-owned by entities on the Entity List or the Military End-User List be subject to the same export restrictions, and for other purposes.",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2026-12-17"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 8
+  },
+  {
+    "congress": 119,
+    "number": "11424",
+    "type": "HR",
+    "title": "Sam Graves Water Resources Development Act of 2026",
+    "latestAction": {
+      "text": "Passed Senate without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-19"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "1007",
+    "type": "SRES",
+    "title": "A resolution amending the Standing Rules of the Senate to expedite consideration of matters on which cloture has been filed.",
+    "latestAction": {
+      "text": "Referred to the Committee on Rules and Administration.",
+      "actionDate": "2026-12-19"
+    },
+    "updateDate": "2026-12-20",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "2858",
+    "number": "6087",
     "type": "S",
-    "title": "A bill to improve research and data collection on stillbirths, and for other purposes.",
+    "title": "A bill to amend the Rebuilding Economic Prosperity and Opportunity for Ukrainians Act to require the prompt seizure of Russian sovereign assets for the benefit of Ukraine, and for other purposes.",
     "latestAction": {
-      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-      "actionDate": "2025-09-18"
+      "text": "Read twice and referred to the Committee on Foreign Relations.",
+      "actionDate": "2026-12-19"
     },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 10,
-    "republicanCosponsors": 10
-  },
-  {
-    "congress": 119,
-    "number": "5645",
-    "type": "HR",
-    "title": "Pray Safe Act of 2025",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 9,
-    "republicanCosponsors": 11
-  },
-  {
-    "congress": 119,
-    "number": "2955",
-    "type": "S",
-    "title": "A bill to amend title 18, United States Code, to establish Federal penalties for the knowing and intentional administration of any abortion-inducing drug to a woman without her informed consent, if the abortion-inducing drug has been shipped or transported in interstate commerce, and for other purposes.",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on the Judiciary.",
-      "actionDate": "2025-09-30"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 20
-  },
-  {
-    "congress": 119,
-    "number": "6099",
-    "type": "HR",
-    "title": "To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 15,
-    "republicanCosponsors": 5
-  },
-  {
-    "congress": 119,
-    "number": "6006",
-    "type": "HR",
-    "title": "To designate the facility of the United States Postal Service located at 401 North Elm Street in Tuskegee, Alabama, as the \"Tuskegee Airmen Memorial Post Office\".",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 8,
-    "republicanCosponsors": 5
-  },
-  {
-    "congress": 119,
-    "number": "6703",
-    "type": "HR",
-    "title": "America the Beautiful Act",
-    "latestAction": {
-      "text": "Message on Senate action sent to the House.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "6963",
-    "type": "HR",
-    "title": "To designate the community-based outpatient clinic of the Department of Veterans Affairs in Lafayette, Louisiana, as the \"Rodney C. Hamilton Sr. VA Clinic\".",
+    "number": "1009",
+    "type": "SRES",
+    "title": "A resolution recognizing December 15, 2026, as a \"Congressional Day of Prayer and Fasting\" and calling on believers across the United States to pray and fast for the United States.",
     "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
+      "text": "Referred to the Committee on the Judiciary.",
+      "actionDate": "2026-12-19"
     },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 3
-  },
-  {
-    "congress": 119,
-    "number": "3615",
-    "type": "S",
-    "title": "A bill to amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on Finance.",
-      "actionDate": "2026-01-12"
-    },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
     "democratCosponsors": 0,
-    "republicanCosponsors": 2
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "6685",
-    "type": "HR",
-    "title": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.",
+    "number": "1008",
+    "type": "SRES",
+    "title": "A resolution amending the Standing Rules of the Senate to limit debate on motions to proceed.",
     "latestAction": {
-      "text": "Message on Senate action sent to the House.",
-      "actionDate": "2026-12-17"
+      "text": "Referred to the Committee on Rules and Administration.",
+      "actionDate": "2026-12-19"
     },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
-    "democratCosponsors": 8,
-    "republicanCosponsors": 10
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "3442",
+    "number": "4",
     "type": "S",
-    "title": "A bill to amend title II of the Social Security Act to eliminate the waiting periods for disability insurance benefits and Medicare coverage for individuals with metastatic breast cancer, and for other purposes.",
+    "title": "A bill to provide for the long-term improvement of Historically Black Colleges and Universities, and for other purposes.",
     "latestAction": {
-      "text": "Read twice and referred to the Committee on Finance.",
-      "actionDate": "2025-12-11"
+      "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "actionDate": "2026-12-20"
     },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
-    "democratCosponsors": 15,
+    "democratCosponsors": 3,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "6088",
+    "type": "S",
+    "title": "A bill to require the Under Secretary of Commerce for Industry and Security to require a license for the export, reexport, or in-country transfer of certain integrated circuits, and for other purposes.",
+    "latestAction": {
+      "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 3,
     "republicanCosponsors": 4
   },
   {
     "congress": 119,
-    "number": "3634",
+    "number": "6086",
     "type": "S",
-    "title": "A bill to express the sense of Congress regarding the conduct by the Netanyahu administration in Gaza and to impose sanctions to discourage governments from obstructing humanitarian assistance, and for other purposes.",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on Foreign Relations.",
-      "actionDate": "2026-01-14"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 3,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "3694",
-    "type": "S",
-    "title": "A bill to provide for the development of transportation demand management strategies, and for other purposes.",
-    "latestAction": {
-      "text": "Read twice and referred to the Committee on Environment and Public Works.",
-      "actionDate": "2026-01-27"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 3,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "3719",
-    "type": "S",
-    "title": "A bill to authorize the Secretary of the Interior to provide funding for the National Law Enforcement Museum, and for other purposes.",
-    "latestAction": {
-      "text": "Committee on Energy and Natural Resources. Hearings held.",
-      "actionDate": "2026-12-09"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "7273",
-    "type": "HR",
-    "title": "NASA Authorization Act",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "4189",
-    "type": "S",
-    "title": "A bill to reduce the price of insulin and provide for patient protections with respect to the cost of insulin.",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 552.",
-      "actionDate": "2026-08-07"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 8,
-    "republicanCosponsors": 11
-  },
-  {
-    "congress": 119,
-    "number": "4110",
-    "type": "S",
-    "title": "A bill to revise and extend health workforce programs under title VII of the Public Health Service Act.",
-    "latestAction": {
-      "text": "Passed Senate with an amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "7365",
-    "type": "HR",
-    "title": "To designate the facility of the United States Postal Service located at 1225 Kempsville Road in Virginia Beach, Virginia, as the \"Colonel Edward Shames Post Office Building\".",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 5,
-    "republicanCosponsors": 5
-  },
-  {
-    "congress": 119,
-    "number": "4111",
-    "type": "S",
-    "title": "A bill to amend the Internal Revenue Code of 1986 to impose a windfall profits excise tax on crude oil and to rebate the tax collected back to individual taxpayers, and for other purposes.",
+    "title": "A bill to amend the Internal Revenue Code of 1986 to create a refundable tax credit for infertility care expenses.",
     "latestAction": {
       "text": "Read twice and referred to the Committee on Finance.",
-      "actionDate": "2026-03-17"
+      "actionDate": "2026-12-19"
     },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
-    "democratCosponsors": 13,
+    "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "8326",
-    "type": "HR",
-    "title": "To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
+    "number": "1010",
+    "type": "SRES",
+    "title": "A resolution commemorating the 150th anniversary of the American Library Association.",
     "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
+      "text": "Referred to the Committee on the Judiciary.",
+      "actionDate": "2026-12-20"
     },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
-    "democratCosponsors": 9,
-    "republicanCosponsors": 3
+    "democratCosponsors": 1,
+    "republicanCosponsors": 2
   },
   {
     "congress": 119,
-    "number": "8419",
-    "type": "HR",
-    "title": "To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
+    "number": "8",
+    "type": "S",
+    "title": "A bill to ensure that nitrile glove procurements comply with the requirements of the Make PPE in America Act, and for other purposes.",
     "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
+      "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
     },
-    "updateDate": "2026-12-19",
-    "sponsor": null,
-    "democratCosponsors": 7,
-    "republicanCosponsors": 5
-  },
-  {
-    "congress": 119,
-    "number": "8225",
-    "type": "HR",
-    "title": "To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
     "democratCosponsors": 0,
-    "republicanCosponsors": 3
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "4318",
+    "number": "1011",
+    "type": "SRES",
+    "title": "A resolution amending the Standing Rules of the Senate to ban sexual relationships between Senators and Senate employees.",
+    "latestAction": {
+      "text": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "3",
     "type": "S",
-    "title": "A bill to amend title 39, United States Code, to extend the authority of the United States Postal Service to issue a semipostal stamp to raise funds for breast cancer research.",
+    "title": "A bill to designate Tiananmen Square Memorial Boulevard in Washington, District of Columbia, and for other purposes.",
     "latestAction": {
       "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "actionDate": "2026-04-16"
+      "actionDate": "2026-12-20"
     },
-    "updateDate": "2026-12-19",
+    "updateDate": "2026-12-20",
     "sponsor": null,
-    "democratCosponsors": 8,
-    "republicanCosponsors": 7
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "7",
+    "type": "S",
+    "title": "A bill to direct the Administrator of General Services to provide to the Board of Regents of the Smithsonian Institution the right of first refusal for the transfer of the Orville Wright Federal Building site in Washington, District of Columbia, to the Smithsonian Institution for the Smithsonian American Women's History Museum.",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Environment and Public Works.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "1012",
+    "type": "SRES",
+    "title": "A resolution honoring the courage and humanitarian legacy of Archbishop Damaskinos of Athens during the Holocaust.",
+    "latestAction": {
+      "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "10",
+    "type": "S",
+    "title": "A bill to combat illegal, unreported, and unregulated fishing at its sources globally, and for other purposes.",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "1013",
+    "type": "SRES",
+    "title": "A resolution commending the unwavering service and commitment of the South Carolina Air National Guard.",
+    "latestAction": {
+      "text": "Referred to the Committee on Armed Services.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "1",
+    "type": "S",
+    "title": "A bill to amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Environment and Public Works.",
+      "actionDate": "2026-12-20"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "273",
+    "type": "S",
+    "title": "Small Business Child Care Investment Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 9.",
+      "actionDate": "2025-02-10"
+    },
+    "updateDate": "2026-12-20",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 2
   }
 ]
