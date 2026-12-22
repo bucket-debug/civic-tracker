@@ -1,451 +1,157 @@
 [
   {
     "congress": 119,
-    "number": "1353",
-    "type": "S",
-    "title": "A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
+    "number": "108",
+    "type": "SJRES",
+    "title": "A joint resolution providing for congressional disapproval of the proposed foreign military sales to the Government of Ukraine of certain defense articles and services.",
     "latestAction": {
-      "text": "Senate agreed, under the order of 12/20/2026, having achieved 60 votes in the affirmative, to the House amendment to S. 1353 by Yea-Nay Vote. 73 - 25. Record Vote Number: 339.",
-      "actionDate": "2026-12-20"
+      "text": "Read twice and referred to the Committee on Foreign Relations.",
+      "actionDate": "2026-02-12"
     },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "2440",
-    "type": "S",
-    "title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes.",
-    "latestAction": {
-      "text": "Held at the desk.",
-      "actionDate": "2026-12-17"
-    },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "6019",
-    "type": "S",
-    "title": "James T. Woods Act",
+    "number": "137",
+    "type": "SJRES",
+    "title": "A joint resolution providing for congressional disapproval of the proposed foreign military sale to the Government of Israel of certain defense articles and services.",
     "latestAction": {
-      "text": "Presented to President.",
-      "actionDate": "2026-12-18"
+      "text": "Read twice and referred to the Committee on Foreign Relations.",
+      "actionDate": "2026-03-19"
     },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "8730",
-    "type": "HR",
-    "title": "Connected Vehicle Security Act of 2026",
-    "latestAction": {
-      "text": "Motion to reconsider laid on the table Agreed to without objection.",
-      "actionDate": "2026-12-17"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 11,
-    "republicanCosponsors": 9
-  },
-  {
-    "congress": 119,
-    "number": "1704",
-    "type": "HRES",
-    "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 6703, with amendments.",
-    "latestAction": {
-      "text": "On motion to suspend the rules and agree to the resolution Agreed to by the Yeas and Nays: (2/3 required): 408 - 15 (Roll no. 376). (text: CR H7494)",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "9237",
-    "type": "HR",
-    "title": "Major Richard Star Take Care of America\u2019s Veterans Act",
-    "latestAction": {
-      "text": "Motion to reconsider laid on the table Agreed to without objection.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 20
-  },
-  {
-    "congress": 119,
-    "number": "7273",
-    "type": "HR",
-    "title": "NASA Authorization Act",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "5985",
-    "type": "S",
-    "title": "A bill to extend the authority of the Export-Import Bank of the United States, and for other purposes.",
-    "latestAction": {
-      "text": "Presented to President.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "11346",
-    "type": "HR",
-    "title": "D.C. Violent Crime Accountability Act",
-    "latestAction": {
-      "text": "On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 217 - 206 (Roll no. 374).",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "3334",
-    "type": "HR",
-    "title": "USCP Empowerment Act of 2026",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Rules and Administration.",
-      "actionDate": "2026-12-17"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 4
-  },
-  {
-    "congress": 119,
-    "number": "11424",
-    "type": "HR",
-    "title": "Sam Graves Water Resources Development Act of 2026",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-19"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "7613",
-    "type": "HR",
-    "title": "ROTOR Act",
-    "latestAction": {
-      "text": "Motion to reconsider laid on the table Agreed to without objection.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 7,
-    "republicanCosponsors": 13
-  },
-  {
-    "congress": 119,
-    "number": "6088",
-    "type": "S",
-    "title": "Export Controls Modernization Act of 2026",
-    "latestAction": {
-      "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
-      "actionDate": "2026-12-20"
-    },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
     "democratCosponsors": 3,
-    "republicanCosponsors": 4
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "11115",
-    "type": "HR",
-    "title": "Fuel Freedom Act of 2026",
+    "number": "1705",
+    "type": "HRES",
+    "title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian American community.",
     "latestAction": {
-      "text": "On motion to suspend the rules and pass the bill, as amended Failed by the Yeas and Nays: (2/3 required): 117 - 301 (Roll no. 371).",
-      "actionDate": "2026-12-16"
+      "text": "The title of the measure was amended. Agreed to without objection.",
+      "actionDate": "2026-12-21"
     },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
     "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "282",
+    "type": "S",
+    "title": "Katahdin Woods and Waters National Monument Access Act",
+    "latestAction": {
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2026-12-21"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "2290",
+    "type": "HR",
+    "title": "World War II Women's Memorial Location Act",
+    "latestAction": {
+      "text": "Message on Senate action sent to the House.",
+      "actionDate": "2026-12-21"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 15,
+    "republicanCosponsors": 5
+  },
+  {
+    "congress": 119,
+    "number": "1697",
+    "type": "HRES",
+    "title": "Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments.",
+    "latestAction": {
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2026-12-14"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "864",
+    "type": "SRES",
+    "title": "A resolution expressing support for the designation of the week of September 19 through September 26, 2026, as \"National Estuaries Week\".",
+    "latestAction": {
+      "text": "Referred to the Committee on Environment and Public Works. (text: CR S4801-4802)",
+      "actionDate": "2026-09-17"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 17,
     "republicanCosponsors": 2
   },
   {
     "congress": 119,
-    "number": "1135",
-    "type": "S",
-    "title": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
-    "latestAction": {
-      "text": "Presented to President.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "2306",
-    "type": "HR",
-    "title": "Adams Memorial-Great American Heroes Act",
-    "latestAction": {
-      "text": "Motion to reconsider laid on the table Agreed to without objection.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 5,
-    "republicanCosponsors": 3
-  },
-  {
-    "congress": 119,
-    "number": "2933",
-    "type": "S",
-    "title": "A bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer\".",
-    "latestAction": {
-      "text": "Presented to President.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "2437",
-    "type": "S",
-    "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
-    "latestAction": {
-      "text": "Presented to President.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "3313",
-    "type": "S",
-    "title": "Wintergreen Emergency Egress Act",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 680.",
-      "actionDate": "2026-09-23"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "2273",
-    "type": "S",
-    "title": "Wyoming Education Trust Modernization Act",
-    "latestAction": {
-      "text": "Presented to President.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "293",
-    "type": "SRES",
-    "title": "A resolution commending the Minnesota Frost for winning the 2025 Professional Women's Hockey League Championship.",
-    "latestAction": {
-      "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S3478; text: CR S3476-3477)",
-      "actionDate": "2025-06-18"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "3219",
-    "type": "S",
-    "title": "Albuquerque Indian School Act of 2026",
-    "latestAction": {
-      "text": "Presented to President.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "4931",
-    "type": "HR",
-    "title": "National Park System Long-Term Lease Investment Act",
-    "latestAction": {
-      "text": "On motion that the House suspend the rules and agree to the Senate amendment Failed by the Yeas and Nays: (2/3 required): 216 - 208 (Roll no. 373).",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1139",
+    "number": "1529",
     "type": "HRES",
-    "title": "Supporting the goals and ideals of \"National Middle-Level Education Month\".",
+    "title": "Congratulating the Paseo Verde Little League baseball team on winning the 2026 Little League World Series United States Championship.",
     "latestAction": {
-      "text": "Referred to the House Committee on Education and Workforce.",
+      "text": "Referred to the House Committee on Oversight and Government Reform.",
+      "actionDate": "2026-09-10"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "11250",
+    "type": "HR",
+    "title": "Southwestern Oregon Watershed and Salmon Protection Act of 2026",
+    "latestAction": {
+      "text": "Referred to the House Committee on Natural Resources.",
+      "actionDate": "2026-12-08"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "806",
+    "type": "SRES",
+    "title": "A resolution designating July 2026 as \"Plastic Pollution Action Month\".",
+    "latestAction": {
+      "text": "Referred to the Committee on the Judiciary. (text: CR S4140)",
+      "actionDate": "2026-07-16"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 4,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "158",
+    "type": "SJRES",
+    "title": "A joint resolution providing for congressional disapproval of the proposed foreign military sales to the Government of the United Arab Emirates of certain defense articles and services.",
+    "latestAction": {
+      "text": "Read twice and referred to the Committee on Foreign Relations.",
       "actionDate": "2026-03-26"
     },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1703",
-    "type": "HRES",
-    "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 2317, with an amendment.",
-    "latestAction": {
-      "text": "Motion to reconsider laid on the table Agreed to without objection.",
-      "actionDate": "2026-12-16"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "4009",
-    "type": "S",
-    "title": "Falun Gong and Victims of Forced Organ Harvesting Protection Act",
-    "latestAction": {
-      "text": "Presented to President.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 5,
-    "republicanCosponsors": 6
-  },
-  {
-    "congress": 119,
-    "number": "1744",
-    "type": "S",
-    "title": "PORCUPINE Act",
-    "latestAction": {
-      "text": "Presented to President.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 3,
-    "republicanCosponsors": 3
-  },
-  {
-    "congress": 119,
-    "number": "3307",
-    "type": "HR",
-    "title": "Eastern Mediterranean Gateway Act",
-    "latestAction": {
-      "text": "Passed Senate without amendment by Voice Vote.",
-      "actionDate": "2026-12-20"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 14,
-    "republicanCosponsors": 6
-  },
-  {
-    "congress": 119,
-    "number": "1577",
-    "type": "HR",
-    "title": "Stop Fentanyl Money Laundering Act of 2025",
-    "latestAction": {
-      "text": "Placed on the Union Calendar, Calendar No. 12.",
-      "actionDate": "2025-03-21"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 8
-  },
-  {
-    "congress": 119,
-    "number": "347",
-    "type": "S",
-    "title": "Brownfields Reauthorization Act of 2025",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 6.",
-      "actionDate": "2025-02-05"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1621",
-    "type": "HR",
-    "title": "Entrepreneurs with Disabilities Reporting Act of 2025",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-      "actionDate": "2025-06-04"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "1642",
-    "type": "HR",
-    "title": "Connecting Small Businesses with Career and Technical Education Graduates Act of 2025",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-      "actionDate": "2025-06-04"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 3,
-    "republicanCosponsors": 2
   },
   {
     "congress": 119,
@@ -456,66 +162,80 @@
       "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
       "actionDate": "2025-04-10"
     },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 14
   },
   {
     "congress": 119,
-    "number": "1816",
+    "number": "747",
     "type": "HR",
-    "title": "WOSB Accountability Act",
+    "title": "Stop Chinese Fentanyl Act of 2025",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2025-09-03"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 7
+  },
+  {
+    "congress": 119,
+    "number": "1642",
+    "type": "HR",
+    "title": "Connecting Small Businesses with Career and Technical Education Graduates Act of 2025",
     "latestAction": {
       "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
       "actionDate": "2025-06-04"
     },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
-    "democratCosponsors": 1,
+    "democratCosponsors": 3,
     "republicanCosponsors": 2
   },
   {
     "congress": 119,
-    "number": "1764",
+    "number": "1577",
     "type": "HR",
-    "title": "Aligning SEC Regulations for the World Bank\u2019s International Development Association Act",
+    "title": "Stop Fentanyl Money Laundering Act of 2025",
     "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "actionDate": "2025-07-22"
+      "text": "Placed on the Union Calendar, Calendar No. 12.",
+      "actionDate": "2025-03-21"
     },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
+    "democratCosponsors": 1,
+    "republicanCosponsors": 8
   },
   {
     "congress": 119,
-    "number": "787",
+    "number": "1621",
     "type": "HR",
-    "title": "Plain Language in Contracting Act",
+    "title": "Entrepreneurs with Disabilities Reporting Act of 2025",
     "latestAction": {
       "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
       "actionDate": "2025-06-04"
     },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
-    "democratCosponsors": 3,
-    "republicanCosponsors": 0
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "25",
-    "type": "HJRES",
-    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".",
+    "number": "347",
+    "type": "S",
+    "title": "Brownfields Reauthorization Act of 2025",
     "latestAction": {
-      "text": "Became Public Law No: 119-5.",
-      "actionDate": "2025-04-10"
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 6.",
+      "actionDate": "2025-02-05"
     },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
     "democratCosponsors": 1,
-    "republicanCosponsors": 8
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -526,49 +246,35 @@
       "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
       "actionDate": "2025-06-04"
     },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
     "democratCosponsors": 2,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "300",
-    "type": "S",
-    "title": "DLARA",
+    "number": "1816",
+    "type": "HR",
+    "title": "WOSB Accountability Act",
     "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 22.",
-      "actionDate": "2025-03-04"
+      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "actionDate": "2025-06-04"
     },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 8
-  },
-  {
-    "congress": 119,
-    "number": "273",
-    "type": "S",
-    "title": "Small Business Child Care Investment Act",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 9.",
-      "actionDate": "2025-02-10"
-    },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 2
   },
   {
     "congress": 119,
-    "number": "1602",
+    "number": "1804",
     "type": "HR",
-    "title": "Financial Privacy Act of 2025",
+    "title": "7(a) Loan Agent Oversight Act",
     "latestAction": {
-      "text": "Placed on the Union Calendar, Calendar No. 14.",
-      "actionDate": "2025-03-21"
+      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "actionDate": "2025-06-04"
     },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 0
@@ -582,9 +288,37 @@
       "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
       "actionDate": "2025-06-04"
     },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
     "democratCosponsors": 3,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "25",
+    "type": "HJRES",
+    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".",
+    "latestAction": {
+      "text": "Became Public Law No: 119-5.",
+      "actionDate": "2025-04-10"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 8
+  },
+  {
+    "congress": 119,
+    "number": "1549",
+    "type": "HR",
+    "title": "China Financial Threat Mitigation Act of 2025",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2025-07-24"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 1,
     "republicanCosponsors": 1
   },
   {
@@ -596,24 +330,38 @@
       "text": "Became Public Law No: 119-26.",
       "actionDate": "2025-07-16"
     },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
     "democratCosponsors": 6,
     "republicanCosponsors": 13
   },
   {
     "congress": 119,
-    "number": "747",
-    "type": "HR",
-    "title": "Stop Chinese Fentanyl Act of 2025",
+    "number": "273",
+    "type": "S",
+    "title": "Small Business Child Care Investment Act",
     "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "actionDate": "2025-09-03"
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 9.",
+      "actionDate": "2025-02-10"
     },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 7
+    "democratCosponsors": 1,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "787",
+    "type": "HR",
+    "title": "Plain Language in Contracting Act",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "actionDate": "2025-06-04"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 3,
+    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -624,66 +372,38 @@
       "text": "Held at the desk.",
       "actionDate": "2025-11-20"
     },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "1789",
+    "number": "1602",
     "type": "HR",
-    "title": "Promptly Ending Political Prosecutions and Executive Retaliation Act of 2025",
+    "title": "Financial Privacy Act of 2025",
     "latestAction": {
-      "text": "Placed on the Union Calendar, Calendar No. 18.",
+      "text": "Placed on the Union Calendar, Calendar No. 14.",
       "actionDate": "2025-03-21"
     },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "626",
-    "type": "SRES",
-    "title": "A resolution designating March 6, 2026, as \"National Speech and Debate Education Day\".",
-    "latestAction": {
-      "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S851; text: CR S804)",
-      "actionDate": "2026-03-04"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 7,
-    "republicanCosponsors": 10
-  },
-  {
-    "congress": 119,
-    "number": "1549",
-    "type": "HR",
-    "title": "China Financial Threat Mitigation Act of 2025",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "actionDate": "2025-07-24"
-    },
-    "updateDate": "2026-12-21",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "1804",
-    "type": "HR",
-    "title": "7(a) Loan Agent Oversight Act",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-      "actionDate": "2025-06-04"
-    },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "300",
+    "type": "S",
+    "title": "DLARA",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 22.",
+      "actionDate": "2025-03-04"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 8
   },
   {
     "congress": 119,
@@ -694,9 +414,289 @@
       "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
       "actionDate": "2025-06-11"
     },
-    "updateDate": "2026-12-21",
+    "updateDate": "2026-12-22",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 14
+  },
+  {
+    "congress": 119,
+    "number": "1764",
+    "type": "HR",
+    "title": "Aligning SEC Regulations for the World Bank\u2019s International Development Association Act",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2025-07-22"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "1780",
+    "type": "S",
+    "title": "Mexico Security Assistance Accountability Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 97.",
+      "actionDate": "2025-06-18"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "633",
+    "type": "HR",
+    "title": "TAKE IT DOWN Act",
+    "latestAction": {
+      "text": "Placed on the Union Calendar, Calendar No. 59.",
+      "actionDate": "2025-04-28"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 7,
+    "republicanCosponsors": 13
+  },
+  {
+    "congress": 119,
+    "number": "1919",
+    "type": "HR",
+    "title": "Anti-CBDC Surveillance State Act",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2026-12-18"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 20
+  },
+  {
+    "congress": 119,
+    "number": "868",
+    "type": "S",
+    "title": "MEGOBARI Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 55.",
+      "actionDate": "2025-04-28"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "2096",
+    "type": "HR",
+    "title": "Protecting Our Nation\u2019s Capital Emergency Act",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "actionDate": "2025-06-11"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 3
+  },
+  {
+    "congress": 119,
+    "number": "2384",
+    "type": "HR",
+    "title": "Financial Technology Protection Act of 2025",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2025-07-22"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "689",
+    "type": "S",
+    "title": "Tule River Tribe Reserved Water Rights Settlement Act of 2025",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 75.",
+      "actionDate": "2025-05-12"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "176",
+    "type": "HR",
+    "title": "No Immigration Benefits for Hamas Terrorists Act of 2025",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "actionDate": "2025-12-02"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 19
+  },
+  {
+    "congress": 119,
+    "number": "1664",
+    "type": "HR",
+    "title": "Deploying American Blockchains Act of 2025",
+    "latestAction": {
+      "text": "Received in the Senate.",
+      "actionDate": "2025-06-24"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "1789",
+    "type": "HR",
+    "title": "Promptly Ending Political Prosecutions and Executive Retaliation Act of 2025",
+    "latestAction": {
+      "text": "Placed on the Union Calendar, Calendar No. 18.",
+      "actionDate": "2025-03-21"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "180",
+    "type": "S",
+    "title": "Protecting First Responders from Secondary Exposure Act of 2025",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 77.",
+      "actionDate": "2025-05-20"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 5,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "1883",
+    "type": "S",
+    "title": "DISRUPT Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 99.",
+      "actionDate": "2025-06-18"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 3,
+    "republicanCosponsors": 4
+  },
+  {
+    "congress": 119,
+    "number": "298",
+    "type": "S",
+    "title": "Returning SBA to Main Street Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 21.",
+      "actionDate": "2025-03-04"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "842",
+    "type": "S",
+    "title": "No Hezbollah In Our Hemisphere Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 53.",
+      "actionDate": "2025-04-28"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "1047",
+    "type": "S",
+    "title": "Assisting Small Businesses Not Fraudsters Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 36.",
+      "actionDate": "2025-04-01"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "1450",
+    "type": "HR",
+    "title": "OFAC Licensure for Investigators Act",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2025-07-22"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "1093",
+    "type": "S",
+    "title": "Coordinated Support for Rural Small Businesses Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 37.",
+      "actionDate": "2025-04-01"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "237",
+    "type": "S",
+    "title": "Honoring Our Fallen Heroes Act of 2025",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 78.",
+      "actionDate": "2025-05-20"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 10,
+    "republicanCosponsors": 10
+  },
+  {
+    "congress": 119,
+    "number": "1478",
+    "type": "S",
+    "title": "Countering Wrongful Detention Act of 2025",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 94.",
+      "actionDate": "2025-06-18"
+    },
+    "updateDate": "2026-12-22",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 0
   }
 ]
