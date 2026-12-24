@@ -1,20 +1,6 @@
 [
   {
     "congress": 119,
-    "number": "25",
-    "type": "HJRES",
-    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".",
-    "latestAction": {
-      "text": "Became Public Law No: 119-5.",
-      "actionDate": "2025-04-10"
-    },
-    "updateDate": "2026-12-23",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 8
-  },
-  {
-    "congress": 119,
     "number": "331",
     "type": "S",
     "title": "HALT Fentanyl Act",
@@ -22,9 +8,23 @@
       "text": "Became Public Law No: 119-26.",
       "actionDate": "2025-07-16"
     },
-    "updateDate": "2026-12-23",
+    "updateDate": "2026-12-24",
     "sponsor": null,
     "democratCosponsors": 6,
     "republicanCosponsors": 13
+  },
+  {
+    "congress": 119,
+    "number": "25",
+    "type": "HJRES",
+    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".",
+    "latestAction": {
+      "text": "Became Public Law No: 119-5.",
+      "actionDate": "2025-04-10"
+    },
+    "updateDate": "2026-12-24",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 8
   }
 ]
