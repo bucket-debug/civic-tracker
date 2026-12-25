@@ -1,17 +1,45 @@
 [
   {
     "congress": 119,
-    "number": "747",
-    "type": "HR",
-    "title": "Stop Chinese Fentanyl Act of 2025",
+    "number": "1",
+    "type": "HRES",
+    "title": "Electing officers of the House of Representatives.",
     "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "actionDate": "2025-09-03"
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "actionDate": "2025-01-03"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 7
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "1621",
+    "type": "HR",
+    "title": "Entrepreneurs with Disabilities Reporting Act of 2025",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "actionDate": "2025-06-04"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "25",
+    "type": "HJRES",
+    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".",
+    "latestAction": {
+      "text": "Became Public Law No: 119-5.",
+      "actionDate": "2025-04-10"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 8
   },
   {
     "congress": 119,
@@ -22,38 +50,10 @@
       "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
       "actionDate": "2025-04-10"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 14
-  },
-  {
-    "congress": 119,
-    "number": "331",
-    "type": "S",
-    "title": "HALT Fentanyl Act",
-    "latestAction": {
-      "text": "Became Public Law No: 119-26.",
-      "actionDate": "2025-07-16"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 6,
-    "republicanCosponsors": 13
-  },
-  {
-    "congress": 119,
-    "number": "789",
-    "type": "HR",
-    "title": "Transparency and Predictability in Small Business Opportunities Act",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-      "actionDate": "2025-06-04"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 2,
-    "republicanCosponsors": 1
   },
   {
     "congress": 119,
@@ -64,24 +64,10 @@
       "text": "Placed on the Union Calendar, Calendar No. 14.",
       "actionDate": "2025-03-21"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1549",
-    "type": "HR",
-    "title": "China Financial Threat Mitigation Act of 2025",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "actionDate": "2025-07-24"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 1
   },
   {
     "congress": 119,
@@ -92,7 +78,7 @@
       "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 9.",
       "actionDate": "2025-02-10"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 2
@@ -106,52 +92,38 @@
       "text": "Held at the desk.",
       "actionDate": "2025-11-20"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "787",
-    "type": "HR",
-    "title": "Plain Language in Contracting Act",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-      "actionDate": "2025-06-04"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 3,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "347",
+    "number": "331",
     "type": "S",
-    "title": "Brownfields Reauthorization Act of 2025",
+    "title": "HALT Fentanyl Act",
     "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 6.",
-      "actionDate": "2025-02-05"
+      "text": "Became Public Law No: 119-26.",
+      "actionDate": "2025-07-16"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
+    "democratCosponsors": 6,
+    "republicanCosponsors": 13
   },
   {
     "congress": 119,
-    "number": "25",
-    "type": "HJRES",
-    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".",
+    "number": "747",
+    "type": "HR",
+    "title": "Stop Chinese Fentanyl Act of 2025",
     "latestAction": {
-      "text": "Became Public Law No: 119-5.",
-      "actionDate": "2025-04-10"
+      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2025-09-03"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 8
+    "democratCosponsors": 2,
+    "republicanCosponsors": 7
   },
   {
     "congress": 119,
@@ -162,220 +134,66 @@
       "text": "Placed on the Union Calendar, Calendar No. 12.",
       "actionDate": "2025-03-21"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 8
   },
   {
     "congress": 119,
-    "number": "300",
-    "type": "S",
-    "title": "DLARA",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 22.",
-      "actionDate": "2025-03-04"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 8
-  },
-  {
-    "congress": 119,
-    "number": "1634",
+    "number": "1549",
     "type": "HR",
-    "title": "ThinkDIFFERENTLY About Disability Employment Act",
+    "title": "China Financial Threat Mitigation Act of 2025",
     "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-      "actionDate": "2025-06-04"
+      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2025-07-24"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
-    "democratCosponsors": 3,
+    "democratCosponsors": 1,
     "republicanCosponsors": 1
   },
   {
     "congress": 119,
-    "number": "2384",
-    "type": "HR",
-    "title": "Financial Technology Protection Act of 2025",
+    "number": "347",
+    "type": "S",
+    "title": "Brownfields Reauthorization Act of 2025",
     "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "actionDate": "2025-07-22"
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 6.",
+      "actionDate": "2025-02-05"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "787",
+    "type": "HR",
+    "title": "Plain Language in Contracting Act",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "actionDate": "2025-06-04"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 3,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "789",
+    "type": "HR",
+    "title": "Transparency and Predictability in Small Business Opportunities Act",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "actionDate": "2025-06-04"
+    },
+    "updateDate": "2026-12-25",
     "sponsor": null,
     "democratCosponsors": 2,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
-    "number": "176",
-    "type": "HR",
-    "title": "No Immigration Benefits for Hamas Terrorists Act of 2025",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-      "actionDate": "2025-12-02"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 19
-  },
-  {
-    "congress": 119,
-    "number": "1883",
-    "type": "S",
-    "title": "DISRUPT Act",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 99.",
-      "actionDate": "2025-06-18"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 3,
-    "republicanCosponsors": 4
-  },
-  {
-    "congress": 119,
-    "number": "884",
-    "type": "HR",
-    "title": "To prohibit individuals who are not citizens of the United States from voting in elections in the District of Columbia and to repeal the Local Resident Voting Rights Amendment Act of 2022.",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "actionDate": "2025-06-11"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 14
-  },
-  {
-    "congress": 119,
-    "number": "1450",
-    "type": "HR",
-    "title": "OFAC Licensure for Investigators Act",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "actionDate": "2025-07-22"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 0,
     "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "1789",
-    "type": "HR",
-    "title": "Promptly Ending Political Prosecutions and Executive Retaliation Act of 2025",
-    "latestAction": {
-      "text": "Placed on the Union Calendar, Calendar No. 18.",
-      "actionDate": "2025-03-21"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "842",
-    "type": "S",
-    "title": "No Hezbollah In Our Hemisphere Act",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 53.",
-      "actionDate": "2025-04-28"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1093",
-    "type": "S",
-    "title": "Coordinated Support for Rural Small Businesses Act",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 37.",
-      "actionDate": "2025-04-01"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "1047",
-    "type": "S",
-    "title": "Assisting Small Businesses Not Fraudsters Act",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 36.",
-      "actionDate": "2025-04-01"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
-    "number": "1764",
-    "type": "HR",
-    "title": "Aligning SEC Regulations for the World Bank\u2019s International Development Association Act",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "actionDate": "2025-07-22"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "689",
-    "type": "S",
-    "title": "Tule River Tribe Reserved Water Rights Settlement Act of 2025",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 75.",
-      "actionDate": "2025-05-12"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1642",
-    "type": "HR",
-    "title": "Connecting Small Businesses with Career and Technical Education Graduates Act of 2025",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-      "actionDate": "2025-06-04"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 3,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
-    "number": "1780",
-    "type": "S",
-    "title": "Mexico Security Assistance Accountability Act",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 97.",
-      "actionDate": "2025-06-18"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
   },
   {
     "congress": 119,
@@ -386,149 +204,51 @@
       "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 55.",
       "actionDate": "2025-04-28"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 2
   },
   {
     "congress": 119,
-    "number": "1816",
-    "type": "HR",
-    "title": "WOSB Accountability Act",
+    "number": "842",
+    "type": "S",
+    "title": "No Hezbollah In Our Hemisphere Act",
     "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-      "actionDate": "2025-06-04"
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 53.",
+      "actionDate": "2025-04-28"
     },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
-    "number": "1804",
-    "type": "HR",
-    "title": "7(a) Loan Agent Oversight Act",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-      "actionDate": "2025-06-04"
-    },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
     "democratCosponsors": 1,
     "republicanCosponsors": 0
   },
   {
     "congress": 119,
-    "number": "1621",
-    "type": "HR",
-    "title": "Entrepreneurs with Disabilities Reporting Act of 2025",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
-      "actionDate": "2025-06-04"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "2096",
-    "type": "HR",
-    "title": "Protecting Our Nation\u2019s Capital Emergency Act",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "actionDate": "2025-06-11"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 3
-  },
-  {
-    "congress": 119,
-    "number": "1919",
-    "type": "HR",
-    "title": "Anti-CBDC Surveillance State Act",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "actionDate": "2026-12-18"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 20
-  },
-  {
-    "congress": 119,
-    "number": "414",
+    "number": "1883",
     "type": "S",
-    "title": "ADS for Mental Health Services Act",
+    "title": "DISRUPT Act",
     "latestAction": {
-      "text": "Held at the desk.",
-      "actionDate": "2025-12-10"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "419",
-    "type": "S",
-    "title": "Reauthorizing Support and Treatment for Officers in Crisis Act of 2025",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 79.",
-      "actionDate": "2025-05-20"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 12,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
-    "number": "1316",
-    "type": "S",
-    "title": "Strong Communities Act of 2025",
-    "latestAction": {
-      "text": "Held at the desk.",
-      "actionDate": "2026-12-21"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 11,
-    "republicanCosponsors": 5
-  },
-  {
-    "congress": 119,
-    "number": "3351",
-    "type": "HR",
-    "title": "Improving Access to Small Business Information Act",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "actionDate": "2025-07-22"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
-    "number": "1478",
-    "type": "S",
-    "title": "Countering Wrongful Detention Act of 2025",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 94.",
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 99.",
       "actionDate": "2025-06-18"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
-    "democratCosponsors": 2,
+    "democratCosponsors": 3,
+    "republicanCosponsors": 4
+  },
+  {
+    "congress": 119,
+    "number": "689",
+    "type": "S",
+    "title": "Tule River Tribe Reserved Water Rights Settlement Act of 2025",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 75.",
+      "actionDate": "2025-05-12"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 1,
     "republicanCosponsors": 0
   },
   {
@@ -540,37 +260,401 @@
       "text": "Placed on the Union Calendar, Calendar No. 59.",
       "actionDate": "2025-04-28"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
     "democratCosponsors": 7,
     "republicanCosponsors": 13
   },
   {
     "congress": 119,
-    "number": "527",
-    "type": "S",
-    "title": "Prescription Pricing for the People Act of 2025",
+    "number": "1919",
+    "type": "HR",
+    "title": "Anti-CBDC Surveillance State Act",
     "latestAction": {
-      "text": "Held at the desk.",
-      "actionDate": "2026-12-21"
+      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2026-12-18"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
-    "democratCosponsors": 6,
-    "republicanCosponsors": 7
+    "democratCosponsors": 0,
+    "republicanCosponsors": 20
   },
   {
     "congress": 119,
-    "number": "3357",
+    "number": "2096",
     "type": "HR",
-    "title": "Enhancing Multi-Class Share Disclosures Act",
+    "title": "Protecting Our Nation\u2019s Capital Emergency Act",
     "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "actionDate": "2025-07-24"
+      "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "actionDate": "2025-06-11"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
     "democratCosponsors": 0,
+    "republicanCosponsors": 3
+  },
+  {
+    "congress": 119,
+    "number": "1634",
+    "type": "HR",
+    "title": "ThinkDIFFERENTLY About Disability Employment Act",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "actionDate": "2025-06-04"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 3,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "1764",
+    "type": "HR",
+    "title": "Aligning SEC Regulations for the World Bank\u2019s International Development Association Act",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2025-07-22"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "298",
+    "type": "S",
+    "title": "Returning SBA to Main Street Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 21.",
+      "actionDate": "2025-03-04"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "1642",
+    "type": "HR",
+    "title": "Connecting Small Businesses with Career and Technical Education Graduates Act of 2025",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "actionDate": "2025-06-04"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 3,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "1093",
+    "type": "S",
+    "title": "Coordinated Support for Rural Small Businesses Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 37.",
+      "actionDate": "2025-04-01"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "1816",
+    "type": "HR",
+    "title": "WOSB Accountability Act",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "actionDate": "2025-06-04"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "1789",
+    "type": "HR",
+    "title": "Promptly Ending Political Prosecutions and Executive Retaliation Act of 2025",
+    "latestAction": {
+      "text": "Placed on the Union Calendar, Calendar No. 18.",
+      "actionDate": "2025-03-21"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "884",
+    "type": "HR",
+    "title": "To prohibit individuals who are not citizens of the United States from voting in elections in the District of Columbia and to repeal the Local Resident Voting Rights Amendment Act of 2022.",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "actionDate": "2025-06-11"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 14
+  },
+  {
+    "congress": 119,
+    "number": "180",
+    "type": "S",
+    "title": "Protecting First Responders from Secondary Exposure Act of 2025",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 77.",
+      "actionDate": "2025-05-20"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 5,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "1664",
+    "type": "HR",
+    "title": "Deploying American Blockchains Act of 2025",
+    "latestAction": {
+      "text": "Received in the Senate.",
+      "actionDate": "2025-06-24"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "1450",
+    "type": "HR",
+    "title": "OFAC Licensure for Investigators Act",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2025-07-22"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "300",
+    "type": "S",
+    "title": "DLARA",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 22.",
+      "actionDate": "2025-03-04"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 8
+  },
+  {
+    "congress": 119,
+    "number": "1047",
+    "type": "S",
+    "title": "Assisting Small Businesses Not Fraudsters Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 36.",
+      "actionDate": "2025-04-01"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "176",
+    "type": "HR",
+    "title": "No Immigration Benefits for Hamas Terrorists Act of 2025",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "actionDate": "2025-12-02"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 19
+  },
+  {
+    "congress": 119,
+    "number": "2384",
+    "type": "HR",
+    "title": "Financial Technology Protection Act of 2025",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2025-07-22"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 2,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "1780",
+    "type": "S",
+    "title": "Mexico Security Assistance Accountability Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 97.",
+      "actionDate": "2025-06-18"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "1804",
+    "type": "HR",
+    "title": "7(a) Loan Agent Oversight Act",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "actionDate": "2025-06-04"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "1703",
+    "type": "S",
+    "title": "Rural Small Business Resilience Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 131.",
+      "actionDate": "2025-07-29"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 1,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "1163",
+    "type": "HR",
+    "title": "Prove It Act",
+    "latestAction": {
+      "text": "Placed on the Union Calendar, Calendar No. 552.",
+      "actionDate": "2026-05-04"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 20
+  },
+  {
+    "congress": 119,
+    "number": "1469",
+    "type": "HR",
+    "title": "Senior Security Act of 2025",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2025-07-22"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "1563",
+    "type": "S",
+    "title": "Retired Law Enforcement Officers Continuing Service Act",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 83.",
+      "actionDate": "2025-05-20"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 5,
+    "republicanCosponsors": 1
+  },
+  {
+    "congress": 119,
+    "number": "2965",
+    "type": "HR",
+    "title": "Small Business Regulatory Reduction Act of 2025",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "actionDate": "2025-12-04"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 5
+  },
+  {
+    "congress": 119,
+    "number": "3382",
+    "type": "HR",
+    "title": "Small Entity Update Act",
+    "latestAction": {
+      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "actionDate": "2025-07-22"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 5,
+    "republicanCosponsors": 2
+  },
+  {
+    "congress": 119,
+    "number": "539",
+    "type": "S",
+    "title": "PROTECT Our Children Reauthorization Act of 2025",
+    "latestAction": {
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 80.",
+      "actionDate": "2025-05-20"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 7,
+    "republicanCosponsors": 5
+  },
+  {
+    "congress": 119,
+    "number": "2027",
+    "type": "HR",
+    "title": "Returning SBA to Main Street Act of 2025",
+    "latestAction": {
+      "text": "Placed on the Union Calendar, Calendar No. 80.",
+      "actionDate": "2025-05-21"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 0,
+    "republicanCosponsors": 0
+  },
+  {
+    "congress": 119,
+    "number": "414",
+    "type": "S",
+    "title": "ADS for Mental Health Services Act",
+    "latestAction": {
+      "text": "Held at the desk.",
+      "actionDate": "2025-12-10"
+    },
+    "updateDate": "2026-12-25",
+    "sponsor": null,
+    "democratCosponsors": 1,
     "republicanCosponsors": 0
   },
   {
@@ -582,38 +666,24 @@
       "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
       "actionDate": "2025-07-22"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
     "democratCosponsors": 0,
     "republicanCosponsors": 2
   },
   {
     "congress": 119,
-    "number": "1469",
-    "type": "HR",
-    "title": "Senior Security Act of 2025",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "actionDate": "2025-07-22"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
-    "number": "180",
+    "number": "1316",
     "type": "S",
-    "title": "Protecting First Responders from Secondary Exposure Act of 2025",
+    "title": "Strong Communities Act of 2025",
     "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 77.",
-      "actionDate": "2025-05-20"
+      "text": "Held at the desk.",
+      "actionDate": "2026-12-21"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
-    "democratCosponsors": 5,
-    "republicanCosponsors": 1
+    "democratCosponsors": 11,
+    "republicanCosponsors": 5
   },
   {
     "congress": 119,
@@ -624,79 +694,9 @@
       "text": "Held at the desk.",
       "actionDate": "2025-08-01"
     },
-    "updateDate": "2026-12-24",
+    "updateDate": "2026-12-25",
     "sponsor": null,
     "democratCosponsors": 4,
     "republicanCosponsors": 3
-  },
-  {
-    "congress": 119,
-    "number": "1664",
-    "type": "HR",
-    "title": "Deploying American Blockchains Act of 2025",
-    "latestAction": {
-      "text": "Received in the Senate.",
-      "actionDate": "2025-06-24"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 1,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "3382",
-    "type": "HR",
-    "title": "Small Entity Update Act",
-    "latestAction": {
-      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "actionDate": "2025-07-22"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 5,
-    "republicanCosponsors": 2
-  },
-  {
-    "congress": 119,
-    "number": "2027",
-    "type": "HR",
-    "title": "Returning SBA to Main Street Act of 2025",
-    "latestAction": {
-      "text": "Placed on the Union Calendar, Calendar No. 80.",
-      "actionDate": "2025-05-21"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 0,
-    "republicanCosponsors": 0
-  },
-  {
-    "congress": 119,
-    "number": "1563",
-    "type": "S",
-    "title": "Retired Law Enforcement Officers Continuing Service Act",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 83.",
-      "actionDate": "2025-05-20"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 5,
-    "republicanCosponsors": 1
-  },
-  {
-    "congress": 119,
-    "number": "539",
-    "type": "S",
-    "title": "PROTECT Our Children Reauthorization Act of 2025",
-    "latestAction": {
-      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 80.",
-      "actionDate": "2025-05-20"
-    },
-    "updateDate": "2026-12-24",
-    "sponsor": null,
-    "democratCosponsors": 7,
-    "republicanCosponsors": 5
   }
 ]
