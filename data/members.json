@@ -1,5 +1,14 @@
 [
   {
+    "bioguideId": "B000825",
+    "name": "Boebert, Lauren",
+    "party": "Republican",
+    "state": "Colorado",
+    "district": 4,
+    "chamber": "House of Representatives",
+    "startYear": 2021
+  },
+  {
     "bioguideId": "S001208",
     "name": "Slotkin, Elissa",
     "party": "Democratic",
@@ -3470,15 +3479,6 @@
     "party": "Democratic",
     "state": "California",
     "district": 51,
-    "chamber": "House of Representatives",
-    "startYear": 2021
-  },
-  {
-    "bioguideId": "B000825",
-    "name": "Boebert, Lauren",
-    "party": "Republican",
-    "state": "Colorado",
-    "district": 4,
     "chamber": "House of Representatives",
     "startYear": 2021
   },
