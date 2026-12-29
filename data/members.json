@@ -1,30 +1,12 @@
 [
   {
-    "bioguideId": "B000825",
-    "name": "Boebert, Lauren",
+    "bioguideId": "H001082",
+    "name": "Hern, Kevin",
     "party": "Republican",
-    "state": "Colorado",
-    "district": 4,
-    "chamber": "House of Representatives",
-    "startYear": 2021
-  },
-  {
-    "bioguideId": "S001208",
-    "name": "Slotkin, Elissa",
-    "party": "Democratic",
-    "state": "Michigan",
+    "state": "Oklahoma",
     "district": null,
     "chamber": "Senate",
-    "startYear": 2019
-  },
-  {
-    "bioguideId": "B000944",
-    "name": "Brown, Sherrod",
-    "party": "Democratic",
-    "state": "Ohio",
-    "district": null,
-    "chamber": "Senate",
-    "startYear": 1993
+    "startYear": 2018
   },
   {
     "bioguideId": "T000493",
@@ -36,13 +18,40 @@
     "startYear": 2026
   },
   {
-    "bioguideId": "H001082",
-    "name": "Hern, Kevin",
+    "bioguideId": "F000485",
+    "name": "Fuller, Clay",
     "party": "Republican",
-    "state": "Oklahoma",
-    "district": null,
-    "chamber": "Senate",
-    "startYear": 2018
+    "state": "Georgia",
+    "district": 14,
+    "chamber": "House of Representatives",
+    "startYear": 2026
+  },
+  {
+    "bioguideId": "B001325",
+    "name": "Biggs, Sheri",
+    "party": "Republican",
+    "state": "South Carolina",
+    "district": 3,
+    "chamber": "House of Representatives",
+    "startYear": 2025
+  },
+  {
+    "bioguideId": "B001324",
+    "name": "Bell, Wesley",
+    "party": "Democratic",
+    "state": "Missouri",
+    "district": 1,
+    "chamber": "House of Representatives",
+    "startYear": 2025
+  },
+  {
+    "bioguideId": "K000402",
+    "name": "Kennedy, Timothy M.",
+    "party": "Democratic",
+    "state": "New York",
+    "district": 26,
+    "chamber": "House of Representatives",
+    "startYear": 2024
   },
   {
     "bioguideId": "W000831",
@@ -234,15 +243,6 @@
     "startYear": 2023
   },
   {
-    "bioguideId": "V000134",
-    "name": "Van Duyne, Beth",
-    "party": "Republican",
-    "state": "Texas",
-    "district": 24,
-    "chamber": "House of Representatives",
-    "startYear": 2021
-  },
-  {
     "bioguideId": "S001159",
     "name": "Strickland, Marilyn",
     "party": "Democratic",
@@ -257,15 +257,6 @@
     "party": "Republican",
     "state": "Utah",
     "district": 4,
-    "chamber": "House of Representatives",
-    "startYear": 2021
-  },
-  {
-    "bioguideId": "N000026",
-    "name": "Nehls, Troy E.",
-    "party": "Republican",
-    "state": "Texas",
-    "district": 22,
     "chamber": "House of Representatives",
     "startYear": 2021
   },
@@ -432,15 +423,6 @@
     "startYear": 2013
   },
   {
-    "bioguideId": "W000816",
-    "name": "Williams, Roger",
-    "party": "Republican",
-    "state": "Texas",
-    "district": 25,
-    "chamber": "House of Representatives",
-    "startYear": 2013
-  },
-  {
     "bioguideId": "D000617",
     "name": "DelBene, Suzan K.",
     "party": "Democratic",
@@ -549,47 +531,11 @@
     "startYear": 2025
   },
   {
-    "bioguideId": "T000490",
-    "name": "Taylor, David J.",
-    "party": "Republican",
-    "state": "Ohio",
-    "district": 2,
-    "chamber": "House of Representatives",
-    "startYear": 2025
-  },
-  {
-    "bioguideId": "R000622",
-    "name": "Riley, Josh",
-    "party": "Democratic",
-    "state": "New York",
-    "district": 19,
-    "chamber": "House of Representatives",
-    "startYear": 2025
-  },
-  {
-    "bioguideId": "M001231",
-    "name": "Mannion, John W.",
-    "party": "Democratic",
-    "state": "New York",
-    "district": 22,
-    "chamber": "House of Representatives",
-    "startYear": 2025
-  },
-  {
     "bioguideId": "M001230",
     "name": "Mackenzie, Ryan",
     "party": "Republican",
     "state": "Pennsylvania",
     "district": 7,
-    "chamber": "House of Representatives",
-    "startYear": 2025
-  },
-  {
-    "bioguideId": "L000606",
-    "name": "Latimer, George",
-    "party": "Democratic",
-    "state": "New York",
-    "district": 16,
     "chamber": "House of Representatives",
     "startYear": 2025
   },
@@ -639,47 +585,11 @@
     "startYear": 2025
   },
   {
-    "bioguideId": "B001325",
-    "name": "Biggs, Sheri",
-    "party": "Republican",
-    "state": "South Carolina",
-    "district": 3,
-    "chamber": "House of Representatives",
-    "startYear": 2025
-  },
-  {
-    "bioguideId": "R000619",
-    "name": "Rulli, Michael A.",
-    "party": "Republican",
-    "state": "Ohio",
-    "district": 6,
-    "chamber": "House of Representatives",
-    "startYear": 2024
-  },
-  {
-    "bioguideId": "K000402",
-    "name": "Kennedy, Timothy M.",
-    "party": "Democratic",
-    "state": "New York",
-    "district": 26,
-    "chamber": "House of Representatives",
-    "startYear": 2024
-  },
-  {
     "bioguideId": "A000380",
     "name": "Amo, Gabe",
     "party": "Democratic",
     "state": "Rhode Island",
     "district": 1,
-    "chamber": "House of Representatives",
-    "startYear": 2023
-  },
-  {
-    "bioguideId": "S001223",
-    "name": "Sykes, Emilia Strong",
-    "party": "Democratic",
-    "state": "Ohio",
-    "district": 13,
     "chamber": "House of Representatives",
     "startYear": 2023
   },
@@ -720,15 +630,6 @@
     "startYear": 2023
   },
   {
-    "bioguideId": "M001222",
-    "name": "Miller, Max L.",
-    "party": "Republican",
-    "state": "Ohio",
-    "district": 7,
-    "chamber": "House of Representatives",
-    "startYear": 2023
-  },
-  {
     "bioguideId": "M001223",
     "name": "Magaziner, Seth",
     "party": "Democratic",
@@ -756,47 +657,11 @@
     "startYear": 2023
   },
   {
-    "bioguideId": "L000599",
-    "name": "Lawler, Michael",
-    "party": "Republican",
-    "state": "New York",
-    "district": 17,
-    "chamber": "House of Representatives",
-    "startYear": 2023
-  },
-  {
-    "bioguideId": "L000600",
-    "name": "Langworthy, Nicholas A.",
-    "party": "Republican",
-    "state": "New York",
-    "district": 23,
-    "chamber": "House of Representatives",
-    "startYear": 2023
-  },
-  {
-    "bioguideId": "L000601",
-    "name": "Landsman, Greg",
-    "party": "Democratic",
-    "state": "Ohio",
-    "district": 1,
-    "chamber": "House of Representatives",
-    "startYear": 2023
-  },
-  {
     "bioguideId": "H001094",
     "name": "Hoyle, Val T.",
     "party": "Democratic",
     "state": "Oregon",
     "district": 4,
-    "chamber": "House of Representatives",
-    "startYear": 2023
-  },
-  {
-    "bioguideId": "G000599",
-    "name": "Goldman, Daniel S.",
-    "party": "Democratic",
-    "state": "New York",
-    "district": 10,
     "chamber": "House of Representatives",
     "startYear": 2023
   },
@@ -837,29 +702,11 @@
     "startYear": 2023
   },
   {
-    "bioguideId": "R000579",
-    "name": "Ryan, Patrick",
-    "party": "Democratic",
-    "state": "New York",
-    "district": 18,
-    "chamber": "House of Representatives",
-    "startYear": 2022
-  },
-  {
     "bioguideId": "C001126",
     "name": "Carey, Mike",
     "party": "Republican",
     "state": "Ohio",
     "district": 15,
-    "chamber": "House of Representatives",
-    "startYear": 2021
-  },
-  {
-    "bioguideId": "B001313",
-    "name": "Brown, Shontel M.",
-    "party": "Democratic",
-    "state": "Ohio",
-    "district": 11,
     "chamber": "House of Representatives",
     "startYear": 2021
   },
@@ -873,11 +720,11 @@
     "startYear": 2021
   },
   {
-    "bioguideId": "T000486",
-    "name": "Torres, Ritchie",
-    "party": "Democratic",
-    "state": "New York",
-    "district": 15,
+    "bioguideId": "V000134",
+    "name": "Van Duyne, Beth",
+    "party": "Republican",
+    "state": "Texas",
+    "district": 24,
     "chamber": "House of Representatives",
     "startYear": 2021
   },
@@ -891,11 +738,11 @@
     "startYear": 2021
   },
   {
-    "bioguideId": "M000317",
-    "name": "Malliotakis, Nicole",
+    "bioguideId": "N000026",
+    "name": "Nehls, Troy E.",
     "party": "Republican",
-    "state": "New York",
-    "district": 11,
+    "state": "Texas",
+    "district": 22,
     "chamber": "House of Representatives",
     "startYear": 2021
   },
@@ -1080,38 +927,11 @@
     "startYear": 2019
   },
   {
-    "bioguideId": "O000172",
-    "name": "Ocasio-Cortez, Alexandria",
-    "party": "Democratic",
-    "state": "New York",
-    "district": 14,
-    "chamber": "House of Representatives",
-    "startYear": 2019
-  },
-  {
-    "bioguideId": "M001206",
-    "name": "Morelle, Joseph D.",
-    "party": "Democratic",
-    "state": "New York",
-    "district": 25,
-    "chamber": "House of Representatives",
-    "startYear": 2018
-  },
-  {
     "bioguideId": "S001205",
     "name": "Scanlon, Mary Gay",
     "party": "Democratic",
     "state": "Pennsylvania",
     "district": 5,
-    "chamber": "House of Representatives",
-    "startYear": 2018
-  },
-  {
-    "bioguideId": "B001306",
-    "name": "Balderson, Troy",
-    "party": "Republican",
-    "state": "Ohio",
-    "district": 12,
     "chamber": "House of Representatives",
     "startYear": 2018
   },
@@ -1161,38 +981,11 @@
     "startYear": 2017
   },
   {
-    "bioguideId": "T000478",
-    "name": "Tenney, Claudia",
-    "party": "Republican",
-    "state": "New York",
-    "district": 24,
-    "chamber": "House of Representatives",
-    "startYear": 2017
-  },
-  {
-    "bioguideId": "E000297",
-    "name": "Espaillat, Adriano",
-    "party": "Democratic",
-    "state": "New York",
-    "district": 13,
-    "chamber": "House of Representatives",
-    "startYear": 2017
-  },
-  {
     "bioguideId": "E000296",
     "name": "Evans, Dwight",
     "party": "Democratic",
     "state": "Pennsylvania",
     "district": 3,
-    "chamber": "House of Representatives",
-    "startYear": 2016
-  },
-  {
-    "bioguideId": "D000626",
-    "name": "Davidson, Warren",
-    "party": "Republican",
-    "state": "Ohio",
-    "district": 8,
     "chamber": "House of Representatives",
     "startYear": 2016
   },
@@ -1206,13 +999,13 @@
     "startYear": 2015
   },
   {
-    "bioguideId": "S001196",
-    "name": "Stefanik, Elise M.",
+    "bioguideId": "W000816",
+    "name": "Williams, Roger",
     "party": "Republican",
-    "state": "New York",
-    "district": 21,
+    "state": "Texas",
+    "district": 25,
     "chamber": "House of Representatives",
-    "startYear": 2015
+    "startYear": 2013
   },
   {
     "bioguideId": "C001091",
@@ -1242,42 +1035,6 @@
     "startYear": 2013
   },
   {
-    "bioguideId": "J000295",
-    "name": "Joyce, David P.",
-    "party": "Republican",
-    "state": "Ohio",
-    "district": 14,
-    "chamber": "House of Representatives",
-    "startYear": 2013
-  },
-  {
-    "bioguideId": "B001281",
-    "name": "Beatty, Joyce",
-    "party": "Democratic",
-    "state": "Ohio",
-    "district": 3,
-    "chamber": "House of Representatives",
-    "startYear": 2013
-  },
-  {
-    "bioguideId": "J000294",
-    "name": "Jeffries, Hakeem S.",
-    "party": "Democratic",
-    "state": "New York",
-    "district": 8,
-    "chamber": "House of Representatives",
-    "startYear": 2013
-  },
-  {
-    "bioguideId": "M001188",
-    "name": "Meng, Grace",
-    "party": "Democratic",
-    "state": "New York",
-    "district": 6,
-    "chamber": "House of Representatives",
-    "startYear": 2013
-  },
-  {
     "bioguideId": "B001278",
     "name": "Bonamici, Suzanne",
     "party": "Democratic",
@@ -1285,15 +1042,6 @@
     "district": 1,
     "chamber": "House of Representatives",
     "startYear": 2012
-  },
-  {
-    "bioguideId": "L000566",
-    "name": "Latta, Robert E.",
-    "party": "Republican",
-    "state": "Ohio",
-    "district": 5,
-    "chamber": "House of Representatives",
-    "startYear": 2007
   },
   {
     "bioguideId": "D000616",
@@ -1332,38 +1080,11 @@
     "startYear": 2007
   },
   {
-    "bioguideId": "J000289",
-    "name": "Jordan, Jim",
-    "party": "Republican",
-    "state": "Ohio",
-    "district": 4,
-    "chamber": "House of Representatives",
-    "startYear": 2007
-  },
-  {
-    "bioguideId": "C001067",
-    "name": "Clarke, Yvette D.",
-    "party": "Democratic",
-    "state": "New York",
-    "district": 9,
-    "chamber": "House of Representatives",
-    "startYear": 2007
-  },
-  {
     "bioguideId": "T000467",
     "name": "Thompson, Glenn",
     "party": "Republican",
     "state": "Pennsylvania",
     "district": 15,
-    "chamber": "House of Representatives",
-    "startYear": 2009
-  },
-  {
-    "bioguideId": "T000469",
-    "name": "Tonko, Paul",
-    "party": "Democratic",
-    "state": "New York",
-    "district": 20,
     "chamber": "House of Representatives",
     "startYear": 2009
   },
@@ -1375,24 +1096,6 @@
     "district": 17,
     "chamber": "House of Representatives",
     "startYear": 1997
-  },
-  {
-    "bioguideId": "V000081",
-    "name": "Vel\u00e1zquez, Nydia M.",
-    "party": "Democratic",
-    "state": "New York",
-    "district": 7,
-    "chamber": "House of Representatives",
-    "startYear": 1993
-  },
-  {
-    "bioguideId": "N000002",
-    "name": "Nadler, Jerrold",
-    "party": "Democratic",
-    "state": "New York",
-    "district": 12,
-    "chamber": "House of Representatives",
-    "startYear": 1991
   },
   {
     "bioguideId": "L000491",
@@ -1431,15 +1134,6 @@
     "startYear": 2003
   },
   {
-    "bioguideId": "T000463",
-    "name": "Turner, Michael R.",
-    "party": "Republican",
-    "state": "Ohio",
-    "district": 10,
-    "chamber": "House of Representatives",
-    "startYear": 2003
-  },
-  {
     "bioguideId": "W000795",
     "name": "Wilson, Joe",
     "party": "Republican",
@@ -1458,15 +1152,6 @@
     "startYear": 1993
   },
   {
-    "bioguideId": "K000009",
-    "name": "Kaptur, Marcy",
-    "party": "Democratic",
-    "state": "Ohio",
-    "district": 9,
-    "chamber": "House of Representatives",
-    "startYear": 1983
-  },
-  {
     "bioguideId": "M001246",
     "name": "Mejia, Analilia",
     "party": "Democratic",
@@ -1474,6 +1159,24 @@
     "district": 11,
     "chamber": "House of Representatives",
     "startYear": 2026
+  },
+  {
+    "bioguideId": "T000490",
+    "name": "Taylor, David J.",
+    "party": "Republican",
+    "state": "Ohio",
+    "district": 2,
+    "chamber": "House of Representatives",
+    "startYear": 2025
+  },
+  {
+    "bioguideId": "R000622",
+    "name": "Riley, Josh",
+    "party": "Democratic",
+    "state": "New York",
+    "district": 19,
+    "chamber": "House of Representatives",
+    "startYear": 2025
   },
   {
     "bioguideId": "P000621",
@@ -1490,15 +1193,6 @@
     "party": "Republican",
     "state": "Missouri",
     "district": 3,
-    "chamber": "House of Representatives",
-    "startYear": 2025
-  },
-  {
-    "bioguideId": "O000176",
-    "name": "Olszewski, Johnny",
-    "party": "Democratic",
-    "state": "Maryland",
-    "district": 2,
     "chamber": "House of Representatives",
     "startYear": 2025
   },
@@ -1539,11 +1233,20 @@
     "startYear": 2025
   },
   {
-    "bioguideId": "M001232",
-    "name": "McClain Delaney, April",
+    "bioguideId": "M001231",
+    "name": "Mannion, John W.",
     "party": "Democratic",
-    "state": "Maryland",
-    "district": 6,
+    "state": "New York",
+    "district": 22,
+    "chamber": "House of Representatives",
+    "startYear": 2025
+  },
+  {
+    "bioguideId": "L000606",
+    "name": "Latimer, George",
+    "party": "Democratic",
+    "state": "New York",
+    "district": 16,
     "chamber": "House of Representatives",
     "startYear": 2025
   },
@@ -1611,15 +1314,6 @@
     "startYear": 2025
   },
   {
-    "bioguideId": "E000301",
-    "name": "Elfreth, Sarah",
-    "party": "Democratic",
-    "state": "Maryland",
-    "district": 3,
-    "chamber": "House of Representatives",
-    "startYear": 2025
-  },
-  {
     "bioguideId": "D000634",
     "name": "Downing, Troy",
     "party": "Republican",
@@ -1634,15 +1328,6 @@
     "party": "Democratic",
     "state": "New Jersey",
     "district": 3,
-    "chamber": "House of Representatives",
-    "startYear": 2025
-  },
-  {
-    "bioguideId": "B001324",
-    "name": "Bell, Wesley",
-    "party": "Democratic",
-    "state": "Missouri",
-    "district": 1,
     "chamber": "House of Representatives",
     "startYear": 2025
   },
@@ -1665,6 +1350,15 @@
     "startYear": 2024
   },
   {
+    "bioguideId": "R000619",
+    "name": "Rulli, Michael A.",
+    "party": "Republican",
+    "state": "Ohio",
+    "district": 6,
+    "chamber": "House of Representatives",
+    "startYear": 2024
+  },
+  {
     "bioguideId": "V000136",
     "name": "Vasquez, Gabe",
     "party": "Democratic",
@@ -1683,11 +1377,20 @@
     "startYear": 2023
   },
   {
-    "bioguideId": "S001221",
-    "name": "Scholten, Hillary J.",
+    "bioguideId": "S001223",
+    "name": "Sykes, Emilia Strong",
     "party": "Democratic",
-    "state": "Michigan",
-    "district": 3,
+    "state": "Ohio",
+    "district": 13,
+    "chamber": "House of Representatives",
+    "startYear": 2023
+  },
+  {
+    "bioguideId": "M001222",
+    "name": "Miller, Max L.",
+    "party": "Republican",
+    "state": "Ohio",
+    "district": 7,
     "chamber": "House of Representatives",
     "startYear": 2023
   },
@@ -1697,6 +1400,33 @@
     "party": "Democratic",
     "state": "New Jersey",
     "district": 8,
+    "chamber": "House of Representatives",
+    "startYear": 2023
+  },
+  {
+    "bioguideId": "L000599",
+    "name": "Lawler, Michael",
+    "party": "Republican",
+    "state": "New York",
+    "district": 17,
+    "chamber": "House of Representatives",
+    "startYear": 2023
+  },
+  {
+    "bioguideId": "L000600",
+    "name": "Langworthy, Nicholas A.",
+    "party": "Republican",
+    "state": "New York",
+    "district": 23,
+    "chamber": "House of Representatives",
+    "startYear": 2023
+  },
+  {
+    "bioguideId": "L000601",
+    "name": "Landsman, Greg",
+    "party": "Democratic",
+    "state": "Ohio",
+    "district": 1,
     "chamber": "House of Representatives",
     "startYear": 2023
   },
@@ -1728,11 +1458,11 @@
     "startYear": 2023
   },
   {
-    "bioguideId": "I000058",
-    "name": "Ivey, Glenn",
+    "bioguideId": "G000599",
+    "name": "Goldman, Daniel S.",
     "party": "Democratic",
-    "state": "Maryland",
-    "district": 4,
+    "state": "New York",
+    "district": 10,
     "chamber": "House of Representatives",
     "startYear": 2023
   },
@@ -1791,6 +1521,15 @@
     "startYear": 2023
   },
   {
+    "bioguideId": "R000579",
+    "name": "Ryan, Patrick",
+    "party": "Democratic",
+    "state": "New York",
+    "district": 18,
+    "chamber": "House of Representatives",
+    "startYear": 2022
+  },
+  {
     "bioguideId": "F000475",
     "name": "Finstad, Brad",
     "party": "Republican",
@@ -1809,11 +1548,29 @@
     "startYear": 2022
   },
   {
+    "bioguideId": "B001313",
+    "name": "Brown, Shontel M.",
+    "party": "Democratic",
+    "state": "Ohio",
+    "district": 11,
+    "chamber": "House of Representatives",
+    "startYear": 2021
+  },
+  {
     "bioguideId": "S001218",
     "name": "Stansbury, Melanie A.",
     "party": "Democratic",
     "state": "New Mexico",
     "district": 1,
+    "chamber": "House of Representatives",
+    "startYear": 2021
+  },
+  {
+    "bioguideId": "T000486",
+    "name": "Torres, Ritchie",
+    "party": "Democratic",
+    "state": "New York",
+    "district": 15,
     "chamber": "House of Representatives",
     "startYear": 2021
   },
@@ -1832,6 +1589,15 @@
     "party": "Republican",
     "state": "Michigan",
     "district": 9,
+    "chamber": "House of Representatives",
+    "startYear": 2021
+  },
+  {
+    "bioguideId": "M000317",
+    "name": "Malliotakis, Nicole",
+    "party": "Republican",
+    "state": "New York",
+    "district": 11,
     "chamber": "House of Representatives",
     "startYear": 2021
   },
@@ -1863,15 +1629,6 @@
     "startYear": 2021
   },
   {
-    "bioguideId": "A000148",
-    "name": "Auchincloss, Jake",
-    "party": "Democratic",
-    "state": "Massachusetts",
-    "district": 4,
-    "chamber": "House of Representatives",
-    "startYear": 2021
-  },
-  {
     "bioguideId": "M001210",
     "name": "Murphy, Gregory F.",
     "party": "Republican",
@@ -1881,11 +1638,11 @@
     "startYear": 2019
   },
   {
-    "bioguideId": "G000592",
-    "name": "Golden, Jared F.",
+    "bioguideId": "O000172",
+    "name": "Ocasio-Cortez, Alexandria",
     "party": "Democratic",
-    "state": "Maine",
-    "district": 2,
+    "state": "New York",
+    "district": 14,
     "chamber": "House of Representatives",
     "startYear": 2019
   },
@@ -1971,22 +1728,40 @@
     "startYear": 2019
   },
   {
-    "bioguideId": "P000617",
-    "name": "Pressley, Ayanna",
+    "bioguideId": "M001206",
+    "name": "Morelle, Joseph D.",
     "party": "Democratic",
-    "state": "Massachusetts",
-    "district": 7,
+    "state": "New York",
+    "district": 25,
     "chamber": "House of Representatives",
-    "startYear": 2019
+    "startYear": 2018
   },
   {
-    "bioguideId": "T000482",
-    "name": "Trahan, Lori",
-    "party": "Democratic",
-    "state": "Massachusetts",
-    "district": 3,
+    "bioguideId": "B001306",
+    "name": "Balderson, Troy",
+    "party": "Republican",
+    "state": "Ohio",
+    "district": 12,
     "chamber": "House of Representatives",
-    "startYear": 2019
+    "startYear": 2018
+  },
+  {
+    "bioguideId": "T000478",
+    "name": "Tenney, Claudia",
+    "party": "Republican",
+    "state": "New York",
+    "district": 24,
+    "chamber": "House of Representatives",
+    "startYear": 2017
+  },
+  {
+    "bioguideId": "E000297",
+    "name": "Espaillat, Adriano",
+    "party": "Democratic",
+    "state": "New York",
+    "district": 13,
+    "chamber": "House of Representatives",
+    "startYear": 2017
   },
   {
     "bioguideId": "S001201",
@@ -2016,22 +1791,13 @@
     "startYear": 2017
   },
   {
-    "bioguideId": "B001301",
-    "name": "Bergman, Jack",
+    "bioguideId": "D000626",
+    "name": "Davidson, Warren",
     "party": "Republican",
-    "state": "Michigan",
-    "district": 1,
-    "chamber": "House of Representatives",
-    "startYear": 2017
-  },
-  {
-    "bioguideId": "R000606",
-    "name": "Raskin, Jamie",
-    "party": "Democratic",
-    "state": "Maryland",
+    "state": "Ohio",
     "district": 8,
     "chamber": "House of Representatives",
-    "startYear": 2017
+    "startYear": 2016
   },
   {
     "bioguideId": "K000388",
@@ -2039,6 +1805,15 @@
     "party": "Republican",
     "state": "Mississippi",
     "district": 1,
+    "chamber": "House of Representatives",
+    "startYear": 2015
+  },
+  {
+    "bioguideId": "S001196",
+    "name": "Stefanik, Elise M.",
+    "party": "Republican",
+    "state": "New York",
+    "district": 21,
     "chamber": "House of Representatives",
     "startYear": 2015
   },
@@ -2079,33 +1854,6 @@
     "startYear": 2015
   },
   {
-    "bioguideId": "D000624",
-    "name": "Dingell, Debbie",
-    "party": "Democratic",
-    "state": "Michigan",
-    "district": 6,
-    "chamber": "House of Representatives",
-    "startYear": 2015
-  },
-  {
-    "bioguideId": "M001194",
-    "name": "Moolenaar, John R.",
-    "party": "Republican",
-    "state": "Michigan",
-    "district": 2,
-    "chamber": "House of Representatives",
-    "startYear": 2015
-  },
-  {
-    "bioguideId": "M001196",
-    "name": "Moulton, Seth",
-    "party": "Democratic",
-    "state": "Massachusetts",
-    "district": 6,
-    "chamber": "House of Representatives",
-    "startYear": 2015
-  },
-  {
     "bioguideId": "N000188",
     "name": "Norcross, Donald",
     "party": "Democratic",
@@ -2124,11 +1872,38 @@
     "startYear": 2014
   },
   {
-    "bioguideId": "C001101",
-    "name": "Clark, Katherine M.",
+    "bioguideId": "J000295",
+    "name": "Joyce, David P.",
+    "party": "Republican",
+    "state": "Ohio",
+    "district": 14,
+    "chamber": "House of Representatives",
+    "startYear": 2013
+  },
+  {
+    "bioguideId": "B001281",
+    "name": "Beatty, Joyce",
     "party": "Democratic",
-    "state": "Massachusetts",
-    "district": 5,
+    "state": "Ohio",
+    "district": 3,
+    "chamber": "House of Representatives",
+    "startYear": 2013
+  },
+  {
+    "bioguideId": "J000294",
+    "name": "Jeffries, Hakeem S.",
+    "party": "Democratic",
+    "state": "New York",
+    "district": 8,
+    "chamber": "House of Representatives",
+    "startYear": 2013
+  },
+  {
+    "bioguideId": "M001188",
+    "name": "Meng, Grace",
+    "party": "Democratic",
+    "state": "New York",
+    "district": 6,
     "chamber": "House of Representatives",
     "startYear": 2013
   },
@@ -2178,31 +1953,31 @@
     "startYear": 2011
   },
   {
-    "bioguideId": "H001058",
-    "name": "Huizenga, Bill",
+    "bioguideId": "L000566",
+    "name": "Latta, Robert E.",
     "party": "Republican",
-    "state": "Michigan",
+    "state": "Ohio",
+    "district": 5,
+    "chamber": "House of Representatives",
+    "startYear": 2007
+  },
+  {
+    "bioguideId": "J000289",
+    "name": "Jordan, Jim",
+    "party": "Republican",
+    "state": "Ohio",
     "district": 4,
     "chamber": "House of Representatives",
-    "startYear": 2011
+    "startYear": 2007
   },
   {
-    "bioguideId": "H001052",
-    "name": "Harris, Andy",
-    "party": "Republican",
-    "state": "Maryland",
-    "district": 1,
-    "chamber": "House of Representatives",
-    "startYear": 2011
-  },
-  {
-    "bioguideId": "K000375",
-    "name": "Keating, William R.",
+    "bioguideId": "C001067",
+    "name": "Clarke, Yvette D.",
     "party": "Democratic",
-    "state": "Massachusetts",
+    "state": "New York",
     "district": 9,
     "chamber": "House of Representatives",
-    "startYear": 2011
+    "startYear": 2007
   },
   {
     "bioguideId": "S001172",
@@ -2214,28 +1989,19 @@
     "startYear": 2007
   },
   {
-    "bioguideId": "W000798",
-    "name": "Walberg, Tim",
-    "party": "Republican",
-    "state": "Michigan",
-    "district": 5,
+    "bioguideId": "T000469",
+    "name": "Tonko, Paul",
+    "party": "Democratic",
+    "state": "New York",
+    "district": 20,
     "chamber": "House of Representatives",
-    "startYear": 2007
+    "startYear": 2009
   },
   {
     "bioguideId": "T000468",
     "name": "Titus, Dina",
     "party": "Democratic",
     "state": "Nevada",
-    "district": 1,
-    "chamber": "House of Representatives",
-    "startYear": 2009
-  },
-  {
-    "bioguideId": "P000597",
-    "name": "Pingree, Chellie",
-    "party": "Democratic",
-    "state": "Maine",
     "district": 1,
     "chamber": "House of Representatives",
     "startYear": 2009
@@ -2259,13 +2025,13 @@
     "startYear": 1997
   },
   {
-    "bioguideId": "M000312",
-    "name": "McGovern, James P.",
+    "bioguideId": "V000081",
+    "name": "Vel\u00e1zquez, Nydia M.",
     "party": "Democratic",
-    "state": "Massachusetts",
-    "district": 2,
+    "state": "New York",
+    "district": 7,
     "chamber": "House of Representatives",
-    "startYear": 1997
+    "startYear": 1993
   },
   {
     "bioguideId": "T000193",
@@ -2286,22 +2052,13 @@
     "startYear": 1981
   },
   {
-    "bioguideId": "N000015",
-    "name": "Neal, Richard E.",
+    "bioguideId": "N000002",
+    "name": "Nadler, Jerrold",
     "party": "Democratic",
-    "state": "Massachusetts",
-    "district": 1,
+    "state": "New York",
+    "district": 12,
     "chamber": "House of Representatives",
-    "startYear": 1989
-  },
-  {
-    "bioguideId": "M000687",
-    "name": "Mfume, Kweisi",
-    "party": "Democratic",
-    "state": "Maryland",
-    "district": 7,
-    "chamber": "House of Representatives",
-    "startYear": 1987
+    "startYear": 1991
   },
   {
     "bioguideId": "F000450",
@@ -2322,13 +2079,13 @@
     "startYear": 2005
   },
   {
-    "bioguideId": "L000562",
-    "name": "Lynch, Stephen F.",
-    "party": "Democratic",
-    "state": "Massachusetts",
-    "district": 8,
+    "bioguideId": "T000463",
+    "name": "Turner, Michael R.",
+    "party": "Republican",
+    "state": "Ohio",
+    "district": 10,
     "chamber": "House of Representatives",
-    "startYear": 2001
+    "startYear": 2003
   },
   {
     "bioguideId": "G000546",
@@ -2349,13 +2106,13 @@
     "startYear": 2001
   },
   {
-    "bioguideId": "H000874",
-    "name": "Hoyer, Steny H.",
+    "bioguideId": "K000009",
+    "name": "Kaptur, Marcy",
     "party": "Democratic",
-    "state": "Maryland",
-    "district": 5,
+    "state": "Ohio",
+    "district": 9,
     "chamber": "House of Representatives",
-    "startYear": 1981
+    "startYear": 1983
   },
   {
     "bioguideId": "B001328",
@@ -2365,33 +2122,6 @@
     "district": 13,
     "chamber": "House of Representatives",
     "startYear": 2026
-  },
-  {
-    "bioguideId": "F000485",
-    "name": "Fuller, Clay",
-    "party": "Republican",
-    "state": "Georgia",
-    "district": 14,
-    "chamber": "House of Representatives",
-    "startYear": 2026
-  },
-  {
-    "bioguideId": "P000622",
-    "name": "Patronis, Jimmy",
-    "party": "Republican",
-    "state": "Florida",
-    "district": 1,
-    "chamber": "House of Representatives",
-    "startYear": 2025
-  },
-  {
-    "bioguideId": "F000484",
-    "name": "Fine, Randy",
-    "party": "Republican",
-    "state": "Florida",
-    "district": 6,
-    "chamber": "House of Representatives",
-    "startYear": 2025
   },
   {
     "bioguideId": "S001229",
@@ -2412,11 +2142,11 @@
     "startYear": 2025
   },
   {
-    "bioguideId": "M001238",
-    "name": "McBride, Sarah",
+    "bioguideId": "O000176",
+    "name": "Olszewski, Johnny",
     "party": "Democratic",
-    "state": "Delaware",
-    "district": null,
+    "state": "Maryland",
+    "district": 2,
     "chamber": "House of Representatives",
     "startYear": 2025
   },
@@ -2430,6 +2160,15 @@
     "startYear": 2025
   },
   {
+    "bioguideId": "M001232",
+    "name": "McClain Delaney, April",
+    "party": "Democratic",
+    "state": "Maryland",
+    "district": 6,
+    "chamber": "House of Representatives",
+    "startYear": 2025
+  },
+  {
     "bioguideId": "J000311",
     "name": "Jack, Brian",
     "party": "Republican",
@@ -2439,11 +2178,11 @@
     "startYear": 2025
   },
   {
-    "bioguideId": "H001099",
-    "name": "Haridopolos, Mike",
-    "party": "Republican",
-    "state": "Florida",
-    "district": 8,
+    "bioguideId": "E000301",
+    "name": "Elfreth, Sarah",
+    "party": "Democratic",
+    "state": "Maryland",
+    "district": 3,
     "chamber": "House of Representatives",
     "startYear": 2025
   },
@@ -2462,6 +2201,15 @@
     "party": "Democratic",
     "state": "Illinois",
     "district": 17,
+    "chamber": "House of Representatives",
+    "startYear": 2023
+  },
+  {
+    "bioguideId": "S001221",
+    "name": "Scholten, Hillary J.",
+    "party": "Democratic",
+    "state": "Michigan",
+    "district": 3,
     "chamber": "House of Representatives",
     "startYear": 2023
   },
@@ -2498,15 +2246,6 @@
     "party": "Democratic",
     "state": "Florida",
     "district": 23,
-    "chamber": "House of Representatives",
-    "startYear": 2023
-  },
-  {
-    "bioguideId": "M001216",
-    "name": "Mills, Cory",
-    "party": "Republican",
-    "state": "Florida",
-    "district": 7,
     "chamber": "House of Representatives",
     "startYear": 2023
   },
@@ -2556,6 +2295,15 @@
     "startYear": 2023
   },
   {
+    "bioguideId": "I000058",
+    "name": "Ivey, Glenn",
+    "party": "Democratic",
+    "state": "Maryland",
+    "district": 4,
+    "chamber": "House of Representatives",
+    "startYear": 2023
+  },
+  {
     "bioguideId": "H001093",
     "name": "Houchin, Erin",
     "party": "Republican",
@@ -2588,15 +2336,6 @@
     "party": "Democratic",
     "state": "Illinois",
     "district": 13,
-    "chamber": "House of Representatives",
-    "startYear": 2023
-  },
-  {
-    "bioguideId": "B001314",
-    "name": "Bean, Aaron",
-    "party": "Republican",
-    "state": "Florida",
-    "district": 4,
     "chamber": "House of Representatives",
     "startYear": 2023
   },
@@ -2745,13 +2484,40 @@
     "startYear": 2021
   },
   {
-    "bioguideId": "C001039",
-    "name": "Cammack, Kat",
-    "party": "Republican",
-    "state": "Florida",
-    "district": 3,
+    "bioguideId": "A000148",
+    "name": "Auchincloss, Jake",
+    "party": "Democratic",
+    "state": "Massachusetts",
+    "district": 4,
     "chamber": "House of Representatives",
     "startYear": 2021
+  },
+  {
+    "bioguideId": "G000592",
+    "name": "Golden, Jared F.",
+    "party": "Democratic",
+    "state": "Maine",
+    "district": 2,
+    "chamber": "House of Representatives",
+    "startYear": 2019
+  },
+  {
+    "bioguideId": "P000617",
+    "name": "Pressley, Ayanna",
+    "party": "Democratic",
+    "state": "Massachusetts",
+    "district": 7,
+    "chamber": "House of Representatives",
+    "startYear": 2019
+  },
+  {
+    "bioguideId": "T000482",
+    "name": "Trahan, Lori",
+    "party": "Democratic",
+    "state": "Massachusetts",
+    "district": 3,
+    "chamber": "House of Representatives",
+    "startYear": 2019
   },
   {
     "bioguideId": "D000629",
@@ -2826,20 +2592,29 @@
     "startYear": 2019
   },
   {
-    "bioguideId": "H001081",
-    "name": "Hayes, Jahana",
-    "party": "Democratic",
-    "state": "Connecticut",
-    "district": 5,
-    "chamber": "House of Representatives",
-    "startYear": 2019
-  },
-  {
     "bioguideId": "E000298",
     "name": "Estes, Ron",
     "party": "Republican",
     "state": "Kansas",
     "district": 4,
+    "chamber": "House of Representatives",
+    "startYear": 2017
+  },
+  {
+    "bioguideId": "B001301",
+    "name": "Bergman, Jack",
+    "party": "Republican",
+    "state": "Michigan",
+    "district": 1,
+    "chamber": "House of Representatives",
+    "startYear": 2017
+  },
+  {
+    "bioguideId": "R000606",
+    "name": "Raskin, Jamie",
+    "party": "Democratic",
+    "state": "Maryland",
+    "district": 8,
     "chamber": "House of Representatives",
     "startYear": 2017
   },
@@ -2880,33 +2655,6 @@
     "startYear": 2017
   },
   {
-    "bioguideId": "S001200",
-    "name": "Soto, Darren",
-    "party": "Democratic",
-    "state": "Florida",
-    "district": 9,
-    "chamber": "House of Representatives",
-    "startYear": 2017
-  },
-  {
-    "bioguideId": "R000609",
-    "name": "Rutherford, John H.",
-    "party": "Republican",
-    "state": "Florida",
-    "district": 5,
-    "chamber": "House of Representatives",
-    "startYear": 2017
-  },
-  {
-    "bioguideId": "D000628",
-    "name": "Dunn, Neal P.",
-    "party": "Republican",
-    "state": "Florida",
-    "district": 2,
-    "chamber": "House of Representatives",
-    "startYear": 2017
-  },
-  {
     "bioguideId": "C001108",
     "name": "Comer, James",
     "party": "Republican",
@@ -2921,6 +2669,33 @@
     "party": "Republican",
     "state": "Illinois",
     "district": 16,
+    "chamber": "House of Representatives",
+    "startYear": 2015
+  },
+  {
+    "bioguideId": "D000624",
+    "name": "Dingell, Debbie",
+    "party": "Democratic",
+    "state": "Michigan",
+    "district": 6,
+    "chamber": "House of Representatives",
+    "startYear": 2015
+  },
+  {
+    "bioguideId": "M001194",
+    "name": "Moolenaar, John R.",
+    "party": "Republican",
+    "state": "Michigan",
+    "district": 2,
+    "chamber": "House of Representatives",
+    "startYear": 2015
+  },
+  {
+    "bioguideId": "M001196",
+    "name": "Moulton, Seth",
+    "party": "Democratic",
+    "state": "Massachusetts",
+    "district": 6,
     "chamber": "House of Representatives",
     "startYear": 2015
   },
@@ -2959,6 +2734,15 @@
     "district": 1,
     "chamber": "House of Representatives",
     "startYear": 2015
+  },
+  {
+    "bioguideId": "C001101",
+    "name": "Clark, Katherine M.",
+    "party": "Democratic",
+    "state": "Massachusetts",
+    "district": 5,
+    "chamber": "House of Representatives",
+    "startYear": 2013
   },
   {
     "bioguideId": "B001282",
@@ -3006,6 +2790,33 @@
     "startYear": 2010
   },
   {
+    "bioguideId": "H001058",
+    "name": "Huizenga, Bill",
+    "party": "Republican",
+    "state": "Michigan",
+    "district": 4,
+    "chamber": "House of Representatives",
+    "startYear": 2011
+  },
+  {
+    "bioguideId": "H001052",
+    "name": "Harris, Andy",
+    "party": "Republican",
+    "state": "Maryland",
+    "district": 1,
+    "chamber": "House of Representatives",
+    "startYear": 2011
+  },
+  {
+    "bioguideId": "K000375",
+    "name": "Keating, William R.",
+    "party": "Democratic",
+    "state": "Massachusetts",
+    "district": 9,
+    "chamber": "House of Representatives",
+    "startYear": 2011
+  },
+  {
     "bioguideId": "S001189",
     "name": "Scott, Austin",
     "party": "Republican",
@@ -3031,6 +2842,15 @@
     "district": 11,
     "chamber": "House of Representatives",
     "startYear": 2011
+  },
+  {
+    "bioguideId": "W000798",
+    "name": "Walberg, Tim",
+    "party": "Republican",
+    "state": "Michigan",
+    "district": 5,
+    "chamber": "House of Representatives",
+    "startYear": 2007
   },
   {
     "bioguideId": "J000288",
@@ -3074,6 +2894,15 @@
     "party": "Democratic",
     "state": "Illinois",
     "district": 5,
+    "chamber": "House of Representatives",
+    "startYear": 2009
+  },
+  {
+    "bioguideId": "P000597",
+    "name": "Pingree, Chellie",
+    "party": "Democratic",
+    "state": "Maine",
+    "district": 1,
     "chamber": "House of Representatives",
     "startYear": 2009
   },
@@ -3141,6 +2970,15 @@
     "startYear": 1999
   },
   {
+    "bioguideId": "M000312",
+    "name": "McGovern, James P.",
+    "party": "Democratic",
+    "state": "Massachusetts",
+    "district": 2,
+    "chamber": "House of Representatives",
+    "startYear": 1997
+  },
+  {
     "bioguideId": "D000096",
     "name": "Davis, Danny K.",
     "party": "Democratic",
@@ -3168,13 +3006,22 @@
     "startYear": 1993
   },
   {
-    "bioguideId": "N000147",
-    "name": "Norton, Eleanor Holmes",
+    "bioguideId": "N000015",
+    "name": "Neal, Richard E.",
     "party": "Democratic",
-    "state": "District of Columbia",
-    "district": null,
+    "state": "Massachusetts",
+    "district": 1,
     "chamber": "House of Representatives",
-    "startYear": 1991
+    "startYear": 1989
+  },
+  {
+    "bioguideId": "M000687",
+    "name": "Mfume, Kweisi",
+    "party": "Democratic",
+    "state": "Maryland",
+    "district": 7,
+    "chamber": "House of Representatives",
+    "startYear": 1987
   },
   {
     "bioguideId": "W000797",
@@ -3204,6 +3051,15 @@
     "startYear": 2002
   },
   {
+    "bioguideId": "L000562",
+    "name": "Lynch, Stephen F.",
+    "party": "Democratic",
+    "state": "Massachusetts",
+    "district": 8,
+    "chamber": "House of Representatives",
+    "startYear": 2001
+  },
+  {
     "bioguideId": "F000110",
     "name": "Fields, Cleo",
     "party": "Democratic",
@@ -3211,6 +3067,15 @@
     "district": 6,
     "chamber": "House of Representatives",
     "startYear": 1993
+  },
+  {
+    "bioguideId": "H000874",
+    "name": "Hoyer, Steny H.",
+    "party": "Democratic",
+    "state": "Maryland",
+    "district": 5,
+    "chamber": "House of Representatives",
+    "startYear": 1981
   },
   {
     "bioguideId": "W000832",
@@ -3236,6 +3101,24 @@
     "party": "Democratic",
     "state": "Arizona",
     "district": 7,
+    "chamber": "House of Representatives",
+    "startYear": 2025
+  },
+  {
+    "bioguideId": "P000622",
+    "name": "Patronis, Jimmy",
+    "party": "Republican",
+    "state": "Florida",
+    "district": 1,
+    "chamber": "House of Representatives",
+    "startYear": 2025
+  },
+  {
+    "bioguideId": "F000484",
+    "name": "Fine, Randy",
+    "party": "Republican",
+    "state": "Florida",
+    "district": 6,
     "chamber": "House of Representatives",
     "startYear": 2025
   },
@@ -3285,6 +3168,15 @@
     "startYear": 2025
   },
   {
+    "bioguideId": "M001238",
+    "name": "McBride, Sarah",
+    "party": "Democratic",
+    "state": "Delaware",
+    "district": null,
+    "chamber": "House of Representatives",
+    "startYear": 2025
+  },
+  {
     "bioguideId": "L000607",
     "name": "Liccardo, Sam T.",
     "party": "Democratic",
@@ -3299,6 +3191,15 @@
     "party": "Republican",
     "state": "Colorado",
     "district": 3,
+    "chamber": "House of Representatives",
+    "startYear": 2025
+  },
+  {
+    "bioguideId": "H001099",
+    "name": "Haridopolos, Mike",
+    "party": "Republican",
+    "state": "Florida",
+    "district": 8,
     "chamber": "House of Representatives",
     "startYear": 2025
   },
@@ -3402,6 +3303,15 @@
     "startYear": 2023
   },
   {
+    "bioguideId": "M001216",
+    "name": "Mills, Cory",
+    "party": "Republican",
+    "state": "Florida",
+    "district": 7,
+    "chamber": "House of Representatives",
+    "startYear": 2023
+  },
+  {
     "bioguideId": "K000401",
     "name": "Kiley, Kevin",
     "party": "Independent",
@@ -3447,6 +3357,15 @@
     "startYear": 2023
   },
   {
+    "bioguideId": "B001314",
+    "name": "Bean, Aaron",
+    "party": "Republican",
+    "state": "Florida",
+    "district": 4,
+    "chamber": "House of Representatives",
+    "startYear": 2023
+  },
+  {
     "bioguideId": "O000019",
     "name": "Obernolte, Jay",
     "party": "Republican",
@@ -3481,6 +3400,24 @@
     "district": 51,
     "chamber": "House of Representatives",
     "startYear": 2021
+  },
+  {
+    "bioguideId": "C001039",
+    "name": "Cammack, Kat",
+    "party": "Republican",
+    "state": "Florida",
+    "district": 3,
+    "chamber": "House of Representatives",
+    "startYear": 2021
+  },
+  {
+    "bioguideId": "H001081",
+    "name": "Hayes, Jahana",
+    "party": "Democratic",
+    "state": "Connecticut",
+    "district": 5,
+    "chamber": "House of Representatives",
+    "startYear": 2019
   },
   {
     "bioguideId": "C001121",
@@ -3535,6 +3472,33 @@
     "district": 4,
     "chamber": "House of Representatives",
     "startYear": 2019
+  },
+  {
+    "bioguideId": "S001200",
+    "name": "Soto, Darren",
+    "party": "Democratic",
+    "state": "Florida",
+    "district": 9,
+    "chamber": "House of Representatives",
+    "startYear": 2017
+  },
+  {
+    "bioguideId": "R000609",
+    "name": "Rutherford, John H.",
+    "party": "Republican",
+    "state": "Florida",
+    "district": 5,
+    "chamber": "House of Representatives",
+    "startYear": 2017
+  },
+  {
+    "bioguideId": "D000628",
+    "name": "Dunn, Neal P.",
+    "party": "Republican",
+    "state": "Florida",
+    "district": 2,
+    "chamber": "House of Representatives",
+    "startYear": 2017
   },
   {
     "bioguideId": "C001110",
@@ -3897,6 +3861,15 @@
     "startYear": 1991
   },
   {
+    "bioguideId": "N000147",
+    "name": "Norton, Eleanor Holmes",
+    "party": "Democratic",
+    "state": "District of Columbia",
+    "district": null,
+    "chamber": "House of Representatives",
+    "startYear": 1991
+  },
+  {
     "bioguideId": "C001059",
     "name": "Costa, Jim",
     "party": "Democratic",
@@ -3967,6 +3940,24 @@
     "district": null,
     "chamber": "House of Representatives",
     "startYear": 2025
+  },
+  {
+    "bioguideId": "S001208",
+    "name": "Slotkin, Elissa",
+    "party": "Democratic",
+    "state": "Michigan",
+    "district": null,
+    "chamber": "Senate",
+    "startYear": 2019
+  },
+  {
+    "bioguideId": "B000944",
+    "name": "Brown, Sherrod",
+    "party": "Democratic",
+    "state": "Ohio",
+    "district": null,
+    "chamber": "Senate",
+    "startYear": 1993
   },
   {
     "bioguideId": "M001244",
